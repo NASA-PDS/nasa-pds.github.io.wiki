@@ -7,7 +7,7 @@ PDS EN currently runs 3-week sprint increments. At the end of every sprint and t
   * Take a few moments to revise estimates on current in progress tickets, as needed.
   * Review the Release Backlog to see what is up next in priority for the next sprint, review the estimates, and come ready to discuss!
 
-* **Team Facilitator**
+* **Sprint Facilitator**
   * Review and move in progress tasks to next Sprint
   * Review the Release Backlog to see what is up next in priority for the next sprint, review the estimates, and come ready to discuss!
   * Review closed tickets from the sprint, and be ready to discuss.
