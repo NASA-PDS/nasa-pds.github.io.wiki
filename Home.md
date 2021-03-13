@@ -39,6 +39,7 @@ The sidebar → has all the pages; below ↓ they're organized into topics.
     - Using Git and GitHub
     - Using GitHub Issues
     - Using Maven
+    - [Dockerfile Practices](Good-Dockerfile-Practices.md) 
   - Schedule
   - Projects and Tasks
 </details>
@@ -98,7 +99,7 @@ The sidebar → has all the pages; below ↓ they're organized into topics.
 
   - Systems Engineering Schedule
 </details>
- 
+
 
 
 
