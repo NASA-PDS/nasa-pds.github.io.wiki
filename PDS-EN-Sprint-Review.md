@@ -1,13 +1,18 @@
 PDS EN currently runs 3-week sprint increments. At the end of every sprint and the start of the next, we will have ~2 hour meetings planned to perform the Sprint Review and Planning for the next sprint.
 
 ## Meeting Prep
-* Team Members
+* **Team Members**
   * Status your open stories in the issue comments.
   * If possible, prepare something short (~5-7 minutes) to present to the team. Demo, slides, online docs, crazy data visualization, whatever. **Feel free to have some fun with it!**
   * Take a few moments to revise estimates on current in progress tickets, as needed.
   * Review the Release Backlog to see what is up next in priority for the next sprint, review the estimates, and come ready to discuss!
 
-* Product Owner
+* **Team Facilitator**
+  * Review and move in progress tasks to next Sprint
+  * Review the Release Backlog to see what is up next in priority for the next sprint, review the estimates, and come ready to discuss!
+  * Review closed tickets from the sprint, and be ready to discuss.
+
+* **Product Owner**
   * Triage any open tickets and add into the Product Backlog
   * Update priorities of stories in Release Backlog and Product Backlog
   * Review closed tickets from the sprint, and be ready to discuss.
