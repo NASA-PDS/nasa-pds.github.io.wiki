@@ -39,7 +39,7 @@ The sidebar → has all the pages; below ↓ they're organized into topics.
     - Using Git and GitHub
     - Using GitHub Issues
     - Using Maven
-    - [Dockerfile Practices](Good-Dockerfile-Practices.md) 
+    - [Dockerfile Practices](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Good-Dockerfile-Practices)
   - Schedule
   - Projects and Tasks
 </details>
