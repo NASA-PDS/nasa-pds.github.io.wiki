@@ -83,7 +83,7 @@ $ docker image build --tag app:latest --file docker/Dockerfile .
 
 This also makes subsequent image builds _idempotent_. If someone were to commit a new change to `main` (`master`) on `org/repo` then two runs of `docker image build` could produce two different images 😮
 
-☝️ Actually, it won't! Because each layer gets cached during the build, a single `docker image build` will save the filesystem layer containing `git clone https://github.com/org/repo.git` _at the time it was run_. If that image is later published and pulled by other Docker users, then when _they_ try to build the image, they'll get _your_ cached layer. The results will be non-obvious and confusing! 😱 You'd have to advise everyone to run `docker image build --no-cache` prominently in documentation.
+☝️ Actually, it won't _necessarily_! Because each layer gets cached during the build, a single `docker image build` will save the filesystem layer containing `git clone https://github.com/org/repo.git` _at the time it was run_. If that image is _later published and pulled by other Docker users_, then when _they_ try to build the image, they'll get _your_ cached layer. The results will be non-obvious and confusing! 😱 You'd have to advise everyone to run `docker image build --no-cache` prominently in documentation.
 
  💁‍♀️ So, in general, don't pull exterior resources with `RUN git clone` or `RUN curl` or `ADD` unless they're well-defined, static, and unchanging.
 
