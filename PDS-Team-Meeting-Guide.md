@@ -14,7 +14,7 @@ Twice weekly 30-minute stand-up meetings on Tuesday and Thursdays to give a quic
 
 ### Meeting Prep Checklists
 * **Team Members**
- * Update stories in Github Issues:
+  * Update stories in Github Issues:
 ```
 for each open(story):
    check_is_in_correct_sprint_milestone(story)
@@ -22,7 +22,7 @@ for each open(story):
    status_in_comments(story)
    note_repo_and_issue_number(story) # to help Facilitator if having trouble tracking down
 ```
- * Come prepare to answer these 3 questions in 2-minutes or less:
+  * Come prepare to answer these 3 questions in 2-minutes or less:
     1. How did you crush it since the last tag up meeting?
     2. How are you going to crush it before next tag up?
     3. Any blockers/obstacles standing in your way from crushing it?
