@@ -1,42 +1,73 @@
-# Issue Tracking
+## User Story Development
 
+The Agile equivalent for requirements, user stories are intended as a more user-friendly, user-focused method for describing the what, why, how, and who for system features and expected functionality.
 
+### What is a user story?
 
-## Getting Started with Zenhub
+A concise, written description, of a piece of functionality that will be valuable to a user (or owner) of the software.
 
-Go to the applicable board to view / create / update new tickets:
+A **good user story**  is:
+* **I**ndependent
+* **N**egotiable
+* **V**aluable to users or customers
+* **E**stimatable
+* **S**mall
+* **T**estable
 
-* [PDS EN Github (public) Development](https://app.zenhub.com/workspaces/pdsen-workspace-5c87e859b7a0872dd10b87c5/board?repos=186914179,225741245,247182582,179379537,192617533,211189958,245216997,236086558,236099103,253108483,200280392,251664703,170207812,193572640,198717028,193800615,225956031,84491609,199739690,198517222,193560281)
+### User Story Template
+**As a <user role>, I can <goal> so that <motivation>**
 
-* [PDS EN JPL Internal Development](https://zenhub.jpl.nasa.gov/app/workspaces/pdsen-dev-internal-5d5ff11ab8761871eb7ed692/board?repos=27663,28856,29312,28901,25759,24033,23921,28407,23450,23220,23446,28406,23894,28296)
+* Role - the user role for the story. e.g. user, developer, node operator, systems administrator
+* Goal - what the user is trying to accomplish
+* Motivation - why the user wants to accomplish it
 
-* [PDS EN JPL Internal Operations](https://zenhub.jpl.nasa.gov/app/workspaces/pds-ops-5e444561fe7e060b0e514b07/board?repos=31090,31009,31007)
+### User Story Examples
+* As a user, I can backup my entire hard drive. (Epic)
+* As a power user, I can specify files or folders to backup based on file size, date created and date modified.
+* As a user, I can indicate folders not to backup so that my backup drive isn't filled up with things I don't need saved.
 
-Alternatively, you can install the Zenhub Chrome/Firefox extension to
-view Zenhub within Github:
+### Acceptance Criteria
 
-* [Zenhub for Github.com](https://www.zenhub.com/extension)
-* [Zenhub for JPL Github Enterprise](https://zenhub.jpl.nasa.gov/)
+* Provide the criteria to determine if the story has been correctly and fully implemented.
+* Developed before stories are implemented to provide guidance to developers
+
+Why the user wants to accomplish it
+
+For example: `As a user, I want to be able to view my Order History **so that I can check on the status of previous purchases.`
+
+### Acceptance Criteria Template
+
+**Given <a condition>**
+**When I perform <an action>**
+**Then I expect <the result>**
+
+For example:
+```
+Given that I have previously created an account
+When I attempt to create an account
+Then I expect to receive a notification that I already have an account
+Then I expect to be forwarded to a login screen
+```
+
+---
 
 ## Issue Creation Best Practices
 
-The PDS has uses the article [“Naming Guide For Task, Bug, and User Story Titles”](https://stratejos.ai/blog/naming-task-bug-user-story-titles/) for issue best practices.
+The PDS has used the article [“Naming Guide For Task, Bug, and User Story Titles”](https://stratejos.ai/blog/naming-task-bug-user-story-titles/) for enhancement and bug issue creation best practices.
 
 *Here are some high-priority best practices we really want to try to follow:*
 
--  In general, for tasks, bugs, and new features, at minimum, **start
+-  In general, for enhancements and bugs, at minimum, **start
    the title with a verb** (e.g. Ingest some data from somewhere or
    Update this page with some change)
 -  **Title** should be able to tell someone what was fixed or completed
-
    -  We plan on using these issue titles for generating changelogs and
       report automatically
-
 -  Use [autolinked references](https://help.github.com/en/enterprise/2.18/user/github/writing-on-github/autolinked-references-and-urls#issues-and-pull-requests) wherever possible for traceability
-
    -  Using references is a *HUGE* benefit in streamlining productivity,
       project management, provenance, and requirements/test
       traceability.
+---
 
 ## Bug Prioritization Policy
 
@@ -66,7 +97,7 @@ PDS follows a bug/defect prioritization policy that is similar to that used by f
 | 2 |	Low |	Unlikely |	1% < X ≤ 10% |
 | 1 |	Very Low |	Very unlikely |	X ≤ 1% |
 
-
+---
 
 ## Help with Zenhub
 
@@ -76,8 +107,9 @@ repositories.
 -  [How to use Zenhub](https://help.zenhub.com/support/solutions/articles/43000010778-what-is-zenhub-an-intro-to-zenhub-in-github)
 -  [Zenhub Support](https://help.zenhub.com/support/home>)
 
-References
-----------
+---
+
+## References
 
 -  https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53
 -  https://help.github.com/en/enterprise/2.18/user/github/writing-on-github/autolinked-references-and-urls#issues-and-pull-requests
