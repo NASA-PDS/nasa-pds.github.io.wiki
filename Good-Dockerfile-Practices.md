@@ -17,7 +17,11 @@ RUN apt-get install -y maven subversion &&\
 and you don't need `svn` or `mvn` for the container to _actually run_, remove them later in the `Dockerfile`:
 
 ```Dockerfile
-RUN apt-get purge -y --auto-remove subversion maven && rm -rf /var/lib/apt/lists/*
+RUN apt-get install -y maven subversion &&\
+    svn checkout http://old.repo/old/code/tags/1.0.0 proj &&\
+    cd proj && mvn install &&\
+    cd .. && rm -r proj &&\
+    apt-get purge -y --auto-remove subversion maven && rm -rf /var/lib/apt/lists/*
 ```
 
 ☝️ Use as few `RUN` statements as possible. Each `RUN` adds a filesystem layer to the image, increasing its size. So instead of:
