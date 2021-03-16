@@ -14,7 +14,7 @@ RUN apt-get install -y maven subversion &&\
     cd .. && rm -r proj
 ```
 
-and you don't need `svn` or `mvn` for the container to _actually run_, remove them later in the `Dockerfile`:
+and you don't need `svn` or `mvn` for the container to _actually run_, remove them:
 
 ```Dockerfile
 RUN apt-get install -y maven subversion &&\
