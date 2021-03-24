@@ -1,3 +1,18 @@
+- [User Story Development](#user-story-development)
+  * [What is a user story?](#what-is-a-user-story-)
+  * [User Story Template](#user-story-template)
+  * [User Story Examples](#user-story-examples)
+  * [Acceptance Criteria](#acceptance-criteria)
+  * [Acceptance Criteria Template](#acceptance-criteria-template)
+- [Issue Creation Best Practices](#issue-creation-best-practices)
+- [Bug Prioritization Policy](#bug-prioritization-policy)
+- [Tracking Issue Backlog with Zenhub](#tracking-issue-backlog-with-zenhub)
+  * [Product Backlogs](#product-backlogs)
+  * [Release Backlog](#release-backlog)
+  * [Sprint Backlog](#sprint-backlog)
+  * [Help with Zenhub](#help-with-zenhub)
+- [References](#references)
+
 ## User Story Development
 
 The Agile equivalent for requirements, user stories are intended as a more user-friendly, user-focused method for describing the what, why, how, and who for system features and expected functionality.
