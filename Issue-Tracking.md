@@ -67,6 +67,7 @@ The PDS has used the article [“Naming Guide For Task, Bug, and User Story Titl
    -  Using references is a *HUGE* benefit in streamlining productivity,
       project management, provenance, and requirements/test
       traceability.
+
 ---
 
 ## Bug Prioritization Policy
@@ -99,10 +100,37 @@ PDS follows a bug/defect prioritization policy that is similar to that used by f
 
 ---
 
-## Help with Zenhub
+## Tracking Issue Backlog with Zenhub
 
-We use Zenhub to visualize all our tickets across Github.com
-repositories.
+We use Zenhub to visualize all our tickets across all our NASA-PDS Github repos. Because of the large number of projects and issues, the issues are organized into several different Kanban boards for hopefully more clear understanding of priority.
+
+### Product Backlogs
+
+The [product backlog](https://www.agilealliance.org/glossary/backlog/) is a list of the new features, changes to existing features, bug fixes, infrastructure changes or other activities that a team may deliver in order to achieve a specific outcome.
+
+These backlogs should be organized and prioritized so the team knows what should be considered heading into the next release planning effort.
+
+Here are the product backlog boards for the currently active PDS projects:
+
+| Product / Project Name | Workspace        | Applicable Repos  |
+| ---------------------- | ---------------- | ----------------- |
+| **Registry** | [Product Backlog - Registry](https://app.zenhub.com/workspaces/product-backlog---registry-6051029ebaec2d0012c7a3bf/board?repos=199739690,225741245,245216997,285893877,335064279,333155886,348105111) | pds-registry-app, archive-analytics, harvest, pds-registry-common, pds-registry-ingest, pds-registry-mgr-elastic, pds-registry-mgr-solr |
+| **DOI Service** | [Product Backlog - DOI Service](https://app.zenhub.com/workspaces/product-backlog---doi-service-60543ff2501ec700108cd24b/board?repos=236099103,296461390) | pds-doi-service, pds-doi-ui |
+| **PDS Web Modernization** | [Product Backlog - PDS UX](https://app.zenhub.com/workspaces/product-backlog---pds-ux-6036f24c667ba4001aba62d4/board?repos=267707436,267908922,282072737,282072810,190789452) | PDS.nasa.gov-UX, archive-viewer, pds-wds, pds-wds-react, pds-wds-web |
+| **All Others** | [Portfolio Backlog - All](https://app.zenhub.com/workspaces/portfolio-backlog---all-5c87e859b7a0872dd10b87c5/board?repos=319689157,348105111,190789452,260237835,348036702,186914179,287459055,287305105,295559533,225741245,247182582,192617533,258831504,258831302,281708564,344649941,290334234,258831173,236086558,236099103,296461390,248794079,245216997,335064279,333155886,285893877,199739690,268620006,285112581,253108483,272849847,200280392,251664703,170207812,267707436,282072810,282072737,256052135,267908922,193572640,198717028,193800615,342324700,260237803,225956031,276547328,211189958,84491609,306135197,321776702,295561071,298349535,308453222,198517222,193560281) (filter by individual repos) |  All |
+
+### Release Backlog
+
+The release backlog is the subset of themes and/or specific tasks from the product backlog(s) that a team targets to deliver during a release. These are decided upon during the release planning effort, and can be found in the `Release Backlog` swimlane of the Product Backlogs.
+
+### Sprint Backlog
+
+The [sprint backlog](https://www.agilealliance.org/glossary/sprint-backlog/) is the subset of product backlog that a team targets to deliver during a sprint in order to accomplish the sprint goal and make progress toward a desired outcome.
+
+[Sprint Backlog Workspace](https://app.zenhub.com/workspaces/sprint-backlog-6053ba71f2436f000efb94ca/board?repos=193560281,193800615,193572640,170207812,186914179,198717028,198517222,84491609,192617533,199739690,211189958,225741245,236086558,236099103,245216997,247182582,253108483,200280392,251664703,225956031,256052135,258831504,258831302,258831173,248794079,260237835,267707436,267908922,268620006,272849847,260237803,276547328,148506948,285112581,282072737,285893877,281708564,282072810,290334234,298349535,287305105,295559533,287459055,296461390,127038887,127350619,295561071,306135197,308453222,190789452,321776702,335064279,342324700,344649941,333155886,319689157,348105111,348036702,346503175,349191592) : Team should use this board to provide status on current work and look for the next items to work on.
+
+
+### Help with Zenhub
 
 -  [How to use Zenhub](https://help.zenhub.com/support/solutions/articles/43000010778-what-is-zenhub-an-intro-to-zenhub-in-github)
 -  [Zenhub Support](https://help.zenhub.com/support/home>)
