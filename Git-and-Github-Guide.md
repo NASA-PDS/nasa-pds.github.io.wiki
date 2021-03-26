@@ -1,14 +1,3 @@
-Git and Github
-==============
-
-<div class="toctree" maxdepth="3">
-
-/developer/github
-
-</div>
-
-------------------------------------------------------------------------
-
 Getting Started with Github
 ---------------------------
 
