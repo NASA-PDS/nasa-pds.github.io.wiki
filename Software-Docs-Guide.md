@@ -1,6 +1,3 @@
-SW Documentation
-================
-
 The following page will outline some best practices for PDS Software
 Documentation.
 
