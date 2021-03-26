@@ -2,9 +2,9 @@ Getting Started with Github
 ---------------------------
 
 Instead of reinventing the wheel, there are countless trainings online.
-Here are few good ones we have found: \*
-Lynda.com: https://www.lynda.com/Git-training-tutorials/1383-0.html \*
-TBD
+Here are few good ones we have found:
+* Lynda.com: https://www.lynda.com/Git-training-tutorials/1383-0.html
+* TBD
 
 Github Notifications
 --------------------
@@ -17,9 +17,7 @@ various activities that require your more immediate attention.
 ### Setup Notifications
 
 To ensure you are up-to-date with all things happening in repositories,
-check your [notification
-settings](https://github.com/settings/notifications) send you emails /
-mobile notifications when needed. For PDS development, at minimum,
+check your [notification settings](https://github.com/settings/notifications) send you emails mobile notifications when needed. For PDS development, at minimum,
 please check the following:
 
 -   **Participating:**  
@@ -35,8 +33,7 @@ from here: <https://github.com/watching> . From this page, you can
 determine what types of notifications you would like to receive from
 repositories you are watching.
 
-For more information on managing notifications, see the [Github
-documentation](https://help.github.jp/enterprise/2.11/user/articles/watching-and-unwatching-repositories/)
+For more information on managing notifications, see the [Github documentation](https://help.github.jp/enterprise/2.11/user/articles/watching-and-unwatching-repositories/)
 
 ### @mentions Email Filter
 
@@ -105,8 +102,7 @@ Org](https://github.com/NASA-PDS/) through Microsoft Exchange:
 
     [checked] Enabled
 
-Here is an example email filter for the [PDS-Data-Dictionaries Github
-Org](https://github.com/pds-data-dictionaries/) through Microsoft
+Here is an example email filter for the [PDS-Data-Dictionaries Github Org](https://github.com/pds-data-dictionaries/) through Microsoft
 Exchange:
 
     When a new message arrives that meets all these conditions:
@@ -123,9 +119,7 @@ Exchange:
 Commit Message Best Practices
 -----------------------------
 
-For commit message best practices, the PDS tries to follow these [Github
-Commit Messages
-Guidelines](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53)
+For commit message best practices, the PDS tries to follow these [Github Commit Messages Guidelines](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53)
 where possible.
 
 Once you have read through the guidelines, here are some highlights to
@@ -193,7 +187,7 @@ Issue Tracking
 --------------
 
 See more information at [PDS Issue Tracking
-Guide](pds_issue_tracking_guide.md)
+Guide](Issue-Tracking)
 
 Advanced Help
 -------------
@@ -201,8 +195,7 @@ Advanced Help
 ### Help With Rebasing
 
 Rebasing can get messy and be painful. We highly recommend reading this
-article on [The Golden Rule of
-Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing#the-golden-rule-of-rebasing).
+article on [The Golden Rule of Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing#the-golden-rule-of-rebasing).
 
 References
 ----------
