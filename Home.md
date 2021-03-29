@@ -40,6 +40,7 @@ The sidebar → has all the pages; below ↓ they're organized into topics.
     - Using GitHub Issues
     - Using Maven
     - [Dockerfile Practices](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Good-Dockerfile-Practices)
+    - [Java Exceptions Gotcha](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Java-Exceptions-Gotcha)
   - Schedule
   - Projects and Tasks
 </details>
