@@ -1,4 +1,5 @@
 - [Getting Started with Github](#getting-started-with-github)
+- [Creating a New Repo](#creating-a-new-repo)
 - [Github Notifications](#github-notifications)
   * [Setup Notifications](#setup-notifications)
   * [Managing Repository Notifications](#managing-repository-notifications)
@@ -18,6 +19,22 @@ Instead of reinventing the wheel, there are countless trainings online.
 Here are few good ones we have found:
 * Lynda.com: https://www.lynda.com/Git-training-tutorials/1383-0.html
 * TBD
+
+Creating a New Repo
+-------------------
+Creating a new repo under [NASA-PDS](https://github.com/NASA-PDS/) org is restricted to the @NASA-PDS/pds-software-pmc team.
+
+When creating a new repo, here are some things we should set by default for each repo:
+* Use template repo whenever possible:
+   * For non-Python repos: https://github.com/NASA-PDS/pds-template-repo-generic
+   * For Python repos: https://github.com/NASA-PDS/pds-template-repo-python
+* As needed, create new team for repo (e.g. `My New Repo Team`)
+* Add minimum team permissions:
+   * @NASA-PDS/pds-software-pmc - Admin access
+   * @NASA-PDS/pds-software-committers - Write access
+   * @NASA-PDS/my-new-repo-team - Admin access (if applicable)
+* Update README
+
 
 Github Notifications
 --------------------
