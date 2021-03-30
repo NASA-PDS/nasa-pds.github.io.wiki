@@ -1,3 +1,16 @@
+- [Getting Started with Github](#getting-started-with-github)
+- [Github Notifications](#github-notifications)
+  * [Setup Notifications](#setup-notifications)
+  * [Managing Repository Notifications](#managing-repository-notifications)
+  * [@mentions Email Filter](#-mentions-email-filter)
+  * [Pull Requests Review Requested Email Filter](#pull-requests-review-requested-email-filter)
+  * [Github Notifications Email Filter](#github-notifications-email-filter)
+- [Commit Message Best Practices](#commit-message-best-practices)
+- [Issue Tracking](#issue-tracking)
+- [Advanced Help](#advanced-help)
+  * [Help With Rebasing](#help-with-rebasing)
+- [References](#references)
+
 Getting Started with Github
 ---------------------------
 
