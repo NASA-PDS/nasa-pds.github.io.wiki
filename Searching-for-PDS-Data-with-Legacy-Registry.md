@@ -6,8 +6,11 @@
 Located at https://pds.nasa.gov/datasearch/keyword-search/, the Keyword Search provides a web access point for browsing through PDS data.
 
 > Note: When browsing for data in keyword search, you can always copy over the URL query from to the Web API to access the JSON input. For example:
+>
 > https://pds.nasa.gov/datasearch/keyword-search/search.jsp?q=target%3Amars&fq=facet_type%3A%221%2Cinvestigation%22&f.facet_type.facet.prefix=2%2Cinvestigation%2C
-> become
+>
+> becomes
+>
 > https://pds.nasa.gov/services/search/search?wt=json&q=target%3Amars&fq=facet_type%3A%221%2Cinvestigation%22&f.facet_type.facet.prefix=2%2Cinvestigation%2C
 
 # Using Web API
