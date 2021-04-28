@@ -6,27 +6,27 @@
 
 Located at https://pds.nasa.gov/datasearch/keyword-search/, the Keyword Search provides a web access point for browsing through PDS data.
 
-> Note: When browsing for data in keyword search, you can always copy over the URL query from to the Web API to access the JSON input. For example:
->
-> https://pds.nasa.gov/datasearch/keyword-search/search.jsp?q=target%3Amars&fq=facet_type%3A%221%2Cinvestigation%22&f.facet_type.facet.prefix=2%2Cinvestigation%2C
->
-> becomes
->
-> https://pds.nasa.gov/services/search/search?wt=json&q=target%3Amars&fq=facet_type%3A%221%2Cinvestigation%22&f.facet_type.facet.prefix=2%2Cinvestigation%2C
+**Note: When browsing for data in keyword search, you can always copy over the URL query from to the Web API to access the JSON input. For example:**
+
+    https://pds.nasa.gov/datasearch/keyword-search/search.jsp?q=target%3Amars&fq=facet_type%3A%221%2Cinvestigation%22&f.facet_type.facet.prefix=2%2Cinvestigation%2C
+
+**becomes**
+
+    https://pds.nasa.gov/services/search/search?wt=json&q=target%3Amars&fq=facet_type%3A%221%2Cinvestigation%22&f.facet_type.facet.prefix=2%2Cinvestigation%2C
 
 # Using Web API
 
 * [Find all targets](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context%20and%20data_class:Target):
 
-   https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context and data_class:Target 
+    https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context and data_class:Target 
 
 * [Find all missions / investigations](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context%20and%20data_class:Investigation):
 
-   https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context and data_class:Investigation
+    https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context and data_class:Investigation
 
 * [Find all instrument hosts (e.g. spacecraft)](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context%20and%20data_class:Instrument_Host)
 
-   https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context and data_class:Instrument_Host
+    https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context and data_class:Instrument_Host
 
 From this you can then see from an individual product, some of the data associated with a mission, instrument host, instrument, etc.
 
