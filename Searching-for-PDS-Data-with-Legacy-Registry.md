@@ -1,5 +1,6 @@
-- [Using Keyword](#using-web-api)
+- [Using Keyword Search](#using-web-api)
 - [Using Web API](#using-web-api)
+- [System Quirks](#system-quirks)
 
 # Using Keyword Search
 
@@ -69,7 +70,7 @@ Another good example of recently curated data is Cassini:
 
 TBD
 
-### Other Quirks
+# System Quirks
 
 The metadata for these context products can vary largely, here are a few tips:
 
