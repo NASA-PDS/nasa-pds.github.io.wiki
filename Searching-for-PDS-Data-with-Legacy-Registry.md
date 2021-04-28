@@ -16,15 +16,15 @@ Located at https://pds.nasa.gov/datasearch/keyword-search/, the Keyword Search p
 
 # Using Web API
 
-* [Find all targets](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context%20and%20data_class:Target):
+[Find all targets](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context%20and%20data_class:Target):
 
     https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context and data_class:Target 
 
-* [Find all missions / investigations](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context%20and%20data_class:Investigation):
+[Find all missions / investigations](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context%20and%20data_class:Investigation):
 
     https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context and data_class:Investigation
 
-* [Find all instrument hosts (e.g. spacecraft)](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context%20and%20data_class:Instrument_Host)
+[Find all instrument hosts (e.g. spacecraft)](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context%20and%20data_class:Instrument_Host)
 
     https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Context and data_class:Instrument_Host
 
