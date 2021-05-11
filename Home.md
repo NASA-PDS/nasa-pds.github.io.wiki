@@ -41,6 +41,7 @@ The sidebar → has all the pages; below ↓ they're organized into topics.
     - Using Maven
     - [Dockerfile Practices](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Good-Dockerfile-Practices)
     - [Java Exceptions Gotcha](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Java-Exceptions-Gotcha)
+    - [Markdown Guidelines](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Markdown-Guidelines)
   - Schedule
   - Projects and Tasks
 </details>
