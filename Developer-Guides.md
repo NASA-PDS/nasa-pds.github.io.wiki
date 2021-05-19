@@ -1,2 +1,15 @@
+## Git and Github Guides
 * [Git and Github Guide](Git-and-Github-Guide)
+* [Issue Tracking](Issue-Tracking)
 
+## Implementation Guides
+* [Good Dockerfile Practices](Good-Dockerfile-Practices)
+* [Java Exceptions Gotcha](Java-Exceptions-Gotcha)
+* [Markdown Guidelines](Markdown-Guidelines)
+
+## Meeting and Planning Guides
+* [PDS Team Meeting Guide](PDS-Team-Meeting-Guide)
+* [Release and Sprint Planning](Release-and-Sprint-Planning)
+
+## Procedures
+* [System Releases](System-Releases)
