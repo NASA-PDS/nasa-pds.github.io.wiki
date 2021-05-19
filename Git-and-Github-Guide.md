@@ -1,6 +1,5 @@
 - [Getting Started with Github](#getting-started-with-github)
 - [Creating a New Repo](#creating-a-new-repo)
-- [Developer GitHub Workflow](#developer-gitHub-workflow)
 - [Commit Message Best Practices](#commit-message-best-practices)
 - [Issue Tracking](#issue-tracking)
 - [Github Notifications](#github-notifications)
@@ -39,13 +38,6 @@ When creating a new repo, here are some things we should set by default for each
    * @NASA-PDS/pds-software-committers - Write access
    * @NASA-PDS/my-new-repo-team - Admin access (if applicable)
 * Update README
-
----
-
-Developer GitHub Workflow
--------------------------
-
-The PDS generally follows the [GitHub flow](https://guides.github.com/introduction/flow/), which is a lightweight, branch-based workflow that supports teams and projects where deployments are made regularly. The [guide here](https://guides.github.com/introduction/flow/) explains how and why GitHub flow works. Depending upon the application, we may skip the official "deploy" step, but there is usually some level of deployment, at least locally, in order to properly test the application.
 
 ---
 
