@@ -1,5 +1,6 @@
 - [Getting Started with Github](#getting-started-with-github)
 - [Creating a New Repo](#creating-a-new-repo)
+- [GitHub Workflow for Developers](#github-workflow-for-developers)
 - [Commit Message Best Practices](#commit-message-best-practices)
 - [Issue Tracking](#issue-tracking)
 - [Github Notifications](#github-notifications)
@@ -21,6 +22,13 @@ Instead of reinventing the wheel, there are countless trainings online.
 Here are few good ones we have found:
 * Lynda.com: https://www.lynda.com/Git-training-tutorials/1383-0.html
 * TBD
+
+---
+
+GitHub Workflow for Developers
+------------------------------
+
+The PDS generally follows the [GitHub flow](https://guides.github.com/introduction/flow/), which is a lightweight, branch-based workflow that supports teams and projects where deployments are made regularly. The [guide here](https://guides.github.com/introduction/flow/) explains how and why GitHub flow works. Depending upon the application, we may skip the official "deploy" step, but there is usually some level of deployment, at least locally, in order to properly test the application.
 
 ---
 
