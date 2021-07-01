@@ -47,16 +47,16 @@ When creating a new repo, here are some things we should set by default for each
    * @NASA-PDS/my-new-repo-team - Admin access (if applicable)
 * Update README and remove/replace any placeholder information.
 
-## Python Repos
+### Python Repos
 After you create the repo:
 1. Create the Pypi.org and test.pypi.org projects
 2. Add, at minimum, the following people to the project with Role = `Owner`:
-   a. jpadams
-   b. jdyoung
-   c. tloubrieu
-   d. nutjob
-   e. viviant
-   f. collinss-jpl
+   1. jpadams
+   2. jdyoung
+   3. tloubrieu
+   4. nutjob
+   5. viviant
+   6. collinss-jpl
 
 
 
