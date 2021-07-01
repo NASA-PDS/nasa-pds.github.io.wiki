@@ -45,6 +45,15 @@ When creating a new repo, here are some things we should set by default for each
    * @NASA-PDS/pds-software-pmc - Admin access
    * @NASA-PDS/pds-software-committers - Write access
    * @NASA-PDS/my-new-repo-team - Admin access (if applicable)
+* Setup `main` branch protections:
+   * Go to `Settings` ➡️ `Branches` ➡️ `Branch Protections` ➡️ `Branch Protections`
+   * Enter `Branch name pattern` = `main`
+   * Select:
+      * `Require pull request reviews before merging`
+      * `Restrict who can push to matching branches`
+      * `Allow force pushes`
+      * `Allow deletions`
+   * Click Create to submit
 * Update README and remove/replace any placeholder information.
 
 ### Python Repos
