@@ -39,13 +39,26 @@ Creating a new repo under [NASA-PDS](https://github.com/NASA-PDS/) org is restri
 When creating a new repo, here are some things we should set by default for each repo:
 * Use template repo whenever possible:
    * For non-Python repos: https://github.com/NASA-PDS/pds-template-repo-generic
-   * For Python repos: https://github.com/NASA-PDS/pds-template-repo-python
+   * For Python repos: https://github.com/NASA-PDS/pds-template-repo-python (see Python Repos for follow-on tasks)
 * As needed, create new team for repo (e.g. `My New Repo Team`)
 * Add minimum team permissions:
    * @NASA-PDS/pds-software-pmc - Admin access
    * @NASA-PDS/pds-software-committers - Write access
    * @NASA-PDS/my-new-repo-team - Admin access (if applicable)
-* Update README
+* Update README and remove/replace any placeholder information.
+
+## Python Repos
+After you create the repo:
+1. Create the Pypi.org and test.pypi.org projects
+2. Add, at minimum, the following people to the project with Role = `Owner`:
+   a. jpadams
+   b. jdyoung
+   c. tloubrieu
+   d. nutjob
+   e. viviant
+   f. collinss-jpl
+
+
 
 ---
 
