@@ -60,12 +60,13 @@ When creating a new repo, here are some things we should set by default for each
 After you create the repo:
 1. Create the Pypi.org and test.pypi.org projects
 2. Add, at minimum, the following people to the project with Role = `Owner`:
-   1. jpadams
-   2. jdyoung
-   3. tloubrieu
-   4. nutjob
-   5. viviant
-   6. collinss-jpl
+   1. pdsen-ci
+   2. jpadams
+   3. jdyoung
+   4. tloubrieu
+   5. nutjob
+   6. viviant
+   7. collinss-jpl
 
 
 
