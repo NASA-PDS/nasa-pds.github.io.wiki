@@ -22,4 +22,5 @@ _Rationale:_ The SPICE Toolkit source code is provided as open source via their 
 _Rationale:_ The SPICE Toolkit source code is provided as open source via their website [1].  The previously agreed upon open source license [2] limits open development and redistribution, and it is cost prohibitive to migrate to an open development framework and GitHub. This exemption will be reviewed at the next major release of the software.
 
 [1] https://naif.jpl.nasa.gov/naif/toolkit.html
+
 [2] https://naif.jpl.nasa.gov/naif/rules.html
