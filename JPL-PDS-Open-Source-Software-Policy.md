@@ -2,7 +2,10 @@
 The following _Open Source Software Policy_ has been approved as part of the JPL-PDS Node 2022-2027 Task Plan.
 
 ## Applicability
-This policy is only applicable to the JPL PDS Nodes, 
+This policy is applicable to the JPL-PDS Nodes:
+* Engineering Node (EN)
+* Navigational & Ancillary Information Facility (NAIF)
+* Cartography and Imaging Sciences Sub-Node at JPL (IMG)
 
 ## Open Source Software Policy
 Software funded and developed as part of the Jet Propulsion Laboratory’s Planetary Data System (PDS) Project shall be developed in the open from project initiation and made available to the public as Open Source Software (OSS). The OSS should be distributed under the Apache License, Version 2.0, or some other equivalent open license that is consistent with the definition of “Open Source” provided by the Open Source Initiative (https://opensource.org/osd) or meet the definition of “Free Software” provided by the Free Software Foundation (https://www.gnu.org/philosophy/free-sw.html). All OSS projects should be made publicly available and maintained in the NASA PDS GitHub (https://github.com/NASA-PDS) or an equivalent repository approved by the PDS Software Working Group. Each major release of the software must have a persistent identifier such as a Digital Object Identifier (DOI). The repository should include a code of conduct and a contributor’s guide for the project. For any activities covered in this Task Plan that are currently not open source, the applicable product owner shall develop an open source plan and timeline to complete transition to the NASA PDS GitHub/open source software framework.
