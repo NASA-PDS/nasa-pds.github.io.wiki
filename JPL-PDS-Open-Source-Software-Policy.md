@@ -14,7 +14,7 @@ Some software may be exempt from this policy for reasons such as export control,
  
 This policy is subject to change based upon future guidance from NASA Science Mission Directorate per open sourcing, archiving, and indexing of software.
 
-## Exemptions 
+## Exemptions
 ### Exemption from Apache 2.0 license or other license for SPICE Toolkit.
 _Rationale:_ The SPICE Toolkit source code is provided as open source via their website [1] with an open source license that limits redistribution [2]. The license was already agreed upon due to concerns over the security, backwards-compatibility, and quality of the software. This exemption will be reviewed at the next major release of the software.
  
