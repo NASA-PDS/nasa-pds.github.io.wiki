@@ -41,7 +41,7 @@ When creating a new repo, here are some things we should set by default for each
    * For non-Python repos: https://github.com/NASA-PDS/pds-template-repo-generic
    * For Python repos: https://github.com/NASA-PDS/pds-template-repo-python (see Python Repos for follow-on tasks)
 * As needed, create new team for repo (e.g. `My New Repo Team`)
-* Add minimum team permissions:
+* Add minimum team permissions. NOTE: beyond PDS Software PMC/Committers, individual repo teams are still in flux depending upon the repo.:
    * @NASA-PDS/pds-software-pmc - Admin access
    * @NASA-PDS/pds-software-committers - Write access
    * @NASA-PDS/my-new-repo-team - Admin access (if applicable)
