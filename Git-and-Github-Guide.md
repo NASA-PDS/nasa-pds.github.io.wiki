@@ -49,7 +49,10 @@ When creating a new repo, here are some things we should set by default for each
    * Go to `Settings` ➡️ `Branches` ➡️ `Branch Protections` ➡️ `Branch Protections`
    * Enter `Branch name pattern` = `main`
    * Select:
-      * `Require pull request reviews before merging`
+      * `Require pull request reviews before merging` with `Required approving reviews:1`
+      * `Require review from Code Owners`
+      * `Require status checks to pass before merging`
+      * `Require branches to be up to date before merging`
       * `Restrict who can push to matching branches`
       * `Allow force pushes`
       * `Allow deletions`
