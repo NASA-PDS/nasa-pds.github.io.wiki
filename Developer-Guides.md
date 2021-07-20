@@ -1,3 +1,5 @@
+This page provides an overview of helpful information for PDS developers, including guides for implementation, project management info, and links to documentation.
+
 ## Git and Github Guides
 * [Git and Github Guide](Git-and-Github-Guide)
 * [Issue Tracking](Issue-Tracking)
@@ -14,3 +16,6 @@
 ## Procedures
 * [System Releases](System-Releases)
 * [dLDD Release Procedures](dLDD-Release-Procedures)
+
+## New to PDS Engineering Node?
+See the [Getting Started With PDSEN](Getting-Started-With-PDSEN) page
