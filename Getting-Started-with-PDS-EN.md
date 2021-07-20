@@ -9,7 +9,7 @@ This page is intended as a starting portal for folks new to the PDS Engineering 
 * https://nasa-pds.github.io/ - our software website is here with our plans, RDDs, our software catalog, some other info
 
 ## Documentation and Projects
-* [Data Services Initiative](https://pds-engineering.jpl.nasa.gov/content/pds_data_services_initiative) - our new initiative for transforming the PDS into the future
-* [System Architecture and Requirements](https://pds-engineering.jpl.nasa.gov/content/key-documents) - Key docs of PDS4 and our system architecture/requirements
+* [Data Services Initiative](https://pds-engineering.jpl.nasa.gov/content/pds_data_services_initiative) (login-required) - our new initiative for transforming the PDS into the future
+* [System Architecture and Requirements](https://pds-engineering.jpl.nasa.gov/content/key-documents) (login-required) - Key docs of PDS4 and our system architecture/requirements
 * [I&T Resources](https://pds-engineering.jpl.nasa.gov/content/builds) - Build and I&T deliverables
-
+* [Internal Wiki](https://osr.jpl.nasa.gov/wiki/display/PDSEN/PDS+Engineering+Node+Home) (login-required) - Mostly used for operations processes, underlying system architecture, etc.
