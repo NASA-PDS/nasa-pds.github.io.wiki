@@ -18,4 +18,4 @@ This page provides an overview of helpful information for PDS developers, includ
 * [dLDD Release Procedures](dLDD-Release-Procedures)
 
 ## New to PDS Engineering Node?
-See the [Getting Started With PDSEN](Getting-Started-With-PDSEN) page
+See the [Getting Started With PDSEN](Getting-Started-With-PDS-EN) page
