@@ -29,6 +29,11 @@ A **good user story**  is:
 * **S**mall
 * **T**estable
 
+* Something the user wants
+* Not expected to be a complete requirement
+* Reminder to have a conversation with stakeholders
+* Pointer to workflows, spreadsheets, models, rules, etc.  Different sizes (Epic, Theme, Feature, Story)
+
 ### User Story Template
 **As a <user role>, I can <goal> so that <motivation>**
 
@@ -63,6 +68,14 @@ When I attempt to create an account
 Then I expect to receive a notification that I already have an account
 Then I expect to be forwarded to a login screen
 ```
+
+### What Make Good Acceptance Criteria?
+* States intent “what” not solution “how”
+    ✅ The customer can choose the shipping method
+    ❌ The customer can select the shipping method from a drop‐down
+* Independent of implementation
+* Clear unambiguous language
+* Rather high level (not every detail is documented)
 
 ---
 
