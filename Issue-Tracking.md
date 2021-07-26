@@ -66,8 +66,8 @@ Then I expect to be forwarded to a login screen
 
 ### What Make Good Acceptance Criteria?
 * States intent “what” not solution “how”
-    ✅ The customer can choose the shipping method
-    ❌ The customer can select the shipping method from a drop‐down
+   * ✅ The customer can choose the shipping method
+   * ❌ The customer can select the shipping method from a drop‐down
 * Independent of implementation
 * Clear unambiguous language
 * Rather high level (not every detail is documented)
