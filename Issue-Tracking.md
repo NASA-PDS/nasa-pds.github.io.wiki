@@ -29,11 +29,6 @@ A **good user story**  is:
 * **S**mall
 * **T**estable
 
-* Something the user wants
-* Not expected to be a complete requirement
-* Reminder to have a conversation with stakeholders
-* Pointer to workflows, spreadsheets, models, rules, etc.  Different sizes (Epic, Theme, Feature, Story)
-
 ### User Story Template
 **As a <user role>, I can <goal> so that <motivation>**
 
