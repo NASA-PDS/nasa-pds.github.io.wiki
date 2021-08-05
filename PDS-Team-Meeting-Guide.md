@@ -68,6 +68,7 @@ At the end of every sprint and the start of the next, we will have ~2 hour meeti
   * Review and move in progress tasks to next Sprint
   * Review the Release Backlog to see what is up next in priority for the next sprint, review the estimates, and come ready to discuss!
   * Review closed tickets from the sprint, and be ready to discuss.
+  * Identify tickets ready for I&T in `Closed`, move to `Done` column, tag with `i&t-backlog` label, and remove `sprint-backlog`
 
 * **Product Owner**
   * Triage any open tickets and add into the Product Backlog
