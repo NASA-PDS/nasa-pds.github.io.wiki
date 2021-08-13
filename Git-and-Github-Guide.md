@@ -43,7 +43,7 @@ When creating a new repo, here are some things we should set by default for each
 * Assign teams:
    * Always assign the `@NASA-PDS/pds-software-commiters` team and give it `write` acess
    * Always assign the `@NASA-PDS/pds-software-pmc` team and give it `admin` access
-   * Always assign the `@NASA-PDS/pds-operations` team and give it `admin access`
+   * Always assign the `@NASA-PDS/pds-operations` team and give it `admin` access
    * Optionally, give the repository any additional teams you create that should have write (or other) access, such as `My New Repo Team`.
 * Setup `main` branch protections:
    * Go to `Settings` → `Branches` → `Branch Protections` → `Branch Protections`
