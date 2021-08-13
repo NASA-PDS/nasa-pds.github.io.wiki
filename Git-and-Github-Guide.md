@@ -38,15 +38,15 @@ Creating a new repo under [NASA-PDS](https://github.com/NASA-PDS/) org is restri
 
 When creating a new repo, here are some things we should set by default for each repo:
 * Use template repo whenever possible:
-   * For non-Python repos: https://github.com/NASA-PDS/pds-template-repo-generic
+   * For Java repos: https://github.com/NASA-PDS/pds-template-repo-java
    * For Python repos: https://github.com/NASA-PDS/pds-template-repo-python (see Python Repos for follow-on tasks)
-* As needed, create new team for repo (e.g. `My New Repo Team`)
-* Add minimum team permissions. NOTE: beyond PDS Software PMC/Committers, individual repo teams are still in flux depending upon the repo.:
-   * @NASA-PDS/pds-software-pmc - Admin access
-   * @NASA-PDS/pds-software-committers - Write access
-   * @NASA-PDS/my-new-repo-team - Admin access (if applicable)
+* Assign teams:
+   * Always assign the `@NASA-PDS/pds-software-commiters` team and give it `write` acess
+   * Always assign the `@NASA-PDS/pds-software-pmc` team and give it `admin` access
+   * Always assign the `@NASA-PDS/pds-operations` team and give it `admin access`
+   * Optionally, give the repository any additional teams you create that should have write (or other) access, such as `My New Repo Team`.
 * Setup `main` branch protections:
-   * Go to `Settings` ➡️ `Branches` ➡️ `Branch Protections` ➡️ `Branch Protections`
+   * Go to `Settings` → `Branches` → `Branch Protections` → `Branch Protections`
    * Enter `Branch name pattern` = `main`
    * Select:
       * `Require pull request reviews before merging` with `Required approving reviews:1`
@@ -57,7 +57,7 @@ When creating a new repo, here are some things we should set by default for each
       * `Allow force pushes`
       * `Allow deletions`
    * Click Create to submit
-* Update README and remove/replace any placeholder information.
+* Update the `README.md` and remove/replace any placeholder information.
 
 ### Python Repos
 After you create the repo:
