@@ -40,11 +40,12 @@ When creating a new repo, here are some things we should set by default for each
 * Use template repo whenever possible:
    * For Java repos: https://github.com/NASA-PDS/pds-template-repo-java
    * For Python repos: https://github.com/NASA-PDS/pds-template-repo-python (see Python Repos for follow-on tasks)
+* Update CODEOWNERS with the applicable team that will manage the code, if different than `@NASA-PDS/pds-software-committers`
 * Assign teams:
-   * Always assign the `@NASA-PDS/pds-software-commiters` team and give it `write` acess
+   * Always assign the `@NASA-PDS/pds-software-committers` team and give it `write` access
    * Always assign the `@NASA-PDS/pds-software-pmc` team and give it `admin` access
    * Always assign the `@NASA-PDS/pds-operations` team and give it `admin` access
-   * Optionally, give the repository any additional teams you create that should have write (or other) access, such as `My New Repo Team`.
+   * Always assign the CODEOWNERS team(s) and give it `admin` access
 * Setup `main` branch protections:
    * Go to `Settings` → `Branches` → `Branch Protections` → `Branch Protections`
    * Enter `Branch name pattern` = `main`
