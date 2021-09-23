@@ -23,7 +23,7 @@ This document assumes:
     -   Use this to: `brew install maven` 3.8.2
     -   Also use this to: `brew install python@3.9`
 -   `PATH` contains the following directories:
-    -   `/usr/bin`, to find `git`
+    -   `/usr/bin`, to find `git`, `java`
     -   `/usr/local/bin`, to find `python3`, and `python3 -V` prints `Python 3.9.7` or so
     -   `/usr/local/opt/maven#3.5/bin`, to find `mvn`
 
