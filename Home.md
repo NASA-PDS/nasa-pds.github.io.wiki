@@ -44,6 +44,7 @@ The sidebar → has all the pages; below ↓ they're organized into topics.
     - [Markdown Guidelines](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Markdown-Guidelines)
   - Schedule
   - Projects and Tasks
+    - [Running the Latest PDS API (Registry API) Locally](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Running-the-Latest-PDS-API-(Registry-API)-Locally)
 </details>
 
 <details>
