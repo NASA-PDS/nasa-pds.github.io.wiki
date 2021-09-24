@@ -211,7 +211,7 @@ $ git clone https://github.com/NASA-PDS/pds-api-client.git
 $ cd pds-api-client
 $ java -jar $HOME/pds/openapi-generator/modules/openapi-generator-cli/target/openapi-generator-cli.jar \
     generate -g python-legacy -i swagger.json --package-name pds.api_client \
-    --additional-properties=packageVersion=9.8.7
+    --additional-properties=packageVersion=X.Y.Z
 ```
 Replace `X.Y.Z` with the version number you want to call your new package. Now install it into a Python virtual environment:
 ```console
