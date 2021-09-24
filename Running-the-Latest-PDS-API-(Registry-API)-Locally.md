@@ -54,7 +54,6 @@ OK, here we go.
 
 Set up and start an [Elasticsearch](https://www.elastic.co/elastic-stack/) server as follows:
 ```console
-$ cd ..         # Leave pds-registry-app
 $ mkdir es      # This will contain the Elasticsearch database
 $ mkdir output  # This'll have output files after we harvest metadata to fill the database
 $ docker container run \
@@ -68,7 +67,7 @@ $ docker container run \
    --volume $HOME/pds/es:/usr/share/elasticsearch/data \
    elasticsearch:7.10.1
 ```
-This will pull (if needed) an Elasticsearch image and start it up on ports 9200 and 9300 using the `es` subdirectory we made earlier to hold its database. It may take a few moments for Elasticsearch to start up. You can confirm it's running with:
+This will pull (if needed) an Elasticsearch image and start it as a container on ports 9200 and 9300 using the `es` subdirectory we made earlier to hold its database. It may take a few moments for Elasticsearch to start up. You can confirm it's running with:
 
     curl --silent 'http://localhost:9200/registry/_search?q=*' | json_pp
 
@@ -87,7 +86,7 @@ $ git clone https://github.com/NASA-PDS/pds-registry-app.git
 $ cd pds-registry-app
 $ docker image build --build-arg version_reg_app=latest --file Dockerfile.local --tag pds-registry-app:latest .
 ```
-This'll take a while. You'll have a new Docker image named `pds-registry-app:latest`. Don't bother with the `$(git rev-parse HEAD)` nonsense in the `pds-registry-app`'s README—that just creates more cleanup work later on.
+This'll take a while (4–20 minutes). You'll have a new Docker image named `pds-registry-app:latest`. Don't bother with the `$(git rev-parse HEAD)` nonsense in the `pds-registry-app`'s README—that just creates more cleanup work later on.
 
 You can re-create this image if you ever do a `git pull` and get newer changes, of course, overwriting your last `pds-registry-app:latest` tag.
 
@@ -108,12 +107,12 @@ The path `/var/local/registry/elastic/registry.json` exists in the image, so the
 
 you should get a new JSON response that indicates no hits (i.e., `"hits": []`). So the schema's set up, but we still need to fill Elasticsearch with data. That's a two step process: step one is to "harvest" science data and put it into the `$HOME/pds/output` directory.
 
-For some reason I cannot fathom _test data is included in the image_, and although that makes life easier, it's not the right way to build Docker images. Anyway, run this:
+For some reason I cannot fathom _test data is included in the image_, and although that makes life easier, it's not the right way to build Docker images 😬. Anyway, run this:
 
     docker container run \
         --rm \
         --network pds \
-        --volume /tmp/output:/var/local/harvest/output \
+        --volume $HOME/pds/output:/var/local/harvest/output \
         pds-registry-app:latest \
         harvest \
             -c /var/local/harvest/conf/examples/bundles.xml \
@@ -126,7 +125,7 @@ Step two is to "ingest" the transformed data into Elasticsearch:
     docker container run \
         --rm \
         --network pds \
-        --volume /tmp/output:/var/local/harvest/output \
+        --volume $HOME/pds/output:/var/local/harvest/output \
         pds-registry-app:latest \
             registry-manager \
                 load-data \
@@ -150,7 +149,7 @@ $ git clone https://github.com/NASA-PDS/registry-api-service.git
 $ cd registry-api-service
 $ docker image build --build-arg version=latest --file docker/Dockerfile.local --tag registry-api-service:latest .
 ```
-Again, this will take some time, but eventually you will get an image called `registry-api-service:latest`. And again, don't bother with the `$(git rev-parse HEAD)` flapdoodle as suggested in the README. You'll then need to edit the `application.properties`. Make a copy into the parent directory and edit it:
+Again, this will take some time (2–20 minutes), but eventually you will get an image called `registry-api-service:latest`. And again, don't bother with the `$(git rev-parse HEAD)` flapdoodle as suggested in the README. You'll then need to edit the `application.properties`. Make a copy into the parent directory and edit it:
 ```console
 $ cp src/main/resources/application.properties ..
 $ cd ..
