@@ -46,6 +46,8 @@ When creating a new repo, here are some things we should set by default for each
    * Always assign the `@NASA-PDS/pds-software-pmc` team and give it `admin` access
    * Always assign the `@NASA-PDS/pds-operations` team and give it `admin` access
    * Always assign the CODEOWNERS team(s) and give it `admin` access
+* Enable GitHub pages:
+   * From `Settings` → `Pages` → Branch `gh-pages`, 📁 `/ Root`, then click <kbd>Save</kbd>
 * Setup `main` branch protections:
    * Go to `Settings` → `Branches` → `Branch Protections` → `Branch Protections`
    * Enter `Branch name pattern` = `main`
