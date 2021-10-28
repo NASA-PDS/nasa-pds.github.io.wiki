@@ -7,7 +7,8 @@
   * [Setup Notifications](#setup-notifications)
   * [Managing Repository Notifications](#managing-repository-notifications)
   * [@mentions Email Filter](#-mentions-email-filter)
-  * [Pull Requests Review Requested Email Filter](#pull-requests-review-requested-email-filter)
+  * [Pull Requests Review Requested Self Email Filter](#pull-requests-review-requested-self-email-filter)
+  * [Pull Requests Review Requested Team Email Filter](#pull-requests-review-requested-team-email-filter)
   * [Github Notifications Email Filter](#github-notifications-email-filter)
 - [Advanced Help](#advanced-help)
   * [Help With Rebasing](#help-with-rebasing)
@@ -129,11 +130,10 @@ Here is an example email filter from Microsoft Exchange:
 
     [checked] Enabled
 
-### Pull Requests Review Requested Email Filter
+### Pull Requests Review Requested Self Email Filter
 
-In order to prioritize pull request reviews above other Github email
-notifications, this email filter will help you pull out emails where
-your review is requested.
+In order to prioritize pull request reviews where you are explicitly called out above other Github email
+notifications, this email filter will help you pull out emails where your review is requested.
 
 Note: This applies to both personal reviews and reviews requested of a
 team you belong to.
@@ -141,12 +141,32 @@ team you belong to.
 Here is an example email filter from Microsoft Exchange:
 
     When a new message arrives that meets all these conditions:
-      Body     Contains    your review
+      Body     Contains    requested your review
       Sent To  Contains    review_requested@noreply.github.com
       From     Is          notifications@github.com
 
     Do the following:
       Move to Folder      Github-@reviews (you will need to create this folder)
+
+    [checked] Do not apply other rules to message that meet the same conditions
+
+    [checked] Enabled
+
+### Pull Requests Review Requested Team Email Filter
+
+In order to prioritize pull request reviews for Github teams that you are apart of above other Github email notifications, this email filter will help you pull out emails where your review is requested.
+
+Note: This applies to both personal reviews and reviews requested of a
+team you belong to.
+
+Here is an example email filter from Microsoft Exchange:
+
+    When a new message arrives that meets all these conditions:
+      Sent To  Contains    review_requested@noreply.github.com
+      From     Is          notifications@github.com
+
+    Do the following:
+      Move to Folder      Github-@reviews-team (you will need to create this folder)
 
     [checked] Do not apply other rules to message that meet the same conditions
 
