@@ -84,6 +84,14 @@ After you create the repo:
    8. MJJoyce
 
 
+### DOI Assignment
+
+If the DOI assignment webhook was set up above (and the `.zenodo.json` file created), then each time a release is made (whether automatically or by hand), a new digital object identifier will be assigned to the release (and one assigned _one time only_ to the entire repository, called a "concept DOI"). Once a DOI is assigned, you can add a badge to the repository's README by adding (using Markdown syntax) the following:
+```markdown
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+```
+Replace `XXXXXXX` with the concept DOI that got assigned.
+
 
 ---
 
