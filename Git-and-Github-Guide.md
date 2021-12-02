@@ -61,6 +61,13 @@ When creating a new repo, here are some things we should set by default for each
       * `Allow force pushes`
       * `Allow deletions`
    * Click Create to submit
+* Add the DOI assignment webhook (only for repositories that should have [digital object identifiers](https://www.doi.org/) assigned to releases):
+   * Go to [Zenodo](https://zenodo.org/) and click Login
+   * Log in with GitHub; use the PDS Engineering Node Continuous Integration account, `pdsen-ci`. You can use your own account, however, Zenodo makes frequent use of the GitHub API and those calls will be charged to your own account. If you are concerned about API limits, use the `pdsen-ci` account instead.
+   * From the profile menu (upper right), click the ▼ and choose `GitHub`.
+   * Find the new repository under "Repositories" and slide the switch from `Off` to `On`.
+   * On GitHub or in a clone of the new repository, create a new file `.zenodo.json` with this single line—`{"license": "Apache-2.0", "communities": [{"identifier": "nasa-pds"}]}`—and commit this change.
+`
 * Update the `README.md` and remove/replace any placeholder information.
 
 ### Python Repos
