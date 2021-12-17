@@ -37,6 +37,13 @@ Creating a New Repo
 -------------------
 Creating a new repo under [NASA-PDS](https://github.com/NASA-PDS/) org is restricted to the @NASA-PDS/pds-software-pmc team.
 
+New repositories can be of 3 types:
+* **library**: a re-usable piece of code. The CICD must publish stable versions on artifactories such as maven, pypi, npm...
+* **micro-service**: an elementary component which will run as a service. The CICD must publish stable version on a docker image repository (e.g. docker hub, AWS/ECR)
+* **application**: a user facing application. The repository contains, user's manual, integration tests and deployment scripts configuration (e.g. docker-compose, terraform...). Applications can either refer to libraries and microservices but can also contain their own code.
+
+
+
 When creating a new repo, here are some things we should set by default for each repo:
 * Use template repo whenever possible:
    * For Java repos: https://github.com/NASA-PDS/pds-template-repo-java
