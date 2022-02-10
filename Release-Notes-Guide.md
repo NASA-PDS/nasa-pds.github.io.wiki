@@ -30,8 +30,8 @@ Because of all this, I don't see a good way to automate it. I'd have a good tech
 
 > ### Improvements
 > * Improved the file attachment interface so that a newly added item shows up immediately and displays progress uploading the file.
-> * Attachments now maintain a consistent order between view mode and edit mode. {#5555}
-> * Attachments are now included during export. {#5530}
+> * Attachments now maintain a consistent order between view mode and edit mode.
+> * Attachments are now included during export.
 > * Improved iCloud export for one-time passwords so that we export a proper otpauth URL when we only have a raw secret value in 1Password.
 > * Added a dismiss button to the migration offer and a way to bring it back via Help menu.
 
