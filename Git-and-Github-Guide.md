@@ -84,11 +84,11 @@ After you create the repo:
    1. pdsen-ci
    2. jpadams
    3. jdyoung
-   4. tloubrieu-jpl
+   4. tloubrieu
    5. nutjob
    6. viviant
    7. collinss-jpl
-   8. MJJoyce
+
 
 
 ### DOI Assignment
