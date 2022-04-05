@@ -200,10 +200,16 @@ This email filter will pull all discussion-related notifications into a folder.
 
 NOTE: Make sure the @mentions filter comes before this one.
 
-* Subject contains "(Discussion #"
-* From is notifications@github.com
-* Move to folder Github-@discussions (you will need to create this email folder before creating this rule)
+    When a new message arrives that meets all these conditions:
+      Subject     Contains    "(Discussion #"
+      From     Contains    notifications@github.com
 
+    Do the following:
+      Move to Folder      Github-@discussions (you will need to create this folder)
+
+    [checked] Do not apply other rules to message that meet the same conditions
+
+    [checked] Enabled
 
 ### Github Notifications Email Filter
 
