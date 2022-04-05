@@ -194,6 +194,16 @@ Here is an example email filter from Microsoft Exchange:
 
     [checked] Enabled
 
+### Github Discussions Email Filter
+This email filter will pull all discussion-related notifications into a folder.
+
+NOTE: Make sure the @mentions filter comes before this one.
+
+* Subject contains "(Discussion #"
+* From is notifications@github.com
+* Move to folder Github-@discussions (you will need to create this email folder before creating this rule)
+
+
 ### Github Notifications Email Filter
 
 This email filter is intended to be a catchall for remaining github
