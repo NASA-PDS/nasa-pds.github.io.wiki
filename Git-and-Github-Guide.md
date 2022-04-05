@@ -9,6 +9,7 @@
   * [@mentions Email Filter](#-mentions-email-filter)
   * [Pull Requests Review Requested Self Email Filter](#pull-requests-review-requested-self-email-filter)
   * [Pull Requests Review Requested Team Email Filter](#pull-requests-review-requested-team-email-filter)
+  * [Github Discussions Email Filter](#github-discussions-email-filter)
   * [Github Notifications Email Filter](#github-notifications-email-filter)
 - [Advanced Help](#advanced-help)
   * [Help With Rebasing](#help-with-rebasing)
