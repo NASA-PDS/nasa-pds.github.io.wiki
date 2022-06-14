@@ -30,7 +30,29 @@ Located at https://pds.nasa.gov/datasearch/keyword-search/, the Keyword Search p
 
 From this you can then see from an individual product, some of the data associated with a mission, instrument host, instrument, etc.
 
-### Simple Example (Good Data)
+[Find all Collections](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Collection)
+
+```bash
+curl --location --request GET "https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Collection"
+```
+
+[Find all Bundles](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Bundle)
+```bash
+curl --location --request GET "https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Bundle"
+```
+
+[Find all PDS3 Data Sets](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Data_Set_PDS3)
+```bash
+curl --location --request GET "https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Data_Set_PDS3"
+```
+
+[Find all "data sets" (e.g. Collections, PDS3 Data Sets)](https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Collection%20or%20product_class:Product_Bundle%20or%20product_class:Product_Data_Set_PDS3)
+
+```bash
+curl --location --request GET "https://pds.nasa.gov/services/search/search?wt=json&q=product_class:Product_Collection%20or%20product_class:Product_Bundle%20or%20product_class:Product_Data_Set_PDS3"
+```
+
+### Simple Product Search
 
 From the OSIRIS-REX mission metadata:
 
