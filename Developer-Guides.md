@@ -7,6 +7,7 @@ This page provides an overview of helpful information for PDS developers, includ
 ## Implementation Guides
 * [Good Dockerfile Practices](Good-Dockerfile-Practices)
 * [Java Exceptions Gotcha](Java-Exceptions-Gotcha)
+* [Java Code Style Guide](Java-Code-Style-Guide)
 * [Markdown Guidelines](Markdown-Guidelines)
 
 ## Meeting and Planning Guides
