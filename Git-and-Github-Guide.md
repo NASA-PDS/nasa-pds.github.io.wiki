@@ -11,6 +11,7 @@
   * [Pull Requests Review Requested Team Email Filter](#pull-requests-review-requested-team-email-filter)
   * [Github Discussions Email Filter](#github-discussions-email-filter)
   * [Github Notifications Email Filter](#github-notifications-email-filter)
+- [Git Secrets](#git-secrets)
 - [Advanced Help](#advanced-help)
   * [Help With Rebasing](#help-with-rebasing)
 - [References](#references)
@@ -247,6 +248,18 @@ Exchange:
     [checked] Do not apply other rules to message that meet the same conditions
 
     [checked] Enabled
+
+## Git Secrets
+
+Accidentally committing a change that contains a credential—such as a password or API key—is regrettable but avoidable thanks to [Git Secrets](https://github.com/awslabs/git-secrets). The Engineering Node's template repositories include support for Git Secrets in their pre-commit hooks.
+
+However, one extra step must be done one time only: setting up your Git global configuration to understand the patterns of secrets to avoid and those to allow. Doing so is easy:
+
+1. Install [Git Secrets](https://github.com/awslabs/git-secrets#installing-git-secrets)
+2. Run `git secrets --register-aws --global`
+
+This adds patterns to your `~/.gitconfig` so that commits and commit messages that contain AWS secrets will be aborted. You can edit your `~/.gitconfig` (or use `git secrets --add`) to include more patterns to watch out for.
+
 
 Commit Message Best Practices
 -----------------------------
