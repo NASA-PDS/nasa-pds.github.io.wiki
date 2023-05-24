@@ -75,18 +75,36 @@ At the end of every sprint and the start of the next, we will have ~2 hour meeti
   * Update priorities of stories in Release Backlog and Product Backlog
   * Review closed tickets from the sprint, and be ready to discuss.
 
-### Meeting Agenda
+### Meeting Info
 
-#### Part One – Show and Tell
+#### When is it?
 
-Each team member (or 1 person from each project being worked on) talks about what they’ve been up to this sprint. A demo, slide presentation, some web page update, wiki docs, whatever. Get some feedback from the team.
+Every 3 weeks, on Thursdays at 2pm PDT
 
-**Feel free to have some fun with it!**
+#### Who is it for ?
 
-#### Part Duex – The Plan
-Walk-through the release backlog for each product, and discuss with team what's up next, dependencies, missing related stories, etc.
+* developers
+* product owner
+* I&T personal & management
+* operation personal & management
+* cloud migration management
+* key users in discipline node
 
-_Hopefully this part will not be too boring for everyone. I know we are fairly distributed across numerous tasks, but feel free to chime in, even on tasks you are not currently working on._
+#### What is it for?
+
+Sprint reviews are used to communicate on the tasks the dev team has been working on during the latest sprint (3 weeks):
+
+* **Done tasks:** a demo or some kind of presentation (web page, wiki docs, slide ...) of the outcome of the task
+* **Uncompleted tasks:** short status, percentage of completion, reason for not being complete.
+
+Since it is a review, we expect anyone to give feedback on anyone's work, in a convivial way. For example someone working on UI can ask question on the Nucleus.
+
+We want the sprint review to be as lively and decontracted as can be.
+
+#### Agenda template
+
+Demos: The demo will be added to the agenda the morning of the review at the latest. Each will be 5 minutes or less + questions.
+Uncompleted tasks: Walk through burndown report and discuss status
 
 ---
 
