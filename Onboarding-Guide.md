@@ -19,26 +19,26 @@ PDS = Planetary Data Systems
  
 ### Overview and Getting started
 https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Getting-Started-with-PDS-EN
- 
-Architecture Diagram :[ https://lucid.app/lucidchart/9489e1e8-6947-479e-8435-3739f4b4ad36/edit?viewport_loc=-1097%2C-577%2C4235%2C2115%2C0_0&invitationId=inv_c0b99403-6a38-4d31-90f2-175269158be9](https://lucid.app/lucidchart/9489e1e8-6947-479e-8435-3739f4b4ad36/edit?viewport_loc=-1097%2C-577%2C4235%2C2115%2C0_0&invitationId=inv_c0b99403-6a38-4d31-90f2-175269158be9)
- 
-Nucleus - running on docker containers
-○ Backend to ingest data and publish to registry
-○ Pulls data from CI/CD
+
+* Architecture Diagram :[ https://lucid.app/lucidchart/9489e1e8-6947-479e-8435-3739f4b4ad36/edit?viewport_loc=-1097%2C-577%2C4235%2C2115%2C0_0&invitationId=inv_c0b99403-6a38-4d31-90f2-175269158be9](https://lucid.app/lucidchart/9489e1e8-6947-479e-8435-3739f4b4ad36/edit?viewport_loc=-1097%2C-577%2C4235%2C2115%2C0_0&invitationId=inv_c0b99403-6a38-4d31-90f2-175269158be9)
+
+* Nucleus - running on docker containers
+  * Backend to ingest data and publish to registry
+  * Pulls data from CI/CD
 Registry - provides search interface for the users
-○ DOI service sits in front of the Registry
-CloudWatch - need to create a dashboard for logging and monitoring
- 
-Git Repo :[ https://github.com/NASA-PDS](https://github.com/NASA-PDS)
-Sprint Backlog :[ https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Zenhub-Guide#workspaces/sprint-backlog-6053ba71f2436f000efb94ca/board](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Zenhub-Guide#workspaces/sprint-backlog-6053ba71f2436f000efb94ca/board)
- 
-CI/CD architecture :  https://lucid.app/lucidchart/2f51450a-ea74-4622-b0df-ce246142f885/edit?invitationId=inv_d1d662ea-8855-4f01-be85-df1c296dd555
- 
-Desired EN Deployment Lifecycle and Venues :  https://lucid.app/lucidchart/20488354-9ead-46c0-8d86-f44c7604ca98/edit?invitationId=inv_d870c829-346b-4bf7-8146-181712b3e178
- 
-See https://docs.google.com/document/d/1B_ccWqa2R5Vx6vhtRYymbXep8swOAN9A3oC0s8dnk70/
- 
-Project Metadata Link :[ https://pds.nasa.gov/data/pds4/](https://pds.nasa.gov/data/pds4/)
+  * DOI service sits in front of the Registry
+* CloudWatch - need to create a dashboard for logging and monitoring
+
+* Git Repo : [https://github.com/NASA-PDS](https://github.com/NASA-PDS)
+* Sprint Backlog : [https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Zenhub-Guide#workspaces/sprint-backlog-6053ba71f2436f000efb94ca/board](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Zenhub-Guide#workspaces/sprint-backlog-6053ba71f2436f000efb94ca/board)
+
+* CI/CD architecture :  https://lucid.app/lucidchart/2f51450a-ea74-4622-b0df-ce246142f885/edit?invitationId=inv_d1d662ea-8855-4f01-be85-df1c296dd555
+
+* Desired EN Deployment Lifecycle and Venues :  https://lucid.app/lucidchart/20488354-9ead-46c0-8d86-f44c7604ca98/edit?invitationId=inv_d870c829-346b-4bf7-8146-181712b3e178
+
+* See https://docs.google.com/document/d/1B_ccWqa2R5Vx6vhtRYymbXep8swOAN9A3oC0s8dnk70/
+
+* Project Metadata Link : [https://pds.nasa.gov/data/pds4/](https://pds.nasa.gov/data/pds4/)
  
 ### GitHub Teams :
 * [PDS Software Committers](https:/github.com/orgs/NASA-PDS/teams/pds-software-committers)
