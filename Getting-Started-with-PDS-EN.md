@@ -1,7 +1,7 @@
 This page is intended as a starting portal for folks new to the PDS Engineering Node to hopefully gain a better understanding of what we are doing, how we do it, and fun facts/tips to help get up to speed. This should be a living document that is improved and updated as new resources are identified. Come across something that is missing? Update 😄 .
 
 ## Onboarding Guide
-* [PDS Onboarding](https://drive.google.com/drive/folders/14fC4DGsMOpXLpmySJxtDRjEFK5zJyPj5) - This guide is specifically for someone who's new to PDS project.
+* [PDS Onboarding](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Onboarding-Guide) - This guide is specifically for someone who's new to PDS project.
 
 ## Developer Info
 * [Developer Guides](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Developer-Guides) - PDS developer guides with implementation helpers, as well as links to lots of dev-related things, processes, guidelines, and needed tools (e.g. Zenhub)
