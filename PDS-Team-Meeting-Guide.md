@@ -59,7 +59,8 @@ At the end of every sprint and the start of the next, we will have ~2 hour meeti
 
 ### Meeting Prep Checklists
 * **Team Members**
-  * Prepare something short (~5 minutes) to present to the team the complete tasks (EPICs, design analysis...). Demo, slides, online docs, crazy data visualization, whatever. **Feel free to have some fun with it!** Add your demo in the agenda at https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Sprint-Review-Agenda
+  * Prepare something short (~5 minutes) to present to the team the complete tasks (EPICs, design analysis...). Demo, slides, online docs, crazy data visualization, whatever. **Feel free to have some fun with it!** 
+  * Add your demo in the agenda at https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Sprint-Review-Agenda
   * Status on the open stories
   * Take a few moments to revise estimates on current in progress tickets, as needed.
   * Review the Release Backlog to see what is up next in priority for the next sprint, review the estimates, and come ready to discuss!
