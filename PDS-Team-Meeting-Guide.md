@@ -59,8 +59,8 @@ At the end of every sprint and the start of the next, we will have ~2 hour meeti
 
 ### Meeting Prep Checklists
 * **Team Members**
-  * Status your open stories in the issue comments.
-  * If possible, prepare something short (~5-7 minutes) to present to the team. Demo, slides, online docs, crazy data visualization, whatever. **Feel free to have some fun with it!**
+  * Prepare something short (~5 minutes) to present to the team the complete tasks (EPICs, design analysis...). Demo, slides, online docs, crazy data visualization, whatever. **Feel free to have some fun with it!**
+  * Status on the open stories
   * Take a few moments to revise estimates on current in progress tickets, as needed.
   * Review the Release Backlog to see what is up next in priority for the next sprint, review the estimates, and come ready to discuss!
 
@@ -97,14 +97,14 @@ Sprint reviews are used to communicate on the tasks the dev team has been workin
 * **Done tasks:** a demo or some kind of presentation (web page, wiki docs, slide ...) of the outcome of the task
 * **Uncompleted tasks:** short status, percentage of completion, reason for not being complete.
 
-Since it is a review, we expect anyone to give feedback on anyone's work, in a convivial way. For example someone working on UI can ask question on the Nucleus.
+Since it is a review, we expect anyone to give feedback on anyone's work, in a convivial way. For example, someone working on UI can ask question on the Nucleus.
 
-We want the sprint review to be as lively and decontracted as can be.
+We want the sprint review to be as lively and convivial as can be.
 
 #### Agenda template
 
 Demos: The demo will be added to the agenda the morning of the review at the latest. Each will be 5 minutes or less + questions.
-Uncompleted tasks: Walk through burndown report and discuss status
+Uncompleted tasks: Walk through burn down report and discuss status
 
 ---
 
