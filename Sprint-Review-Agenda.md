@@ -4,6 +4,8 @@
 
 list to be completed the morning of the Sprint review.
 
+- LLMs for PDS, internship plan (Amanda)
+- Registry-api notebooks reaching our user's community (Joaquin)
 - Registry-api postman tests reports in TestRail (Sean)
 - Latest development of the Search Prototype (Eddie)
 
