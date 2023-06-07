@@ -11,6 +11,15 @@ list to be completed the morning of the Sprint review.
 - Continuous Deployment with terraform on NGAP (Sagar)
 - Latest development of the Search Prototype (Eddie)
 
+- Nucleus (Ramesh):
+    - share data between steps
+    - logging organization and presentation to users/operators 
+- Registry-sweeper, what is does, how it is deployed (Alex)
+- Miscellaneous:
+    - B13.1 software release (Thomas)
+    - JPL logo on PDS ENG wordpress (Catherine)
+
+
 
 ## Other significant blocked or non completed tasks
 
