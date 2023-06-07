@@ -2,7 +2,10 @@
 
 ## Demos
 
-list to be completed the morning of the Sprint review 
+list to be completed the morning of the Sprint review.
+
+- Registry-api postman tests reports in TestRail (Sean)
+- Latest development of the Search Prototype (Eddie)
 
 ## Other significant blocked or non completed tasks
 
