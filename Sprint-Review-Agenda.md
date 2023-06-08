@@ -29,6 +29,6 @@ The demos are 5 minutes max but less is also ok, with short word on something wh
 
 
 
-## Other significant blocked or non completed tasks
+## Other significant blocked tasks
 
 TBC during the meeting
