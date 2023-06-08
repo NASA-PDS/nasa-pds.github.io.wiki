@@ -22,7 +22,6 @@ The demos are 5 minutes max but less is also ok, with short word on something wh
 - **Continuous Deployment** with terraform on NGAP (Sagar) 5'
 - Registry-api postman tests reports in TestRail (Sean) 5'
 
-- **Validate** handle imaginary numbers and other improvements (Al, Jordan) 5'
 - **Miscellaneous**, 1 screenshot each: 5'
     - B13.1 software release (Thomas)
     - JPL logo on PDS ENG wordpress (Catherine)
