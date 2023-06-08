@@ -15,7 +15,7 @@ list to be completed the morning of the Sprint review.
     - share data between steps
     - logging organization and presentation to users/operators 
 - Registry-sweeper, what is does, how it is deployed (Alex) 5'
-- Validate handle imaginary 
+- Validate handle imaginary numbers and other improvements (Al, Jordan) 5'
 - Miscellaneous, 1 screenshot each: 5'
     - B13.1 software release (Thomas)
     - JPL logo on PDS ENG wordpress (Catherine)
