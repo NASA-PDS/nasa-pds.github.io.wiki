@@ -4,18 +4,19 @@
 
 list to be completed the morning of the Sprint review.
 
-- LLMs for PDS, internship plan (Amanda)
-- Registry-api notebooks reaching our user's community (Joaquin)
-- New test dataset for registry integration tests (Thomas)
-- Registry-api postman tests reports in TestRail (Sean)
-- Continuous Deployment with terraform on NGAP (Sagar)
-- Latest development of the Search Prototype (Eddie)
+- LLMs for PDS, internship plan (Amanda) 5'
+- Registry-api notebooks reaching our user's community (Joaquin) 5'
+- New test dataset for registry integration tests (Thomas) 5'
+- Registry-api postman tests reports in TestRail (Sean) 5'
+- Continuous Deployment with terraform on NGAP (Sagar) 5'
+- Latest development of the Search Prototype (Eddie) 5'
 
-- Nucleus (Ramesh):
+- Nucleus (Ramesh): 5'
     - share data between steps
     - logging organization and presentation to users/operators 
-- Registry-sweeper, what is does, how it is deployed (Alex)
-- Miscellaneous:
+- Registry-sweeper, what is does, how it is deployed (Alex) 5'
+- Validate handle imaginary 
+- Miscellaneous, 1 screenshot each: 5'
     - B13.1 software release (Thomas)
     - JPL logo on PDS ENG wordpress (Catherine)
 
