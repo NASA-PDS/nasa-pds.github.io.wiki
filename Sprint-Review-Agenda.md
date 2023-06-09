@@ -1,5 +1,7 @@
 # Sprint 20230608
 
+Recording: https://jpl365prod-my.sharepoint.com/:v:/r/personal/jordan_h_padams_jpl_nasa_gov/Documents/Recordings/PDS%20Sprint%20Review-20230608_142204-Meeting%20Recording.mp4?csf=1&web=1&e=sbjoHr
+
 ## Demos
 
 List to be completed the morning of the Sprint review. 
