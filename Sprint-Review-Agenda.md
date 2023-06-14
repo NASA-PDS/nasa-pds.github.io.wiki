@@ -8,29 +8,36 @@ List to be completed the morning of the Sprint review.
 
 The demos are 5 minutes max but less is also ok, with short word on something which was completed, a screenshot, an explanation of what it is useful for:
 
-[] Latest development of the **Search** Prototype (Eddie, presented by Thomas) 5'
-[] LLMs for PDS, internship plan (Amanda) 5'
- **Nucleus** (Ramesh): 5'
+- Latest development of the **Search** Prototype (Eddie, presented by Thomas) 5'
+- LLMs for PDS, internship plan (Amanda) 5'
+- **Nucleus** (Ramesh): 5'
     [] share data between steps
     [] logging organization and presentation to users/operators 
 
 
 - New test dataset for **Registry** integration tests (Thomas) 5'
-- Registry-sweeper, what it does, how it is deployed (Alex) 5'
 - Registry-api notebooks reaching our user's community (Joaquin) 5'
 - New health check end-point (Jimmie) 5'
-
-
-- **Continuous Deployment** with terraform on NGAP (Sagar) 5'
-- Registry-api postman tests reports in TestRail (Sean) 5'
 
 - **Miscellaneous**, 1 screenshot each: 5'
     - B13.1 software release (Thomas)
     - JPL logo on PDS ENG wordpress (Catherine)
     - Organize a happy hour and hurt oneself so not to be sure to attend (Jordan)
 
-
+Pushed to next sprint review because of training or sickness:
+- Registry-sweeper, what it does, how it is deployed (Alex) 5'
+- **Continuous Deployment** with terraform on NGAP (Sagar) 5'
+- Registry-api postman tests reports in TestRail (Sean) 5'
 
 ## Other significant blocked tasks
 
-TBC during the meeting
+Detailed review of the remaining open ticket by Thomas and Jordan.
+Next sprint only blockers should be raised by the team. Thomas and Jordan will review the remaining tickets offline or in a different meeting.
+
+# Sprint 20230629
+
+Demos:
+
+- Registry-sweeper, what it does, how it is deployed (Alex) 5'
+- **Continuous Deployment** with terraform on NGAP (Sagar) 5'
+- Registry-api postman tests reports in TestRail (Sean) 5'
