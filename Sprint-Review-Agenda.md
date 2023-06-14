@@ -36,7 +36,7 @@ Next sprint only blockers should be raised by the team. Thomas and Jordan will r
 
 # Sprint 20230629
 
-Demos:
+## Demos:
 
 - Registry-sweeper, what it does, how it is deployed (Alex) 5'
 - **Continuous Deployment** with terraform on NGAP (Sagar) 5'
