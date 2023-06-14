@@ -8,11 +8,11 @@ List to be completed the morning of the Sprint review.
 
 The demos are 5 minutes max but less is also ok, with short word on something which was completed, a screenshot, an explanation of what it is useful for:
 
-- Latest development of the **Search** Prototype (Eddie) 5'
-- LLMs for PDS, internship plan (Amanda) 5'
-- **Nucleus** (Ramesh): 5'
-    - share data between steps
-    - logging organization and presentation to users/operators 
+[] Latest development of the **Search** Prototype (Eddie, presented by Thomas) 5'
+[] LLMs for PDS, internship plan (Amanda) 5'
+ **Nucleus** (Ramesh): 5'
+    [] share data between steps
+    [] logging organization and presentation to users/operators 
 
 
 - New test dataset for **Registry** integration tests (Thomas) 5'
