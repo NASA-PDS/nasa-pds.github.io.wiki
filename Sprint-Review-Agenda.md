@@ -38,6 +38,9 @@ Next sprint only blockers should be raised by the team. Thomas and Jordan will r
 
 ## Demos:
 
-- Registry-sweeper, what it does, how it is deployed (Alex) 5'
-- **Continuous Deployment** with terraform on NGAP (Sagar) 5'
-- Registry-api postman tests reports in TestRail (Sean) 5'
+[] Registry-sweeper, what it does, how it is deployed (Alex) 5'
+[] **Continuous Deployment** with terraform on NGAP (Sagar) 5'
+[] Registry-api postman tests reports in TestRail (Sean) 5'
+[] Registry-api notebook: plot Galileo magnetometer observations extrcted from the registry-api with pyWWT (Joaquin) 5'
+[] Semantic Search: Compute embedding vectors on PDS4 labels and user's search term, status and plan for next sprint (Amanda) 5'
+[] Data Upload Manager: monitor the client commands launched by the Discipline Nodes (Scott) 5'
