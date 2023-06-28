@@ -3,7 +3,6 @@
 ## Demos:
 
 * **Continuous Deployment** with terraform on NGAP (Sagar) 5'
-
 * Registry-sweeper, what it does, how it is deployed (Alex) 5' 
 * Registry-api postman tests reports in TestRail (Sean) 5'
 * Registry-api OVIRS notebook (Thomas) 5' 
@@ -13,8 +12,7 @@
 * Updated Sitemap for PDS web site (Catherine, Sean) 5' 
 * Sinequa Search (Joe) 5'
 * Registry tools can connect to the multitenant Opensearch backend (Alex) 5'
-
-* Validate validates video labels and files
+* Validate validates video labels and files (Al, Jordan) 5'
 
 
 
