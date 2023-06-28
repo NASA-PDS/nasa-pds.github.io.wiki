@@ -1,3 +1,17 @@
+# Sprint 20230629
+
+## Demos:
+
+* **Continuous Deployment** with terraform on NGAP (Sagar) 5'
+
+* Registry-sweeper, what it does, how it is deployed (Alex) 5' 
+* Registry-api postman tests reports in TestRail (Sean) 5'
+* Registry-api notebook: plot Galileo magnetometer observations extrcted from the registry-api with pyWWT (Joaquin) 5'
+* Semantic Search: Compute embedding vectors on PDS4 labels and user's search term, status and plan for next sprint (Amanda) 5'
+* Data Upload Manager: monitor the client commands launched by the Discipline Nodes (Scott) 5'
+
+
+
 # Sprint 20230608
 
 Recording: https://jpl365prod-my.sharepoint.com/:v:/r/personal/jordan_h_padams_jpl_nasa_gov/Documents/Recordings/PDS%20Sprint%20Review-20230608_142204-Meeting%20Recording.mp4?csf=1&web=1&e=sbjoHr
@@ -34,13 +48,3 @@ Pushed to next sprint review because of training or sickness:
 Detailed review of the remaining open ticket by Thomas and Jordan.
 Next sprint only blockers should be raised by the team. Thomas and Jordan will review the remaining tickets offline or in a different meeting.
 
-# Sprint 20230629
-
-## Demos:
-
-[] Registry-sweeper, what it does, how it is deployed (Alex) 5'
-[] **Continuous Deployment** with terraform on NGAP (Sagar) 5'
-[] Registry-api postman tests reports in TestRail (Sean) 5'
-[] Registry-api notebook: plot Galileo magnetometer observations extrcted from the registry-api with pyWWT (Joaquin) 5'
-[] Semantic Search: Compute embedding vectors on PDS4 labels and user's search term, status and plan for next sprint (Amanda) 5'
-[] Data Upload Manager: monitor the client commands launched by the Discipline Nodes (Scott) 5'
