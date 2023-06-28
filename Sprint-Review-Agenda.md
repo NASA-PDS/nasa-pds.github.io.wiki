@@ -6,9 +6,16 @@
 
 * Registry-sweeper, what it does, how it is deployed (Alex) 5' 
 * Registry-api postman tests reports in TestRail (Sean) 5'
+* Registry-api OVIRS notebook (Thomas) 5' 
 * Registry-api notebook: plot Galileo magnetometer observations extrcted from the registry-api with pyWWT (Joaquin) 5'
 * Semantic Search: Compute embedding vectors on PDS4 labels and user's search term, status and plan for next sprint (Amanda) 5'
 * Data Upload Manager: monitor the client commands launched by the Discipline Nodes (Scott) 5'
+* Updated Sitemap for PDS web site (Catherine, Sean) 5' 
+* Sinequa Search (Joe) 5'
+* Registry tools can connect to the multitenant Opensearch backend (Alex) 5'
+
+* Validate validates video labels and files
+
 
 
 
