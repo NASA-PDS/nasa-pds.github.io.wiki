@@ -2,18 +2,18 @@
 
 ## Demos:
 
-* Continuous Deployment with terraform on NGAP (Sagar) 5'
-* Registry-api postman tests reports in TestRail (Sean) 5'
-* Updated Sitemap for PDS web site (Catherine, Sean) 5' 
-* Use signed-url/cognito to connect to opensearch (Alex) 5'
-* Registry-sweeper, what it does, how it is deployed (Alex) 5' 
-* Registry-api OVIRS notebook, OVIRS data loaded and new pds.api-client (Thomas) 5' 
-* Registry-api notebook: plot Galileo magnetometer observations extrcted from the registry-api with pyWWT (Joaquin) 5'
-* Data Upload Manager: monitor the client commands launched by the Discipline Nodes (Scott) 5'
-* Validate validates video labels and files (Al, Jordan) 5'
-* Registry loader procedures documented , see https://github.com/NASA-PDS/operations/issues/359 (Vivian) 5'
-* Semantic Search: Compute embedding vectors on PDS4 labels and user's search term, status and plan for next sprint (Amanda) 5'
-* Sinequa Search (Joe) 5'
+* Continuous Deployment with terraform on NGAP (Sagar) 5′
+* Registry-api postman tests reports in TestRail (Sean) 5′
+* Updated Sitemap for PDS web site (Catherine, Sean) 5′ 
+* Use signed-url/cognito to connect to opensearch (Alex) 5′
+* Registry-sweeper, what it does, how it is deployed (Alex) 5′ 
+* Registry-api OVIRS notebook, OVIRS data loaded and new pds.api-client (Thomas) 5′ 
+* Registry-api notebook: plot Galileo magnetometer observations extrcted from the registry-api with pyWWT (Joaquin) 5′
+* Data Upload Manager: monitor the client commands launched by the Discipline Nodes (Scott) 5′
+* Validate validates video labels and files (Al, Jordan) 5′
+* Registry loader procedures documented , see https://github.com/NASA-PDS/operations/issues/359 (Vivian) 5′
+* Semantic Search: Compute embedding vectors on PDS4 labels and user's search term, status and plan for next sprint (Amanda) 5′
+* Sinequa Search (Joe) 5′
 * Other:
      * release build 14.0 notification
      * PDS Phone book
