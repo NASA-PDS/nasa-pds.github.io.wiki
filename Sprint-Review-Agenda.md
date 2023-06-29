@@ -2,7 +2,7 @@
 
 ## Demos:
 
-* **Continuous Deployment** with terraform on NGAP (Sagar) 5'
+* Continuous Deployment with terraform on NGAP (Sagar) 5'
 * Registry-sweeper, what it does, how it is deployed (Alex) 5' 
 * Registry-api postman tests reports in TestRail (Sean) 5'
 * Registry-api OVIRS notebook (Thomas) 5' 
