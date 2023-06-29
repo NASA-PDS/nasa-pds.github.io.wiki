@@ -85,7 +85,6 @@ After you create the repo:
 2. Add, at minimum, the following people to the project with Role = `Owner`:
    1. pdsen-ci
    2. jpadams
-   3. jdyoung
    4. tloubrieu
    5. nutjob
    6. viviant
