@@ -1,6 +1,6 @@
-# Sprint 20230629
+# Sprint Ending 2023-06-29
 
-Recording: https://jpl365prod-my.sharepoint.com/:v:/r/personal/thomas_g_loubrieu_jpl_nasa_gov/Documents/Recordings/PDS%20Sprint%20Review-20230629_143149-Meeting%20Recording.mp4?csf=1&web=1&e=KgCjut
+Recording: https://jpl365prod-my.sharepoint.com/:v:/r/personal/thomas_g_loubrieu_jpl_nasa_gov/Documents/Recordings/PDS%20Sprint%20Review-20230629_143149-Meeting%20Recording.mp4?csf=1&web=1&e=NkeQbS
 
 * Continuous Deployment with terraform on NGAP (Sagar) 5′
 * Registry-api postman tests reports in TestRail (Sean) 5′
@@ -35,7 +35,7 @@ Recording: https://jpl365prod-my.sharepoint.com/:v:/r/personal/thomas_g_loubrieu
 
 
 
-# Sprint 20230608
+# Sprint Ending 2023-06-08
 
 Recording: https://jpl365prod-my.sharepoint.com/:v:/r/personal/jordan_h_padams_jpl_nasa_gov/Documents/Recordings/PDS%20Sprint%20Review-20230608_142204-Meeting%20Recording.mp4?csf=1&web=1&e=sbjoHr
 
