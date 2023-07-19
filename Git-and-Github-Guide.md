@@ -77,17 +77,42 @@ When creating a new repo, here are some things we should set by default for each
 `
 * Update the `README.md` and remove/replace any placeholder information.
 
-### Python Repos
-After you create the repo:
-1. Create the Pypi.org and test.pypi.org projects
-2. Add, at minimum, the following people to the project with Role = `Owner`:
-   1. pdsen-ci
-   2. jpadams
-   4. tloubrieu
-   5. nutjob
-   6. viviant
-   7. collinss-jpl
-   8. alexdunnjpl
+### Python Repositories
+
+After you create the repository, create the corresponding projects on the Python Package Index ("cheese shop"). Note that there are two instances of the cheese shop, `pypi.org` and `test.pypi.org`. You'll need to update both instances.
+
+First, create the projects on `pypi.org` and `test.pypi.org`. The easiest way to do this is to first build your distributable artifacts; from your local repository directory, run:
+
+    python3 -m build .
+
+to build the source and wheel distributable artifacts, which will go into a newly created `dist` subdirectory. Then, upload the artifacts to both `pypi.org` and `test.pypi.org`:
+
+    twine upload dist/*
+    twine upload --repository-url https://test.pypi.org/legacy/ dist/*
+
+👉 **Note:** Setting up a `~/.pypirc` file can simplify things. Such a file might look like:
+```
+[pypi]
+repository = https://upload.pypi.org/legacy/
+username = __token__
+password = pypi-TOKEN-HERE
+
+[testpypi]
+repository = https://test.pypi.org/legacy/
+username = __token__
+password = pypi-TEST-TOKEN-HERE
+```
+Then you can use `twine upload dist/*` and `twine upload --repository testpypi dist/*` instead of the `--repository-url` option—and avoid password prompts.
+
+Second, you'll then need to visit `https://pypi.org/` and `https://test.pypi.org/`, find your newly created project, click "Manage", and add the following people (at a minimum) to the project with the Role of `Owner`:
+
+- alexdunnjpl
+- collinss-jpl
+- jpadams
+- nutjob
+- pdsen-ci
+- tloubrieu
+- viviant (note: on `pypi.org` there are multiple users that have the prefix `viviant`; ensure you select only `viviant`)
 
 
 
