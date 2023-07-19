@@ -5,7 +5,7 @@ Recording: TBD
 Zenhub says:
 <img width="354" alt="image" src="https://github.com/NASA-PDS/nasa-pds.github.io/assets/60993872/3549e5b6-82f2-4aeb-a23b-907b6dd93e77">
 
-
+Demos:
 * Registry Docker compose for multiple architectures (Sean)
 * Semantic Search/LLM, similarities results (Amanda)
 * Updates and plans for Magnetometers analysis from the registry-api (Joaquin)
