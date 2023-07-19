@@ -54,7 +54,7 @@ When creating a new repo, here are some things we should set by default for each
 * Assign teams:
    * Always assign the `@NASA-PDS/pds-software-committers` team and give it `write` access
    * Always assign the `@NASA-PDS/pds-software-pmc` team and give it `admin` access
-   * Always assign the `@NASA-PDS/pds-operations` team and give it `admin` access
+   * Always assign the `@NASA-PDS/pdsen-operations ` team and give it `admin` access
    * Always assign the CODEOWNERS team(s) and give it `admin` access
 * Enable GitHub pages:
    * From `Settings` → `Pages` → Branch `gh-pages`, 📁 `/ Root`, then click <kbd>Save</kbd>
