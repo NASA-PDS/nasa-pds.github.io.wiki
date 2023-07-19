@@ -1,3 +1,21 @@
+# Sprint Ending 2023-07-20
+
+Recording: TBD
+
+Zenhub says:
+<img width="354" alt="image" src="https://github.com/NASA-PDS/nasa-pds.github.io/assets/60993872/3549e5b6-82f2-4aeb-a23b-907b6dd93e77">
+
+
+* Registry Docker compose for multiple architectures (Sean)
+* Semantic Search/LLM, similarities results (Amanda)
+* Updates and plans for Magnetometers analysis from the registry-api (Joaquin)
+* Alerts on almost full storage on AWS (Sagar)
+* Analysis for product-triggered workflow for nucleus (Ramesh)
+* Updated npm package architecture for web UIs (Eddie, Anil)
+
+
+
+
 # Sprint Ending 2023-06-29
 
 Recording: https://jpl365prod-my.sharepoint.com/:v:/r/personal/thomas_g_loubrieu_jpl_nasa_gov/Documents/Recordings/PDS%20Sprint%20Review-20230629_143149-Meeting%20Recording.mp4?csf=1&web=1&e=NkeQbS
