@@ -11,6 +11,7 @@ Demos:
 * Updates and plans for Magnetometers analysis from the registry-api (Joaquin)
 * Alerts on almost full storage on AWS (Sagar)
 * Analysis for product-triggered workflow for nucleus (Ramesh)
+* Standards for describing AirFlow DAGs, options (Ramesh)
 * Updated npm package architecture for web UIs (Eddie, Anil)
 
 
