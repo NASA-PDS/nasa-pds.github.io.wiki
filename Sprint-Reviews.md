@@ -12,9 +12,7 @@ Demos:
 * Analysis for product-triggered workflow for nucleus (Ramesh)
 * Standards for describing AirFlow DAGs, options (Ramesh)
 * Alerts on almost full storage on AWS (Sagar)
-* Registry Docker compose for multiple architectures (Sean)
-
-
+* Registry Docker compose for multiple architectures (Sean); presentation available as [video](https://jpltube.jpl.nasa.gov/Watch=4GIZSr) (JPL-only), or as [PDF](https://github.com/NASA-PDS/nasa-pds.github.io/files/12129652/multi-platform.pdf)
 
 
 # Sprint Ending 2023-06-29
