@@ -5,6 +5,7 @@
   * [Acceptance Criteria](#acceptance-criteria)
   * [Acceptance Criteria Template](#acceptance-criteria-template)
 - [Issue Creation Best Practices](#issue-creation-best-practices)
+- [Pull Request Titles](#pull-request-titles)
 - [Bug Prioritization Policy](#bug-prioritization-policy)
 - [Tracking Issue Backlog with Zenhub](#tracking-issue-backlog-with-zenhub)
   * [Product Backlogs](#product-backlogs)
