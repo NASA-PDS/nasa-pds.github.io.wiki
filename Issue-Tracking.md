@@ -93,6 +93,16 @@ The PDS has used the article [“Naming Guide For Task, Bug, and User Story Titl
 
 ---
 
+## Pull Request Titles
+
+We now use [GitHub automated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes), which use PR titles to generate. Since our Release Notes are "user-focused", let's try our best to make these titles "user-friendly", for example:
+
+* New utility to validate references using the registry
+* Fixed bug with handle members of a collection (`/products/{lidvid}/members`)
+* etc.
+
+---
+
 ## Bug Prioritization Policy
 
 PDS follows a bug/defect prioritization policy that is similar to that used by flight projects, with a twist for the needs of issue tracking.
