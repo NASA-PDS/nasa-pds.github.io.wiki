@@ -1,6 +1,27 @@
-# Sprint Ending 2023-07-20
+# Sprint Ending 2023-08-10
 
 Recording: TBD
+
+## Demos:
+* Read images with the registry-api (Joaquin)
+* Published results on the LLM tests for PDS Search (Amanda)
+* DUM: Parallelization of upload (Scott)
+* Harvest tags the loaded products with its version number (Al, Thomas)
+* The balkanization of pds-github-utils (Sean)
+* Add TermMaps to default output JSON (Steve)
+* New alerts on registry-api and sweepers (Sagar)
+* Registry-api, JSON for everyone (Al, Thomas)
+* Performance improvement on registry-sweepers (Alex)
+* Nucleus, workflow triggers (Ramesh)
+
+
+
+
+
+# Sprint Ending 2023-07-20
+
+Recording: https://jpl365prod-my.sharepoint.com/:v:/r/personal/thomas_g_loubrieu_jpl_nasa_gov/Documents/Recordings/PDS%20Sprint%20Review-20230720_141111-Meeting%20Recording%202.mp4?csf=1&web=1&e=SyFCIm&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19
+
 
 Zenhub says:
 <img width="354" alt="image" src="https://github.com/NASA-PDS/nasa-pds.github.io/assets/60993872/3549e5b6-82f2-4aeb-a23b-907b6dd93e77">
