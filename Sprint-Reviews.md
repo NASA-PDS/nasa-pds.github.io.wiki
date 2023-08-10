@@ -1,18 +1,25 @@
+# Sprint Ending 2023-08-31
+
+## Demos:
+
+* DUM: Parallelization of upload (Scott)
+
+
 # Sprint Ending 2023-08-10
 
 Recording: TBD
 
 ## Demos:
-* Read images with the registry-api (Joaquin)
-* Published results on the LLM tests for PDS Search (Amanda)
-* DUM: Parallelization of upload (Scott)
-* Harvest tags the loaded products with its version number (Al, Thomas)
+
 * The balkanization of pds-github-utils (Sean)
 * Add TermMaps to default output JSON (Steve)
-* New alerts on registry-api and sweepers (Sagar)
-* Registry-api, JSON for everyone (Al, Thomas)
+* Harvest tags the loaded products with its version number (Al, Thomas)
 * Performance improvement on registry-sweepers (Alex)
+* New alerts on registry-api and sweepers (Sagar)
 * Nucleus, workflow triggers (Ramesh)
+* Registry-api, JSON for everyone (Al, Thomas)
+* Read images with the registry-api (Joaquin)
+* Published results on the LLM tests for PDS Search (Amanda)
 
 
 
