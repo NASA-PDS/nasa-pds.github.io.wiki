@@ -1,8 +1,16 @@
 # Sprint Ending 2023-08-31
 
+Recording: TBD
+
 ## Demos:
 
 * DUM: Parallelization of upload (Scott)
+* Messenger data visualization with the PDS Web API and LeafMap (Joaquin)
+* New LDD (LRO, mgn) (Catherine, Steve)
+* Registry loading status dasboard in Kibana (Thomas)
+* Web portal architecture with WordPress (Anil)
+* RepairKit optimization for production (Alex)
+
 
 
 # Sprint Ending 2023-08-10
