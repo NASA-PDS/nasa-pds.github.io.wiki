@@ -10,6 +10,7 @@ Recording: TBD
 * Registry loading status dasboard in Kibana (Thomas)
 * Web portal architecture with WordPress (Anil)
 * RepairKit optimization for production (Alex)
+* IPDA new web site published, the steps between after development to publication (Sean)
 
 
 
