@@ -10,7 +10,7 @@ Recording: TBD
 
 ## Demos:
 
-* Product Check-In lambda for Nucleus (Ramesh)
+* Product Completion Checker lambda for Nucleus (Ramesh)
 * New LDD (LRO, mgn) (Catherine, Steve)
 * RepairKit optimization for production (Alex)
 * Registry loading status dasboard in Kibana (Thomas)
