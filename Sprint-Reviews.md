@@ -1,3 +1,9 @@
+# Sprint Ending 2023-09-21
+
+## Demos:
+
+* Web portal architecture with WordPress (Anil)
+
 # Sprint Ending 2023-08-31
 
 Recording: TBD
@@ -5,15 +11,13 @@ Recording: TBD
 ## Demos:
 
 * DUM: Parallelization of upload (Scott)
-* Messenger data visualization with the PDS Web API and LeafMap (Joaquin)
-* New LDD (LRO, mgn) (Catherine, Steve)
-* Registry loading status dasboard in Kibana (Thomas)
-* Web portal architecture with WordPress (Anil)
-* RepairKit optimization for production (Alex)
-* IPDA new web site published, the steps between after development to publication (Sean)
-* CloudWatch log monitoring for Registry-Sweepers & Registry-API using AWS Lambda / SNS (Sagar)
 * Product Check-In lambda for Nucleus (Ramesh)
-
+* New LDD (LRO, mgn) (Catherine, Steve)
+* RepairKit optimization for production (Alex)
+* Registry loading status dasboard in Kibana (Thomas)
+* CloudWatch log monitoring for Registry-Sweepers & Registry-API using AWS Lambda / SNS (Sagar)
+* Messenger data visualization with the PDS Web API and LeafMap (Joaquin)
+* IPDA new web site published, the steps between after development to publication (Sean)
 
 
 # Sprint Ending 2023-08-10
