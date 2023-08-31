@@ -12,6 +12,7 @@ Recording: TBD
 * RepairKit optimization for production (Alex)
 * IPDA new web site published, the steps between after development to publication (Sean)
 * CloudWatch log monitoring for Registry-Sweepers & Registry-API using AWS Lambda / SNS (Sagar)
+* Product Check-In lambda for Nucleus (Ramesh)
 
 
 
