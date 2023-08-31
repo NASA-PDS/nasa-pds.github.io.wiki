@@ -3,6 +3,7 @@
 ## Demos:
 
 * Web portal architecture with WordPress (Anil)
+* Request the Sinequa API for search (Joe)
 
 # Sprint Ending 2023-08-31
 
