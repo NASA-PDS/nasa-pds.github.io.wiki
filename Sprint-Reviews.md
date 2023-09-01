@@ -17,7 +17,8 @@ Recording: TBD
 * Registry loading status dasboard in Kibana (Thomas)
 * CloudWatch log monitoring for Registry-Sweepers & Registry-API using AWS Lambda / SNS (Sagar)
 * Messenger data visualization with the PDS Web API and LeafMap (Joaquin)
-* IPDA new web site published, the steps between after development to publication (Sean)
+* IPDA new web site published, the steps between after development to publication (Sean, [video link (JPL only)](https://jpltube.jpl.nasa.gov/Watch=6sh2v0), [PDF of slides](https://github.com/NASA-PDS/nasa-pds.github.io/files/12501293/2023-08-31.pdf))
+
 * DUM: Parallelization of upload (Scott)
 
 
