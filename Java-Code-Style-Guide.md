@@ -2,7 +2,7 @@ PDS EN has chosen the Google Java Style Guide as our default style guide. As bes
 
 ### Java Code Formatter for Eclipse IDE
 
-For integrating this styling into your development workflow for Eclipse, [see here](https://android.googlesource.com/platform/external/google-java-format/+/a221d169c2f0097df4a7859790cb53f6d40a84cf/README.md).
+For integrating this styling into your development workflow for Eclipse, [see here](https://android.googlesource.com/platform/external/google-java-format/+/a221d169c2f0097df4a7859790cb53f6d40a84cf/README.md). Note: On a Mac, the Eclipse dropins folder is `/Applications/Eclipse\ Java.app/Contents/Eclipse/dropins/`.
 
 ### Java Code Formatter for IntelliJ IDEA
 
