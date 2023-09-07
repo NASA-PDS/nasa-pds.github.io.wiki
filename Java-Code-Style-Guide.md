@@ -5,7 +5,8 @@ PDS EN has chosen the Google Java Style Guide as our default style guide. As bes
 For integrating this styling into your development workflow for Eclipse:
 1. Download Google Style Guide profile: https://github.com/google/styleguide/blob/gh-pages/eclipse-java-google-style.xml
 3. To set default `Format` functionality, open Eclipse and go to `Eclipse` > `Settings` > `Java` > `Code Style` > `Formatter` > `Import` > Select downloaded `eclipse-java-google-style.xml`. This sets your default formatting.
-4. To apply format on save, go to `Eclipse` > `Settings` > `Java` > `Code Style` > `Clean up` > `Edit` > Select `Format source code`.
+4. To apply style on `Clean up`, go to `Eclipse` > `Settings` > `Java` > `Code Style` > `Clean up` > `Edit` > Select `Format source code`.
+5. To apply style on `Save`, go to `Eclipse` > `Settings` > `Editor` > Select `Perform the selected actions on save` > Select `Format Source Code`
 
 ### Java Code Formatter for IntelliJ IDEA
 
