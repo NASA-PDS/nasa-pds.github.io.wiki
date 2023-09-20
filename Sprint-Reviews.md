@@ -1,9 +1,24 @@
+# Sprint Ending 2023-10-12
+
+## Demos:
+
+* Long term maintenance for legacy registry tools (tiger team: Jordan, Sean, Catherine)
+
+
 # Sprint Ending 2023-09-21
 
 ## Demos:
 
 * Web portal architecture with WordPress (Anil)
+* Vulnerability fix from dependabot alerts on web development (Anil)
 * Request the Sinequa API for search (Joe)
+* Web analytics (Kai)
+* Registry Automated Tests maintenance (Thomas)
+* DUM: Infrastructure as Code (Scott)
+* Registry-sweepers/RepairKit tuning for production (Alex, Sagar)
+
+
+
 
 # Sprint Ending 2023-08-31
 
@@ -18,7 +33,6 @@ Recording: TBD
 * CloudWatch log monitoring for Registry-Sweepers & Registry-API using AWS Lambda / SNS (Sagar)
 * Messenger data visualization with the PDS Web API and LeafMap (Joaquin)
 * IPDA new web site published, the steps between after development to publication (Sean, [video link (JPL only)](https://jpltube.jpl.nasa.gov/Watch=6sh2v0), [PDF of slides](https://github.com/NASA-PDS/nasa-pds.github.io/files/12501293/2023-08-31.pdf))
-
 * DUM: Parallelization of upload (Scott)
 
 
