@@ -1,5 +1,7 @@
 # Sprint Ending 2023-10-12
 
+Recording: TBD
+
 ## Demos:
 
 * Long term maintenance for legacy registry tools (tiger team: Jordan, Sean, Catherine)
