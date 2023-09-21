@@ -11,13 +11,14 @@ Recording: TBD
 
 ## Demos:
 
+* Web analytics (Kai)
 * Web portal architecture with WordPress (Anil)
 * Vulnerability fix from dependabot alerts on web development (Anil)
 * Request the Sinequa API for search (Joe)
-* Web analytics (Kai)
 * Registry Automated Tests maintenance (Thomas)
-* DUM: Infrastructure as Code (Scott)
 * Registry-sweepers/RepairKit tuning for production (Alex, Sagar)
+* DUM: Infrastructure as Code (Scott)
+
 
 
 
