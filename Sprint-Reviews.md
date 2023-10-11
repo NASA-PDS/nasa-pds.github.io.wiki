@@ -5,6 +5,9 @@ Recording: TBD
 ## Demos:
 
 * Long term maintenance for legacy registry tools (tiger team: Jordan, Sean, Catherine)
+* Sinequa useability analysis (Joe)
+* Avoid race condition in the product checker (Ramesh)
+* Cutover to using new Registry API for generating context products json (Al, Jordan)
 
 
 # Sprint Ending 2023-09-21
