@@ -8,6 +8,7 @@ Recording: TBD
 * Sinequa useability analysis (Joe)
 * Avoid race condition in the product checker (Ramesh)
 * Cutover to using new Registry API for generating context products json (Al, Jordan)
+* Create a stable release for the registry, what does that mean ? (Thomas)
 
 
 # Sprint Ending 2023-09-21
