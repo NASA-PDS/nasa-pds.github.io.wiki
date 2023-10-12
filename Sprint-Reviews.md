@@ -5,11 +5,11 @@ Recording: TBD
 ## Demos:
 
 * Long term maintenance for legacy registry tools (tiger team: Jordan, Sean, Catherine)
-* Sinequa useability analysis (Joe)
-* Avoid race condition in the product checker (Ramesh)
 * Cutover to using new Registry API for generating context products json (Al, Jordan)
-* Create a stable release for the registry, what does that mean ? (Thomas)
+* Avoid race condition in the product checker (Ramesh)
 * DPS presentations (Jordan: slides, Thomas: poster)
+* Sinequa useability analysis (Joe)
+* Create a stable release for the registry, what does that mean ? (Thomas)
 * ISA status (Jordan)
 
 
