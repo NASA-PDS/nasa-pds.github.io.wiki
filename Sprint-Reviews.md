@@ -1,4 +1,4 @@
-# Sprint Ending 2023-10-12
+# Sprint Ending 2023-11-02
 
 Recording: TBD
 
@@ -7,6 +7,14 @@ Recording: TBD
 ### Legacy
 
 * Long term maintenance for legacy registry tools (tiger team: Jordan, Sean, Catherine)
+
+
+
+# Sprint Ending 2023-10-12
+
+Recording: TBD
+
+## Demos:
 
 ### Data curation
 
@@ -19,10 +27,15 @@ Recording: TBD
 * Sinequa useability analysis (Joe)
 * Navigation app bar in new web (Anil)
 
+
 ### Other
 
 * Create a stable release for the registry, what does that mean ? (Thomas)
 * ISA status (Jordan)
+
+### Crowning piece
+
+* Web Prototype (Mike)
 
 
 
