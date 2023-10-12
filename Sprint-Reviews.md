@@ -18,7 +18,7 @@ Recording: TBD
 
 ### Data curation
 
-* Cutover to using new Registry API for generating context products json (Al, Jordan)
+* Cutover to using new Registry API for generating context products json (Al, Jordan): cancelled, not working yet because API is slow over a few pages of results.
 * Avoid race condition in the product checker (Ramesh)
 
 ### Search and web
