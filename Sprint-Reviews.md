@@ -4,11 +4,23 @@ Recording: TBD
 
 ## Demos:
 
+### Legacy
+
 * Long term maintenance for legacy registry tools (tiger team: Jordan, Sean, Catherine)
+
+### Data curation
+
 * Cutover to using new Registry API for generating context products json (Al, Jordan)
 * Avoid race condition in the product checker (Ramesh)
+
+### Search and web
+
 * DPS presentations (Jordan: slides, Thomas: poster)
 * Sinequa useability analysis (Joe)
+* Navigation app bar in new web (Anil)
+
+### Other
+
 * Create a stable release for the registry, what does that mean ? (Thomas)
 * ISA status (Jordan)
 
