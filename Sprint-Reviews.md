@@ -13,6 +13,7 @@ Recording: TBD
 * Data Upload Manager status and documentation (Scott)
 * Nucleus integration with Data Upload Manager (Ramesh), successful workflow with Messenger as planned for the CCS meeting
 * First iteration of the provenance model in PDS4 (Steve)
+* Release note with known bugs, for example https://github.com/NASA-PDS/registry-api/releases/tag/v1.3.1 (Thomas)
 * Deep archive, installation instructions for Windows (Sean)
 
 
