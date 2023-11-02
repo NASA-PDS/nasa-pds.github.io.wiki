@@ -7,6 +7,14 @@ Recording: TBD
 ### Legacy
 
 * Long term maintenance for legacy registry tools (tiger team: Jordan, Sean, Catherine)
+* Updates on MCP (Sagar)
+    - Encryption of EC2 instances
+    - OIDC service
+* Data Upload Manager status and documentation (Scott)
+* Nucleus integration with Data Upload Manager (Ramesh), successful workflow with Messenger as planned for the CCS meeting
+* Deep archive, installation instructions for Windows (Sean)
+* First iteration of the provenance model in PDS4 (Steve)
+* ...
 
 
 
