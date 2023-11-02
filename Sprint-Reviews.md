@@ -12,9 +12,9 @@ Recording: TBD
     - OIDC service
 * Data Upload Manager status and documentation (Scott)
 * Nucleus integration with Data Upload Manager (Ramesh), successful workflow with Messenger as planned for the CCS meeting
-* Deep archive, installation instructions for Windows (Sean)
 * First iteration of the provenance model in PDS4 (Steve)
-* ...
+* Deep archive, installation instructions for Windows (Sean)
+
 
 
 
