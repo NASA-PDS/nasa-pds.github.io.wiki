@@ -272,7 +272,12 @@ Exchange:
 
     [checked] Enabled
 
+
 ## Git Secrets
+
+As of late 2023, Git Secrets is no longer being used by the Planetary Data System's Engineering node. We have transitioned to Detect Secrets, which is described below. This section, however, remains for historical use.
+
+---
 
 Accidentally committing a change that contains a credential—such as a password or API key—is regrettable but avoidable thanks to [Git Secrets](https://github.com/awslabs/git-secrets). The Engineering Node's template repositories include support for Git Secrets in their pre-commit hooks.
 
@@ -282,6 +287,23 @@ However, one extra step must be done one time only: setting up your Git global c
 2. Run `git secrets --register-aws --global`
 
 This adds patterns to your `~/.gitconfig` so that commits and commit messages that contain AWS secrets will be aborted. You can edit your `~/.gitconfig` (or use `git secrets --add`) to include more patterns to watch out for.
+
+
+## Detect Secrets
+
+The Planetary Data System's Engineering Node uses [detect-secrets](https://github.com/Yelp/detect-secrets), specifically a version forked by the [SLIM Team](https://nasa-ammos.github.io/slim/), called [slim-detect-secrets](https://github.com/NASA-AMMOS/slim-detect-secrets/tree/exp). This tool replaces Git Secrets but serves the same purpose: it helps prevent committing information to a repository that should remain secret. Unlike Git Secrets, though, the kinds of secrets detect-secrets finds includes not just passwords or API keys, but also hostnames and email addresses. It also uses entropy analysis to detect randomized strings that could be passwords.
+
+Detect Secrets is already integrated into the [Python template repository](https://github.com/NASA-PDS/template-repo-python/) and the [Java template repository](https://github.com/NASA-PDS/template-repo-java/), so creating new repositories from those templates will give you the support for Detect Secrets.
+
+**However**, you must manually install the `detect-secrets` command-line tool and make it available on your shell's execution PATH. Because the tool is written in Python, you'll also need Python. Many systems come with Python already, but if it's not on your system, you can install it from the Microsoft Store (on Windows) or from popular package managers on other systems—or directly from the [Python website](https://www.python.org/).
+
+We recommend creating a virtual environment for Detect Secrets. For example, as a Unix (such as Linux or macOS) user, you might do:
+
+    python3 -m venv ~/Tools/detect-secrets
+    cd ~/Tools/detect-secrets
+    bin/pip install https://github.com/NASA-AMMOS/slim-detect-secrets/tree/exp
+
+Then add `~/Tools/detect-secrets/bin` to your `PATH`.
 
 
 Commit Message Best Practices
@@ -350,6 +372,7 @@ For example:
     * Part 1
     * Part 2
     * Part 3
+
 
 Issue Tracking
 --------------
