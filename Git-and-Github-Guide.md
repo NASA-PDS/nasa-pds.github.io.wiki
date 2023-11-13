@@ -12,6 +12,7 @@
   * [Github Discussions Email Filter](#github-discussions-email-filter)
   * [Github Notifications Email Filter](#github-notifications-email-filter)
 - [Git Secrets](#git-secrets)
+- [Detect Secrets](#detect-secrets)
 - [Advanced Help](#advanced-help)
   * [Help With Rebasing](#help-with-rebasing)
 - [References](#references)
