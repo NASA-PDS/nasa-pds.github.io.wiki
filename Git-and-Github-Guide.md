@@ -64,7 +64,8 @@ When creating a new repo, here are some things we should set by default for each
    * Enter `Branch name pattern` = `main`
    * Select:
       * Check `Require a pull request before merging`, then check `Require approvals` and set `Number required approvals before merging: 1`; then also check `Require review from Code Owners`
-      * Check `Require status checks to pass before merging`, then check `Require branches to be up to date before merging`
+      * Check `Require status checks to pass before merging`, and in the "search for status checks" box, find and enable `secret-detection`
+      * Check `Require branches to be up to date before merging`
       * `Restrict who can push to matching branches`
       * `Allow force pushes`
       * `Allow deletions`
