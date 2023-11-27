@@ -10,6 +10,7 @@ Recording: TBD
 * New web site prototype status (Anil)
 * Re-try behavior on harvest (Alex)
 * Build 14.0 I&T, TRR, DDR (Vivian, Miguel, Gary, Thomas)
+* Don't leak your secrets (Sean)
 
 
 
