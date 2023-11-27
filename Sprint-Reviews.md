@@ -4,7 +4,6 @@ Recording: TBD
 
 ## Demo
 
-* Long term maintenance for legacy registry tools (tiger team: Jordan, Sean, Catherine)
 * NAIF node missing in legacy dashboards (Thomas)
 * Nucleus with fitz files (compressed), Nucleus cost issue and alternate design proposal (Ramesh)
 * New web site prototype status (Anil)
