@@ -303,7 +303,7 @@ We recommend creating a virtual environment for Detect Secrets. For example, as 
 
     python3 -m venv ~/Tools/detect-secrets
     cd ~/Tools/detect-secrets
-    bin/pip install https://github.com/NASA-AMMOS/slim-detect-secrets/tree/exp
+    bin/pip install git+https://github.com/NASA-AMMOS/slim-detect-secrets.git@exp
 
 Then add `~/Tools/detect-secrets/bin` to your `PATH`.
 
