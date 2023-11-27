@@ -1,3 +1,21 @@
+# Sprint Ending 2023-11-23
+
+Recording: TBD
+
+## Demo
+
+* Long term maintenance for legacy registry tools (tiger team: Jordan, Sean, Catherine)
+* NAIF node missing in legacy dashboards (Thomas)
+* Nucleus with fitz files (compressed), Nucleus cost issue and alternate design proposal (Ramesh)
+* New web site prototype status (Anil)
+* Re-try behavior on harvest (Alex)
+* Build 14.0 I&T, TRR, DDR (Vivian, Miguel, Gary, Thomas)
+
+
+
+
+
+
 # Sprint Ending 2023-11-02
 
 Recording: TBD
@@ -6,7 +24,6 @@ Recording: TBD
 
 ### Legacy
 
-* Long term maintenance for legacy registry tools (tiger team: Jordan, Sean, Catherine)
 * Updates on MCP (Sagar)
     - Encryption of EC2 instances
     - OIDC service
