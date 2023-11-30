@@ -4,10 +4,10 @@ Recording: TBD
 
 ## Demo
 
-* NAIF node missing in legacy dashboards (Thomas)
-* Nucleus with fitz files (compressed), Nucleus cost issue and alternate design proposal (Ramesh)
 * Web modernization design update (Mike/Edward)
 * API wrapper PoC (Thomas)
+* NAIF node missing in legacy dashboards (Thomas)
+* Nucleus with fitz files (compressed), Nucleus cost issue and alternate design proposal (Ramesh)
 * Re-try behavior on harvest (Alex)
 * Build 14.0 I&T, TRR, DDR (Vivian, Miguel, Gary, Thomas)
 * Don't leak your secrets (Sean)
