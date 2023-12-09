@@ -1,8 +1,22 @@
+# Sprint Ending 2023-12-14
+
+Recording: TBD
+
+## Demos
+
+* Web modernization development initial setup (Anil)
+* New pagination interface and implementation for the registry-api (Alex)
+* Consistent properties as list vs string in registry with sweepers (Alex)
+* Update harvest to support ByteOrderMark (BOM) as its first bytes (Al, Jordan)
+* Nucleus ?
+
+
+
 # Sprint Ending 2023-11-23
 
 Recording: TBD
 
-## Demo
+## Demos
 
 * Web modernization design update (Mike/Edward)
 * API wrapper PoC (Thomas)
