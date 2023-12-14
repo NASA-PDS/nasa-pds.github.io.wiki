@@ -4,15 +4,14 @@ Recording: TBD
 
 ## Demos
 
-* Web modernization development initial setup (Anil)
-* Latest greatest web directory page for S3 buckets (Eddie)
-* New pagination interface and implementation for the registry-api (Alex)
-* Consistent properties as list vs string in registry with sweepers (Alex)
-* Review the latest updates to Validate (Jordan)
-* Latest Nucleus Updates and "end-to-end" execution (Ramesh)
-* Best Practices in creating IAM Roles and Security Groups (Sagar)
-* Multi-tenant Registry Architecture Updates for supporting signed URLs (Sagar)
-
+* Press It Up: Web modernization development initial setup with Wordpress (Anil)
+* Buckets for Days: Latest greatest web directory page for S3 buckets (Eddie)
+* Paging 1995: New pagination interface and implementation for the registry-api (Alex)
+* Sweepers Creepers: Consistent properties as list vs string in registry with sweepers (Alex)
+* Checking In: Review the latest updates to Validate (Jordan)
+* State of Nucleus Address: Latest Nucleus Updates and "end-to-end" execution (Ramesh)
+* Fresh Rolls: Best Practices in creating IAM Roles and Security Groups (Sagar)
+* Registry Design-a-thon: Multi-tenant Registry Architecture Updates for supporting signed URLs (Sagar)
 
 # Sprint Ending 2023-11-23
 
