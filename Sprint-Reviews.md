@@ -13,9 +13,10 @@ Recording: TBD
 * Fresh Rolls: Best Practices in creating IAM Roles and Security Groups (Sagar)
 * Registry Design-a-thon: Multi-tenant Registry Architecture Updates for supporting signed URLs (Sagar)
 
-# Sprint Ending 2023-11-23
 
-Recording: TBD
+# Sprint Ending 2023-11-23
+Meeting held on 2023-11-30 due to holiday
+Recording: https://jpl365prod-my.sharepoint.com/:v:/g/personal/jordan_h_padams_jpl_nasa_gov/EYw3imfWNp9IlGgVIQqJk4MBv79cyNb5NvQJp39JQDi7Xg?referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view.view
 
 ## Demos
 
@@ -27,14 +28,9 @@ Recording: TBD
 * Build 14.0 I&T, TRR, DDR (Vivian, Miguel, Gary, Thomas)
 * Don't leak your secrets (Sean)
 
-
-
-
-
-
 # Sprint Ending 2023-11-02
 
-Recording: TBD
+Recording: https://jpl365prod-my.sharepoint.com/:v:/g/personal/jordan_h_padams_jpl_nasa_gov/EYrNv4VEvKJHnIuSHzr6ulwBpFny9mCsMCKcHyJU49qBjw?referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view.view
 
 ## Demos:
 
