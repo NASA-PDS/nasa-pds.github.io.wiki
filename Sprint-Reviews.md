@@ -1,6 +1,6 @@
 # Sprint Ending 2023-12-14
 
-Recording: TBD
+Recording: https://jpl365prod-my.sharepoint.com/:v:/g/personal/jordan_h_padams_jpl_nasa_gov/EXzQ04eWiWRDm3BFugAaapUBYusRLpK8prID-tTgcr0OKQ?referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view.view
 
 ## Demos
 
