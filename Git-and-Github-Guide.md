@@ -293,11 +293,15 @@ This adds patterns to your `~/.gitconfig` so that commits and commit messages th
 
 ## Detect Secrets
 
+### Intro
 The Planetary Data System's Engineering Node uses [detect-secrets](https://github.com/Yelp/detect-secrets), specifically a version forked by the [SLIM Team](https://nasa-ammos.github.io/slim/), called [slim-detect-secrets](https://github.com/NASA-AMMOS/slim-detect-secrets/tree/exp). This tool replaces Git Secrets but serves the same purpose: it helps prevent committing information to a repository that should remain secret. Unlike Git Secrets, though, the kinds of secrets detect-secrets finds includes not just passwords or API keys, but also hostnames and email addresses. It also uses entropy analysis to detect randomized strings that could be passwords.
 
 Detect Secrets is already integrated into the [Python template repository](https://github.com/NASA-PDS/template-repo-python/) and the [Java template repository](https://github.com/NASA-PDS/template-repo-java/), so creating new repositories from those templates will give you the support for Detect Secrets.
 
-**However**, you must manually install the `detect-secrets` command-line tool and make it available on your shell's execution PATH. Because the tool is written in Python, you'll also need Python. Many systems come with Python already, but if it's not on your system, you can install it from the Microsoft Store (on Windows) or from popular package managers on other systems—or directly from the [Python website](https://www.python.org/).
+**However**, you must manually install the `detect-secrets` command-line tool and make it available on your shell's execution PATH in order to support pre-commit and in the event you need to create or update the `.secrets.baseline` file associated with your repository.
+
+### Installation
+The tool is written in Python, so you'll also need Python. Many systems come with Python already, but if it's not on your system, you can install it from the Microsoft Store (on Windows) or from popular package managers on other systems—or directly from the [Python website](https://www.python.org/).
 
 We recommend creating a virtual environment for Detect Secrets. For example, as a Unix (such as Linux or macOS) user, you might do:
 
@@ -306,6 +310,27 @@ We recommend creating a virtual environment for Detect Secrets. For example, as 
     bin/pip install git+https://github.com/NASA-AMMOS/slim-detect-secrets.git@exp
 
 Then add `~/Tools/detect-secrets/bin` to your `PATH`.
+
+### Create or Update Secrets Baseline
+Each repo should have a `.secrets.baseline` file at the top level of the repo in order to avoid false results in the execution of the Secrets Detection scan in GitHub Actions.
+
+To establish or update a secrets baseline in your repository:
+
+    detect-secrets scan . \
+        --all-files \
+        --disable-plugin AbsolutePathDetectorExperimental \
+        --exclude-files '\.secrets..*' \
+        --exclude-files '\.git.*' \
+        --exclude-files '\.pre-commit-config\.yaml' \
+        --exclude-files 'target' > .secrets.baseline
+
+Review the secrets to determine which should be allowed and which are false positives:
+
+    detect-secrets audit .secrets.baseline
+
+Please remove any secrets that should not be seen by the public. You can then add the baseline file to the commit:
+
+    git add .secrets.baseline
 
 
 Commit Message Best Practices
