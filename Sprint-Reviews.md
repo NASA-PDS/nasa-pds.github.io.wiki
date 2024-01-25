@@ -1,3 +1,10 @@
+# Srpint 
+
+## Demos
+
+* Registry-Sweepers improvements, memory, ... (Alex)
+
+
 # Sprint Ending 2024-01-25
 
 Recording: TBD
@@ -8,7 +15,7 @@ Recording: TBD
 * New web design implementation, progress so far (Anil)
 * Nodejs repo template and roundup integration (Sean)
 * CORS issues on feedback widget (Thomas)
-* Registry-Sweepers improvements, memory, ... (Alex)
+
 * Harvest updated job configuration for multi-tenant opensearch (Al, Jordan, Thomas)
 * Nucleus documentation on gh-pages (Ramesh)
 
