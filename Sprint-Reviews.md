@@ -3,15 +3,14 @@
 Recording: TBD
 
 ## Demos
-
-* CORS issues on feedback widget (Thomas)
-* Nodejs repo template and roundup integration (Sean)
-* Harvest updated job configuration for multi-tenant opensearch (Al, Jordan, Thomas)
-* Nucleus documentation on gh-pages (Ramesh)
 * PDS Engineering Node web site migrated and 508 compliance (Catherine)
 * Archive Browser with AWS SDK, progress so far (Eddie)
-* New web design implementation, prgress so far (Anil)
+* New web design implementation, progress so far (Anil)
+* Nodejs repo template and roundup integration (Sean)
+* CORS issues on feedback widget (Thomas)
 * Registry-Sweepers improvements, memory, ... (Alex)
+* Harvest updated job configuration for multi-tenant opensearch (Al, Jordan, Thomas)
+* Nucleus documentation on gh-pages (Ramesh)
 
 
 
