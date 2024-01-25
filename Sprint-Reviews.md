@@ -1,3 +1,26 @@
+# Sprint Ending 2024-01-25
+
+Recording: TBD
+
+## Demos
+
+* CORS issues on feedback widget (Thomas)
+* Nodejs repo template and roundup integration (Sean)
+* Harvest updated job configuration for multi-tenant opensearch (Al, Jordan, Thomas)
+* Nucleus documentation on gh-pages (Ramesh)
+* PDS Engineering Node web site migrated and 508 compliance (Catherine)
+* Archive Browser with AWS SDK, progress so far (Eddie)
+* New web design implementation, prgress so far (Anil)
+* Registry-Sweepers improvements, memory, ... (Alex)
+
+
+
+
+
+## Planning
+
+Web implementation sprint to be detailed
+
 # Sprint Ending 2023-12-14
 
 Recording: https://jpl365prod-my.sharepoint.com/:v:/g/personal/jordan_h_padams_jpl_nasa_gov/EXzQ04eWiWRDm3BFugAaapUBYusRLpK8prID-tTgcr0OKQ?referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view.view
