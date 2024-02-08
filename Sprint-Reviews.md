@@ -1,8 +1,10 @@
-# Srpint 
+# Sprint Ending 2024-02-08 
 
 ## Demos
 
 * Registry-Sweepers improvements, memory, ... (Alex)
+* Open Data Registry, what is it ? How is it useful for PDS/CSS (Vivian)
+* Incident Response Plan (Jordan)
 
 
 # Sprint Ending 2024-01-25
