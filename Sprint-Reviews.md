@@ -18,6 +18,7 @@
 * Web modernization updates (Anil, Eddy)
 * Multitenants Registry updates (Sagar)
 * Validate on Windows (Jordan)
+* What are your takes on the Software Symposium (all)
 
 
 
