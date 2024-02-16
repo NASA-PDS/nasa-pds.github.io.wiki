@@ -12,13 +12,15 @@
 * Open Data Registry, what is it ? How is it useful for PDS/CSS (Vivian)
 * Incident Response Plan (Jordan)
 * Build 14.1 plan update submitted to Software Working Group (Jordan)
-* Documentation of archive status for registry (Thomas)
-* property list in pds-api-client (Thomas)
-* Nucleus udpdates (Ramesh)
-* Web modernization updates (Anil, Eddy)
-* Multitenants Registry updates (Sagar)
 * Validate on Windows (Jordan)
+* Multitenants Registry updates (Sagar)
+* Documentation of archive status for registry (Thomas)
+* Nucleus udpdates (Ramesh)
+* property list in pds-api-client (Thomas)
+* Web modernization updates (Anil, Eddy)
+
 * What are your takes on the Software Symposium (all)
+* Other
 
 
 
