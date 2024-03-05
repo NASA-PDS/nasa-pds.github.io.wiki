@@ -4,6 +4,11 @@
 
 * Registry-Sweepers improvements, memory, ... (Alex)
 
+## Planning
+
+* Multitenant Registry
+* Nucleus
+
 
 # Sprint Ending 2024-02-15 
 
