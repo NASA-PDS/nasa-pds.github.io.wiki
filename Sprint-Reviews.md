@@ -19,8 +19,22 @@
 
 ## Status/Planning, mostly planning (20–30 minutes each, as needed)
 
-* Multitenant Registry (Sagar, Al, all)
-* Nucleus (Ramesh, all)
+* Nucleus (Ramesh, all) 20'
+  - sprint objectives:
+       - DUM load to S3 staging bucket and synchronize to ODR s3 bucket
+       - DAG at product level: 
+
+1. validate
+2. validate-ref (on-hold)
+3. harvest
+4. glacier
+5. move data to ODR
+6. remove data from EFS 
+7. remove staging s3 bucket
+
+       - (out of scope for now) at bundle level: pds-deep-archive
+
+* Multitenant Registry (Sagar, Al, all) 20'
 
 
 # Sprint Ending 2024-02-15 
@@ -55,7 +69,8 @@ Recording: TBD
 * CORS issues on feedback widget (Thomas)
 
 * Harvest updated job configuration for multi-tenant opensearch (Al, Jordan, Thomas)
-* Nucleus documentation on gh-pages (Ramesh)
+* Nucleus documentation on gh-pages (Ramesh):
+ 
 
 
 
