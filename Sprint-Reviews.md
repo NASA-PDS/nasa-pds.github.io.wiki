@@ -22,7 +22,7 @@
 * Nucleus (Ramesh, all) 20'
   - sprint objectives:
        - DUM load to S3 staging bucket and synchronize to ODR s3 bucket
-       - (out of scope for now) at bundle level: pds-deep-archive
+       - (out of scope for now) at bundle level: pds-deep-archive, registry-mgr release.
        - DAG at product level: 
 
 1. validate
