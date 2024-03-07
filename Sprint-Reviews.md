@@ -1,13 +1,26 @@
 # Sprint Ending 2024-03-07
 
-## Demos
+## Demos (5 minutes each)
+
+* Upload CSS data on the cloud with DUM (Vivian, Ramesh)
+* add deep-archive client to registry-api branch CICD test (Jordan)
+* CodeQL static analysis (Jordan)
+* Summer Internship on GIS (Thomas)
+* Web modernization implementation status (Anil, Eddie)
+
+### Bug fixes (1 minute each)
 
 * Registry-Sweepers improvements, memory, ... (Alex)
+* Deep-archive bug fix and api dependency upgrade (Sean)
+* RDD automated generation fix (Thomas, Jordan)
+* 500 error on registry-api fix (Alex)
+* MI-label bug fix (Jordan)
 
-## Planning
 
-* Multitenant Registry
-* Nucleus
+## Planning (20-30 minutes each, as needed)
+
+* Multitenant Registry (Sagar, Al, all)
+* Nucleus (Ramesh, all)
 
 
 # Sprint Ending 2024-02-15 
