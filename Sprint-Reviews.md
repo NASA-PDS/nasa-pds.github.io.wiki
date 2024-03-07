@@ -1,6 +1,6 @@
 # Sprint Ending 2024-03-07
 
-## Demos (5 minutes each)
+## Demos (5-10 minutes each)
 
 * Upload CSS data on the cloud with DUM (Vivian, Ramesh)
 * add deep-archive client to registry-api branch CICD test (Jordan)
