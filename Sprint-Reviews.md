@@ -1,6 +1,6 @@
 # Sprint Ending 2024-03-07
 
-## Demos (5-10 minutes each)
+## Demos (5–10 minutes each)
 
 * Upload CSS data on the cloud with DUM (Vivian, Ramesh)
 * add deep-archive client to registry-api branch CICD test (Jordan)
@@ -17,7 +17,7 @@
 * MI-label bug fix (Jordan)
 
 
-## Status/Planning, mostly planning (20-30 minutes each, as needed)
+## Status/Planning, mostly planning (20–30 minutes each, as needed)
 
 * Multitenant Registry (Sagar, Al, all)
 * Nucleus (Ramesh, all)
