@@ -17,7 +17,7 @@
 * MI-label bug fix (Jordan)
 
 
-## Planning (20-30 minutes each, as needed)
+## Status/Planning, mostly planning (20-30 minutes each, as needed)
 
 * Multitenant Registry (Sagar, Al, all)
 * Nucleus (Ramesh, all)
