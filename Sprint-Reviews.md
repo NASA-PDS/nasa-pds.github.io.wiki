@@ -25,11 +25,12 @@
        - (out of scope for now) at bundle level: pds-deep-archive, registry-mgr release.
        - DAG at product level: 
 
+For CSS:
 1. validate
 2. validate-ref (on-hold)
 3. harvest
 4. glacier
-5. move data to ODR
+5. copy data to ODR
 6. remove data from EFS 
 7. remove staging s3 bucket
 
