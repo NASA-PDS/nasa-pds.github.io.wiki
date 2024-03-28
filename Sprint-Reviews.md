@@ -9,6 +9,7 @@
 * LDD bug fixes (Steve, Jordan)
 * Web modernization implementation updates (Anil, Eddie)
 * Multitenant updates (Sagar, Al)
+* Registry-api, integration of new OpenSearchClient, first step (Thomas)
 * Nucleus updates (Ramesh)
 
 
