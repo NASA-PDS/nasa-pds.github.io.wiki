@@ -7,10 +7,10 @@
 
 * Continuous Integration for nodejs, on dummy repository (Sean)
 * LDD bug fixes (Steve, Jordan)
-* Web modernization implementation updates (Anil, Eddie)
+* Nucleus updates (Ramesh)
 * Multitenant updates (Sagar, Al)
 * Registry-api, integration of new OpenSearchClient, first step (Thomas)
-* Nucleus updates (Ramesh)
+* Web modernization implementation updates (Anil, Eddie)
 
 
 # Sprint Ending 2024-03-07
