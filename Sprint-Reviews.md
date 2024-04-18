@@ -2,13 +2,14 @@
 
 ## Demos
 
-* S3 browser (Eddie)
+
 * NASA A&A (Jordan)
+* Baseline IAM policies (Sagar)
 * Sweeper performance improvement and edge case fix (Alex)
 * Data Upload Manager upgrades (Scott)
 * Loader tools (harvest/registry-mgr) for multi-tenant registry (Al)
-* Baseline IAM policies (Sagar)
 * Nucleus updates (Ramesh)
+* S3 browser (Eddie)
 * Web modernization implementation updates (Anil, Eddie)
 * Keyword search on legacy registry (Jordan)
 
