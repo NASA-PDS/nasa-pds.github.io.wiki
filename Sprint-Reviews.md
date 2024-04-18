@@ -6,7 +6,7 @@
 * NASA A&A (Jordan)
 * Sweeper performance improvement and edge case fix (Alex)
 * Data Upload Manager upgrades (Scott)
-* Loader tools (harvest/registry-mgr) for multitenant registry
+* Loader tools (harvest/registry-mgr) for multi-tenant registry (Al)
 * Baseline IAM policies (Sagar)
 * Nucleus updates (Ramesh)
 * Web modernization implementation updates (Anil, Eddie)
