@@ -2,9 +2,8 @@
 
 ## Demos
 
-
-* NASA A&A (Jordan)
 * Baseline IAM policies (Sagar)
+* NASA A&A (Jordan)
 * Sweeper performance improvement and edge case fix (Alex)
 * Data Upload Manager upgrades (Scott)
 * Loader tools (harvest/registry-mgr) for multi-tenant registry (Al)
