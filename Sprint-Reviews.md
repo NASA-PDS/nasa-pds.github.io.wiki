@@ -1,9 +1,14 @@
+# Sprint Ending 
+
+## Demos
+
+* Sweeper performance improvement and edge case fix (Alex)
+
 # Sprint Ending 2024-04-18
 
 ## Demos
 
 * Baseline IAM policies (Sagar)
-* Sweeper performance improvement and edge case fix (Alex)
 * Data Upload Manager upgrades (Scott)
 * Loader tools (harvest/registry-mgr) for multi-tenant registry (Al)
 * Nucleus updates (Ramesh)
