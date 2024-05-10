@@ -4,7 +4,7 @@
 
 * Web analytics pipelines improvments (Kai)
 * PDS4 Information Model upgrades (Steve)
-* Nucleus upgrdes (Scott)
+* DUM upgrades (Scott)
 * Nucleus automated deployment (Ramesh)
 * multitenant registry
     * Plan/schedule/communication with the nodes (Jordan, Thomas)
