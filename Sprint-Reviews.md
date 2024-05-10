@@ -2,17 +2,17 @@
 
 ## Demos
 
-* Web analytics pipelines improvments (Kai)
-* PDS4 Information Model upgrades (Steve)
 * DUM upgrades (Scott)
 * Nucleus automated deployment (Ramesh)
-* multitenant registry
+* Multitenant registry
     * Plan/schedule/communication with the nodes (Jordan, Thomas)
     * Data migration (Sagar)
     * harvest/registry-mgr (Al)
     * sweeper (Alex)
     * api (Thomas)
 * NASA SMD Software workshop, API lightning talk and overall report (Thomas)
+* PDS4 Information Model upgrades (Steve)
+* Web analytics pipelines improvments (Kai)
 * Web modernization implementation (Anil, Eddie)
 
 # Sprint Ending 2024-04-18
