@@ -317,7 +317,7 @@ Each repo should have a `.secrets.baseline` file at the top level of the repo in
 To establish or update a secrets baseline in your repository:
 
 ```
-$ detect-secrets scan --disable-plugin AbsolutePathDetectorExperimental \
+detect-secrets scan --disable-plugin AbsolutePathDetectorExperimental \
     --exclude-files '\.secrets..*' \
     --exclude-files '\.git.*' \
     --exclude-files '\.pre-commit-config\.yaml' \
