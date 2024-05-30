@@ -1,3 +1,20 @@
+# Sprint Ending 2024-05-30
+
+## Demos
+
+* OpenSearch data migration with logstash (Sagar)
+* Search API with lid resolution and q queries with multi-tenant Registry (Thomas)
+* Continuous Deployment in Dev venue (Sean)
+* Continuous Integration for web development (Anil, Eddie based on Sean development)
+* Validate-ref and other validate updates (Al)
+* Baseline IAM policies (Sagar)
+* Nucleus multitenant (Ramesh)
+* Web modernization (Anil, Eddie)
+* DDR (Vivian)
+
+
+
+
 # Sprint Ending 2024-05-09
 
 ## Demos
