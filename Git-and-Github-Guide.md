@@ -316,13 +316,21 @@ Each repo should have a `.secrets.baseline` file at the top level of the repo in
 
 To establish or update a secrets baseline in your repository:
 
-    detect-secrets scan . \
-        --all-files \
-        --disable-plugin AbsolutePathDetectorExperimental \
-        --exclude-files '\.secrets..*' \
-        --exclude-files '\.git.*' \
-        --exclude-files '\.pre-commit-config\.yaml' \
-        --exclude-files 'target' > .secrets.baseline
+```
+$ detect-secrets scan --disable-plugin AbsolutePathDetectorExperimental \
+    --exclude-files '\.secrets..*' \
+    --exclude-files '\.git.*' \
+    --exclude-files '\.pre-commit-config\.yaml' \
+    --exclude-files '\.mypy_cache' \
+    --exclude-files '\.pytest_cache' \
+    --exclude-files '\.tox' \
+    --exclude-files '\.venv' \
+    --exclude-files 'venv' \
+    --exclude-files 'dist' \
+    --exclude-files 'build' \
+    --exclude-files '.*\.egg-info' \
+    > .secrets.baseline
+```
 
 Review the secrets to determine which should be allowed and which are false positives:
 
