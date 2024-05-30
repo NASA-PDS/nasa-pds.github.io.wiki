@@ -2,6 +2,12 @@
 
 ## Demos
 
+* DDR (Vivian)
+* Web modernization (Eddie)
+* Continuous Deployment in Dev venue (Sean)
+* Continuous Integration for web development (Eddie based on Sean development)
+* Validate-ref and other validate updates (Al)
+* Nucleus multitenant (Ramesh)
 * Multitenant registry migration (Thomas, Sagar, Al, Alex)
     - infrastructure (Sagar)
     - opensearch/data (Sagar)
@@ -9,13 +15,6 @@
     - registry-sweeper (Alex)
     - command line tool (Alex)
     - Search API (Thomas)
-
-* Continuous Deployment in Dev venue (Sean)
-* Continuous Integration for web development (Anil, Eddie based on Sean development)
-* Validate-ref and other validate updates (Al)
-* Nucleus multitenant (Ramesh)
-* Web modernization (Anil, Eddie)
-* DDR (Vivian)
 
 
 
