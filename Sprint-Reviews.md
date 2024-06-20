@@ -1,3 +1,18 @@
+# Sprint Ending 2024-06-20
+
+## Demos
+
+- Registry loader for multi-tenant registry, docker image (Thomas)
+- ECS roles for registry-api (Sagar)
+- terraform script for registry-api on MCP (Thomas)
+- Command line tool to query the multitenant registry (Alex)
+- Nucleus updates (Ramesh)
+- DUM updates (Scott)
+- new test data for deep archive (Sean)
+- web modernization updates (Anil, Eddie)
+
+
+
 # Sprint Ending 2024-05-30
 
 ## Demos
