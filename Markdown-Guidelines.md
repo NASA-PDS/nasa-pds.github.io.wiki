@@ -25,7 +25,7 @@ Don't do this ❌
 A clear and concise description of what the bug is.
 ```
 
-The former uses an actual heading block element, while the later abuses an inline boldface element.
+The former uses an actual heading block element, while the latter abuses an inline boldface element.
 
 
 ## 😮 Emoji
