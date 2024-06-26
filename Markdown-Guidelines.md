@@ -27,6 +27,7 @@ A clear and concise description of what the bug is.
 
 The former uses an actual heading block element, while the latter abuses an inline boldface element.
 
+Why do this? One tangible benefit is for accessibility: screen-readers use semantic structure to better present information for people with disabilities. For example, a screen reader can speak boldface text in an emphatic voice while keyboard shortcuts allow those with motor difficulties to navigate between headings. Using boldface as a heading defeats both of these assistive technologies.
 
 ## 😮 Emoji
 
