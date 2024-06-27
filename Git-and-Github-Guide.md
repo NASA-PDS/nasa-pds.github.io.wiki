@@ -24,8 +24,9 @@ Getting Started with Github
 
 Instead of reinventing the wheel, there are countless trainings online.
 Here are few good ones we have found:
-* Lynda.com: https://www.lynda.com/Git-training-tutorials/1383-0.html
-* TBD
+* LinkedIn Learning Git Essentials: https://www.linkedin.com/learning/git-essential-training-19417064
+* Getting Started with Git: https://git-scm.com/doc
+* TBD Git Desktop Training: 
 
 ---
 
