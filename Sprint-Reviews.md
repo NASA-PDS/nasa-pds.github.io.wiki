@@ -1,3 +1,16 @@
+# Sprint Ending 2024-07-11
+
+## Demos
+- GIS Treks Titan (Matt)
+- Editorial working group, what is it ? (Jordan, Mike, Ed)
+- Status on registry migration, from registry user workshop (Thomas)
+- Issue with OpenSearch serverless (Al, Thomas)
+- s3-browser on non-root URLs (Eddie)
+- Web modernization updates (Anil, Eddie)
+
+
+
+
 # Sprint Ending 2024-06-20
 
 ## Demos
