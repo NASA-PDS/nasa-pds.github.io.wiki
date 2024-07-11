@@ -2,7 +2,7 @@
 
 ## Demos
 - GIS Treks Titan (Matt)
-- Editorial working group, what is it ? (Jordan, Mike, Ed)
+- Editorial working group, what is it ? (Jordan, Mike, Ed - Jordan will do this presentation if the MC has ended in time)
 - Status on registry migration, from registry user workshop (Thomas)
 - Issue with OpenSearch serverless (Al, Thomas)
 - s3-browser on non-root URLs (Eddie)
