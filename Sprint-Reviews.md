@@ -3,15 +3,15 @@
 ## Demos
 
 - AWS Cost management per node (Ramesh)
-- Cognito based authentication for Nucleus (Ramesh)  
-- registry API, latest development and non-regression automated tests, credentials renewals (Alex, Thomas)
-- cloud front deployment with terraform (Thomas, Vivian, Sagar)
-- Updated contxt product for web modernization (Steve, Sophia)
+- Cognito based authentication for Nucleus (Ramesh)
 - S3 metadata updated by Data Upload Manager (Scott)
+- cloud front deployment with terraform (Thomas, Vivian, Sagar)
 - local stack, a solution for integration tests ? (Scott)
+- registry manager can set archive status and delete data (Al)  
+- registry API, latest development and non-regression automated tests, credentials renewals (Alex, Thomas)
 - New continuous monitoring (Sean)
 - GIS web demo with new layers, QGIS export (Matt)
-- registry manager can set archive status and delete data (Al)
+- Updated context product for web modernization (Steve, Sophia)
 - web modernization updates (Anil, Eddie)
 - automated tests for PDS4 Information Model and LDDTool (Miguel, Jordan)
 
