@@ -11,9 +11,10 @@
 - registry API, latest development and non-regression automated tests, credentials renewals (Alex, Thomas)
 - New continuous monitoring (Sean)
 - GIS web demo with new layers, QGIS export (Matt)
+- automated tests for PDS4 Information Model and LDDTool (Miguel, Jordan)
 - Updated context product for web modernization (Steve, Sophia)
 - web modernization updates (Anil, Eddie)
-- automated tests for PDS4 Information Model and LDDTool (Miguel, Jordan)
+
 
 
 
