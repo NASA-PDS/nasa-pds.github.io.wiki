@@ -5,6 +5,7 @@
 - AWS Cost management per node (Ramesh)
 - Cognito based authentication for Nucleus (Ramesh)  
 - registry API, latest development and non-regression automated tests, credentials renewals (Alex, Thomas)
+- cloud front deployment with terraform (Thomas, Vivian, Sagar)
 - Updated contxt product for web modernization (Steve, Sophia)
 - S3 metadata updated by Data Upload Manager (Scott)
 - local stack, a solution for integration tests ? (Scott)
