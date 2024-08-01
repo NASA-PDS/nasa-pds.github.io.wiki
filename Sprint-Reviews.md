@@ -1,3 +1,19 @@
+# Sprint Ending 2024-08-01
+
+## Demos
+
+- AWS Cost management per node (Ramesh)
+- Cognito based authentication for Nucleus (Ramesh)  
+- registry API, latest development and non-regression automated tests, credentials renewals (Alex, Thomas)
+- Updated contxt product for web modernization (Steve, Sophia)
+- S3 metadata updated by Data Upload Manager (Scott)
+- New continuous monitoring (Sean)
+- GIS web demo with new layers, QGIS export (Matt)
+- registry manager can set archive status and delete data (Al)
+- web modernization updates (Anil, Eddie)
+
+
+
 # Sprint Ending 2024-07-11
 
 ## Demos
