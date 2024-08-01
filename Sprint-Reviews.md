@@ -4,7 +4,7 @@
 
 - AWS Cost management per node (Ramesh)
 - Cognito based authentication for Nucleus (Ramesh)
-- S3 metadata updated by Data Upload Manager (Scott)
+- --S3 metadata updated by Data Upload Manager (Scott)--
 - cloud front deployment with terraform (Thomas, Vivian, Sagar)
 - local stack, a solution for integration tests ? (Scott)
 - registry manager can set archive status and delete data (Al)  
