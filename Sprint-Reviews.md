@@ -7,6 +7,7 @@
 - registry API, latest development and non-regression automated tests, credentials renewals (Alex, Thomas)
 - Updated contxt product for web modernization (Steve, Sophia)
 - S3 metadata updated by Data Upload Manager (Scott)
+- local stack, a solution for integration tests ? (Scott)
 - New continuous monitoring (Sean)
 - GIS web demo with new layers, QGIS export (Matt)
 - registry manager can set archive status and delete data (Al)
