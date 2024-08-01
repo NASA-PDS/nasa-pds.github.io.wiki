@@ -13,6 +13,8 @@
 - GIS web demo with new layers, QGIS export (Matt)
 - registry manager can set archive status and delete data (Al)
 - web modernization updates (Anil, Eddie)
+- automated tests for PDS4 Information Model and LDDTool (Miguel, Jordan)
+
 
 
 
