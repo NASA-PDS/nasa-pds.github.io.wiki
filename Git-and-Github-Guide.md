@@ -313,10 +313,11 @@ We recommend creating a virtual environment for Detect Secrets. For example, as 
 Then add `~/Tools/detect-secrets/bin` to your `PATH`.
 
 ### Create or Update Secrets Baseline
-Each repo should have a `.secrets.baseline` file at the top level of the repo in order to avoid false results in the execution of the Secrets Detection scan in GitHub Actions.
+Each repo should have a `.secrets.baseline` file at the top level of the repo in order to avoid false results in the execution of the Secrets Detection scan in GitHub Actions. The baseline tells what "secrets" are actually okay, things like email addresses _we want_ in the repository, or which _example API keys_ are just example API keys and not actual ones, etc. It's a catalog of false positives.
 
-To establish or update a secrets baseline in your repository:
+To establish or update a secrets baseline in your repository depends on the kind of repository.
 
+For Python:
 ```
 detect-secrets scan --disable-plugin AbsolutePathDetectorExperimental \
     --exclude-files '\.secrets..*' \
@@ -330,6 +331,26 @@ detect-secrets scan --disable-plugin AbsolutePathDetectorExperimental \
     --exclude-files 'dist' \
     --exclude-files 'build' \
     --exclude-files '.*\.egg-info' \
+    > .secrets.baseline
+```
+
+For Java:
+```
+detect-secrets scan --disable-plugin AbsolutePathDetectorExperimental \
+    --exclude-files '\.git.*' \
+    --exclude-files '\.pre-commit-config\.yaml' \
+    --exclude-files '\.secrets..*' \
+    --exclude-files 'target' \
+    > .secrets.baseline
+```
+
+And for Node.js:
+```
+detect-secrets scan --disable-plugin AbsolutePathDetectorExperimental \
+    --exclude-files '\.git.*' \
+    --exclude-files '\.pre-commit-config\.yaml' \
+    --exclude-files '\.secrets..*' \
+    --exclude-files 'node_modules'\
     > .secrets.baseline
 ```
 
