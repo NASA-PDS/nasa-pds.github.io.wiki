@@ -1,6 +1,9 @@
 # Sprint Ending 2024-08-22
 
 ## Demo
+- Web modernization (Anil, Eddie, Sean):
+    - Search data 
+    - build workflow for Continuous Deployment
 - GIS service integration in PDS, Matt's internship, final presentation recorded https://teams.microsoft.com/l/meetup-join/19%3ameeting_Y2M5NDNiNTctNTQ3Ni00MDA5LWIxM2ItOTNhNzI2MWFkYmQ5%40thread.v2/0?context=%7b%22Tid%22%3a%22545921e0-10ef-4398-8713-9832ac563dad%22%2c%22Oid%22%3a%22273d84fc-30d4-42f7-93b2-eaefd00ae828%22%7d
 - registry-mgr/harvest (Al):
   - renew credentials
@@ -11,9 +14,7 @@
 - validate-refs with opensearch serverless (Al)
 - nucleus store copy of data in S3 bucket as hot copy and cold archive. (Ramesh)
 - DUM: improvements after feedback from SBN (Scott)
-- Web modernization (Anil, Eddie, Sean):
-    - Search data 
-    - build workflow for Continuous Deployment
+
 
 
 
