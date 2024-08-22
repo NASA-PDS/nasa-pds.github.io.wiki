@@ -7,6 +7,7 @@
   - set-archive-status/delete data for many products (from -packageId option)
   - default archive status is an harvest argument
   - works in production
+- new roles on AWS (Sagar)
 - registry-api in production (Alex, Thomas)
 - validate-refs with opensearch serverless (Al)
 - nucleus store copy of data in S3 bucket as hot copy and cold archive. (Ramesh)
