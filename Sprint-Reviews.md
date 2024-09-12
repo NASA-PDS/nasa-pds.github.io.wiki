@@ -1,17 +1,18 @@
 # Sprint Ending 2024-09-12
 
 ## Demo
-- API doc, clients updates (Thomas)
-- Seismic use case (Thomas)
-- Discipline node registry beta test (Thomas)
-- Cognito service for real users (Ramesh)
+
 - Web modernization:
     - Search (Eddie)
     - Home page (Anil)
     - Deployment on MCP Dev ? (Sean, Eddie)
 
 - deep-archive bug fixes (Sean)
+- Cognito service for real users (Ramesh)
 - registry-sweeper for multi-tenant registry (Alex, Sagar)
+- API doc, clients updates (Thomas)
+- Seismic use case (Thomas)
+- Discipline node registry beta test (Thomas)
 
 
 
