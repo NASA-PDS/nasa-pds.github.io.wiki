@@ -39,6 +39,7 @@ The sidebar → has all the pages; below ↓ they're organized into topics.
     - Using Git and GitHub
     - Using GitHub Issues
     - Using Maven
+    - [Managing GitHub Accounts and Notifications](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Managing-GitHub-Accounts-and-Notifications)
     - [Dockerfile Practices](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Good-Dockerfile-Practices)
     - [Java Exceptions Gotcha](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Java-Exceptions-Gotcha)
     - [Markdown Guidelines](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Markdown-Guidelines)
