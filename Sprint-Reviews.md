@@ -8,7 +8,8 @@
 - registry-api, page size and performances (Thomas)
 - Planetary Data Cloud tenant roles and Dev/Test/Prod policies (Vivian)
 - Testrail, more automation (Thomas)
-- Web Mod Portal, MVP - 7 days (Anil, Eddie)
+- Access Nucleus Airflow UI with Congnito credentials and web token (Ramesh)
+- Web Mod Portal, MVP -7 days (Anil, Eddie)
 
 
 
