@@ -3,13 +3,17 @@
 ## Demo
 
 - Solr Registry Search (Jordan)
-- harvest/registry improvements during beta-tests (on-going) (Al, Thomas, Sagar)
-- trailing / in cloudfront services (Thomas)
-- registry-api, page size and performances (Thomas)
+- Harvest/registry improvements during beta-tests (on-going) (Al, Thomas, Sagar):
+    - harvest discipline node name 
+    - number of fields updated in schema https://github.com/NASA-PDS/harvest/issues/190
+    - documentation
+- trailing / in cloudfront services (Thomas) https://github.com/NASA-PDS/pds-mcp-infra/pull/14
+- registry-api, page size and performances (Thomas) https://github.com/NASA-PDS/registry-api/issues/552
 - Planetary Data Cloud tenant roles and Dev/Test/Prod policies (Vivian)
-- Testrail, more automation (Thomas)
+- ~Testrail, more automation (Thomas)~
+- Data Upload Manager on LocalStack (Scott)
 - Access Nucleus Airflow UI with Congnito credentials and web token (Ramesh)
-- Web Mod Portal, MVP -7 days (Anil, Eddie)
+- ~Web Mod Portal, MVP -7 days (Anil, Eddie)~
 
 
 
