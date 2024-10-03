@@ -1,3 +1,18 @@
+# Sprint Ending 2024-10-03
+
+## Demo
+
+- Solr Registry Search (Jordan)
+- harvest/registry improvements during beta-tests (on-going) (Al, Thomas, Sagar)
+- trailing / in cloudfront services (Thomas)
+- registry-api, page size and performances (Thomas)
+- Planetary Data Cloud tenant roles and Dev/Test/Prod policies (Vivian)
+- Testrail, more automation (Thomas)
+- Web Mod Portal, MVP - 7 days (Anil, Eddie)
+
+
+
+
 # Sprint Ending 2024-09-12
 
 ## Demo
