@@ -2,7 +2,6 @@
 
 ## Demo
 
-- Solr Registry Search (Jordan)
 - Harvest/registry improvements during beta-tests (on-going) (Al, Thomas, Sagar):
     - harvest discipline node name https://github.com/NASA-PDS/harvest/issues/186
     - number of fields updated in schema https://github.com/NASA-PDS/harvest/issues/190
@@ -13,6 +12,7 @@
 - ~Testrail, more automation (Thomas)~
 - Data Upload Manager on LocalStack (Scott)
 - Access Nucleus Airflow UI with Congnito credentials and web token (Ramesh)
+- Solr Registry Search (Jordan)
 - ~Web Mod Portal, MVP -7 days (Anil, Eddie)~
 
 
