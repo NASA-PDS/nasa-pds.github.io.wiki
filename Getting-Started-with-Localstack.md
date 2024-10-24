@@ -28,13 +28,18 @@ To actually run Localstack, it is necessary to authorize the local CLI installat
 
 To begin, first create a user account here: https://app.localstack.cloud/sign-up
 
+*Note:* When registering the account it is recommended you use an email address, rather than selecting the option for Github SSO. This is to ensure you are presented with the option to register for a "Hobbyist" account, which will allow you to proceed with the following instructions without incurring any recurring charges:
+
+<img width="944" alt="Screenshot 2024-10-23 at 9 47 45 AM" src="https://github.com/user-attachments/assets/1560b623-4a68-49fd-bd9b-942fc4962c5f">
+
+
 After creating and verifying the account, log in with your credentials here: https://app.localstack.cloud/sign-in
 
 Once logged in, you should be brought to the Localstack webapp Dashboard:
 
 <img width="1795" alt="Screenshot 2024-10-22 at 2 38 45 PM" src="https://github.com/user-attachments/assets/193ce464-ef65-4b6d-8c4d-70f8bc3efa52">
 
-Next, the license to be associated with the account must be selected and activated. This can be done from the **Users and Licenses** Menu (available from the Workspace tab on the left-side menu). For the purposes of these instructions, activating a "Hobby License" (i.e. free) should be sufficient.
+Next, the license to be associated with the account must be selected and activated. This can be done from the **Users and Licenses** Menu (available from the Workspace tab on the left-side menu). For the purposes of these instructions, activating the "Hobby License" should be sufficient.
 
 Once a license is active, navigate to the **Auth Token** page (under the Workspace tab on the left-side menu), or go to https://app.localstack.cloud/workspace/auth-token
 
