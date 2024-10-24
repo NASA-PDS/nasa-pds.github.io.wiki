@@ -1,3 +1,14 @@
+# Sprint Ending 2024-10-24
+
+## Demo
+- Localstack for DUM (Scott)
+- Registry, new release after beta test phase (Thomas, Al)
+- TRR (Vivian)
+- Testrail, more automation (Thomas)
+- Data curation, migration for the Web Mod portal (Jordan, Sean, Thomas)
+- Web Mod Portal, MVP +14 days (Anil, Eddie)
+
+
 # Sprint Ending 2024-10-03
 
 ## Demo
@@ -11,7 +22,7 @@
 - Planetary Data Cloud tenant roles and Dev/Test/Prod policies (Vivian)
 - ~Testrail, more automation (Thomas)~
 - Data Upload Manager on LocalStack (Scott)
-- Access Nucleus Airflow UI with Congnito credentials and web token (Ramesh)
+- Access Nucleus Airflow UI with Cognito credentials and web token (Ramesh)
 - Solr Registry Search (Jordan)
 - ~Web Mod Portal, MVP -7 days (Anil, Eddie)~
 
