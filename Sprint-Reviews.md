@@ -1,6 +1,27 @@
+# Sprint Ending 2024-11-14
+
+Hot map:
+![20200313_retouch11](https://github.com/user-attachments/assets/56fbe838-0673-492a-9173-1da972bd4f1b)
+
+
+## Demos
+- Rings ontology (Sara, Jordan)
+- Information model upgrades for build 15.0 (Steve, Jordan)
+- New registry tools release and node on-boarding status (Al, Alex, Sagar, Thomas)
+- Harvest in nucleus (Ramesh)
+- Web portal updates (Anil, Eddie, Sean):
+   - improvments to MVP
+   - drupal 
+- peppi (Scott)
+- SBN Catch foreseen deployments (Vivian)
+
+
+
+
+
 # Sprint Ending 2024-10-24
 
-## Demo
+## Demos
 - Localstack for DUM (Scott)
 - Registry, new release after beta test phase (Thomas, Al)
 - TRR (Vivian)
