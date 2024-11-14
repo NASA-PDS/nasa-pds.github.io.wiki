@@ -5,14 +5,14 @@ Hot map:
 
 
 ## Demos
-- Rings ontology (Sara, Jordan)
-- Information model upgrades for build 15.0 (Steve, Jordan)
-- New registry tools release and node on-boarding status (Al, Alex, Sagar, Thomas)
-- Harvest in nucleus (Ramesh)
 - Web portal updates (Anil, Eddie, Sean):
    - improvments to MVP
    - drupal 
 - peppi (Scott)
+- Rings ontology (Sara, Jordan)
+- Information model upgrades for build 15.0 (Steve, Jordan)
+- New registry tools release and node on-boarding status (Al, Alex, Sagar, Thomas)
+- Harvest in nucleus (Ramesh)
 - SBN Catch foreseen deployments (Vivian)
 
 
