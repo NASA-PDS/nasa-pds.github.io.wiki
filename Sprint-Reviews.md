@@ -1,5 +1,7 @@
 # Sprint Ending 2024-12-05
 
+Hot map:
+
 ![20200313_retouch13](https://github.com/user-attachments/assets/f519a8bc-638e-4c47-b5d1-6d713c665fcf)
 
 
