@@ -7,7 +7,6 @@ Hot map:
 
 ## Demos
 - one cloud, shared by all nodes, for the PDS why ? (Jordan)
-- Investigation gold-copies (Jordan)
 - Information model updates (Steve, Ron, Jordan)
 - Peppi and its sparkling notebooks (Scott, Thomas)
 - Web portal facets filters (Eddie)
