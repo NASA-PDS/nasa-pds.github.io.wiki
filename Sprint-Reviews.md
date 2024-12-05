@@ -1,7 +1,18 @@
-# Sprint Ending 2-24-12-05
+# Sprint Ending 2024-12-05
+
+
 
 ## Demos
 - one cloud, shared by all nodes, for the PDS why ? (Jordan)
+- registry tools upgrades (Al)
+- Investigation gold-copies (Jordan)
+- Information model updates (Steve, Ron, Jordan)
+- Peppi and its sparkling notebooks (Scott, Thomas)
+- Web portal facets filters (Eddie)
+- Web portal, Drupal integration, devops analysis (Sean)
+
+
+
 
 
 # Sprint Ending 2024-11-14
