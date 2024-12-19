@@ -14,6 +14,7 @@ Hot Map:
 - Web Mod Portal (Anil, Eddie)
 - Memory leak solution for legacy registry (Jordan)
 - Cloud cost management (Jordan)
+- SonarCloud demo (Jordan)
 
 
 # Sprint Ending 2024-12-05
