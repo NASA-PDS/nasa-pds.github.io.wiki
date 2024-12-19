@@ -3,7 +3,8 @@ Review anticipated on 2024-12-19, also known as the Ugly Sweater Sprint Review
 
 Hot Map: 
 
-To Be Added
+<img width="1383" alt="image" src="https://github.com/user-attachments/assets/eb62d073-c50c-40e6-9064-848ff268a966" />
+
 
 ## Demos
 
