@@ -8,7 +8,6 @@ Hot Map:
 
 ## Demos
 
-- MI-Label Json inputs (Jordan)
 - new registry tools versions (Thomas)
 - OL8 tests (Catherine)
 - Peppi, upgraded notebooks for AGU workshops (Scott, Thomas)
