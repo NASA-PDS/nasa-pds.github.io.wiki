@@ -1,3 +1,20 @@
+# Sprint Ending 2024-12-26
+Review anticipated on 2024-12-19, also known as the Ugly Sweater Sprint Review
+
+Hot Map: 
+
+To Be Added
+
+## Demos
+
+- MI-Label Json inputs (Jordan)
+- new registry tools versions (Thomas)
+- OL8 tests (Catherine)
+- Peppi, upgraded notebooks for AGU workshops (Scott, Thomas)
+- Web Mod Portal (Anil, Eddie)
+- Memory leak solution for legacy registry (Jordan) 
+
+
 # Sprint Ending 2024-12-05
 
 Hot map:
