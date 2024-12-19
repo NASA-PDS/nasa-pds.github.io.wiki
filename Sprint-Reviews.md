@@ -12,7 +12,7 @@ Hot Map:
 - OL8 tests (Catherine)
 - Peppi, upgraded notebooks for AGU workshops (Scott, Thomas)
 - Web Mod Portal (Anil, Eddie)
-- Memory leak solution for legacy registry (Jordan) 
+- Memory leak solution for legacy registry (Jordan)
 
 
 # Sprint Ending 2024-12-05
