@@ -13,6 +13,7 @@ Hot Map:
 - Peppi, upgraded notebooks for AGU workshops (Scott, Thomas)
 - Web Mod Portal (Anil, Eddie)
 - Memory leak solution for legacy registry (Jordan)
+- Cloud cost management (Jordan)
 
 
 # Sprint Ending 2024-12-05
