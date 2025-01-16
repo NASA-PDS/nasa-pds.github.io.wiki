@@ -10,7 +10,7 @@
 
 - Harvest log summary fixes (Al)
 - New terraform modules (Sagar, Vivian)
-- Nucleus updates (Ramesh)
+- Nucleus cognito authentication (Ramesh)
 - Registry: Read only access to all indexes, write in only one (Sagar)
 - Registry scrubbed doc (Thomas)
 - Registry-sweeper, fix LDDs (Alex)
