@@ -15,6 +15,7 @@ To Be Done
 - Peppi, target from keyword, mission specific implementation / cross mission interface (Scott)
 - Web Portal updates (Eddie, Anil)
 - Web portal Drupal design (Anil, Sean)
+- Nucleus updates (Ramesh)
 
 
 # Sprint Ending 2024-12-26
