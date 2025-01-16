@@ -1,4 +1,10 @@
 # Sprint Ending 2025-01-16
+TBD - Actions from last retro:
+* try to set a specific agenda grouping by component with time slots identified
+* Put user services / front end updates at the front of the review to engage users, community, and non-technical people
+* Move technical/developer focused talks towards the end and clearly delineate these tasks
+
+# Sprint Ending 2025-01-16
 
 ## Hot Map
 
