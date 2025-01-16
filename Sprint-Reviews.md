@@ -23,8 +23,8 @@ TBD - Actions from last retro:
 - Peppi, target from keyword, mission specific implementation / cross mission interface (Scott)
 - Web portal Drupal design (Anil, Sean)
 - Web Portal updates (Eddie, Anil)
-- Summer internship proposals (Thomas)
 - Current Website Architecture (Jordan)
+- Summer internship proposals (Thomas)
 - Copilot demo 
 
 
