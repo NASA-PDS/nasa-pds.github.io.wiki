@@ -1,3 +1,22 @@
+# Sprint Ending 2025-01-16
+
+## Hot Map
+
+To Be Done
+
+## Demos
+
+- Summer internship proposals (Thomas)
+- Harvest log summary fixes (Al)
+- New terraform modules (Sagar, Vivian)
+- Registry: Read only access to all indexes, write in only one (Sagar)
+- Registry scrubbed doc (Thomas)
+- Registry-sweeper, fix LDDs (Alex)
+- Peppi, target from keyword, mission specific implementation / cross mission interface (Scott)
+- Web Portal updates (Eddie, Anil)
+- Web portal Drupal design (Anil, Sean)
+
+
 # Sprint Ending 2024-12-26
 Review anticipated on 2024-12-19, also known as the Ugly Sweater Sprint Review
 
