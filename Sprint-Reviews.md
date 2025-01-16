@@ -2,7 +2,8 @@
 
 ## Hot Map
 
-To Be Done
+<img width="1655" alt="image" src="https://github.com/user-attachments/assets/498024b0-d079-4958-97b5-3bd703f3e229" />
+
 
 ## Demos
 
