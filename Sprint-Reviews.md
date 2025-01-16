@@ -7,16 +7,18 @@
 
 ## Demos
 
-- Summer internship proposals (Thomas)
+
 - Harvest log summary fixes (Al)
 - New terraform modules (Sagar, Vivian)
 - Registry: Read only access to all indexes, write in only one (Sagar)
 - Registry scrubbed doc (Thomas)
+- Web portal Drupal design (Anil, Sean)
+- Nucleus updates (Ramesh)
 - Registry-sweeper, fix LDDs (Alex)
 - Peppi, target from keyword, mission specific implementation / cross mission interface (Scott)
 - Web Portal updates (Eddie, Anil)
-- Web portal Drupal design (Anil, Sean)
-- Nucleus updates (Ramesh)
+- Summer internship proposals (Thomas)
+- Copilot demo 
 
 
 # Sprint Ending 2024-12-26
