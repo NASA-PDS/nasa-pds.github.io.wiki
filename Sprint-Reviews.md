@@ -2,7 +2,8 @@
 
 ## Hot Map
 
-TBD
+![Conceptual_Technical architecture - interfaces (6)](https://github.com/user-attachments/assets/8dcd2d9e-6ea4-4e65-8682-69fd20f0ed00)
+
 
 ## Demos
 
