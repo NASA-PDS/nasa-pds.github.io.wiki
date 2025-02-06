@@ -1,3 +1,31 @@
+# Sprint Ending 2025-02-06
+
+## Hot Map
+
+TBD
+
+## Demos
+
+### Web
+
+* Web modernization status (Anil, Sean, Eddie)
+
+### Nucleus and nodes tools and services
+
+* Nucleus with Cognito ready for production (Ramesh)
+
+### Registry
+
+* Registry index structure (Alex, Sagar, Thomas)
+* Web cache poisoning in the registry-api (Thomas)
+
+### Infrastructure (systems and CICD)
+
+* no updates this sprint
+
+
+
+
 # Sprint Ending 2025-01-16
 TBD - Actions from last retro:
 * try to set a specific agenda grouping by component with time slots identified
