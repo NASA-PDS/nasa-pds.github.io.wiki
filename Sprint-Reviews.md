@@ -7,20 +7,26 @@
 
 ## Demos
 
-### Web, _2:10pm PDT_
+### User Demos
+Intended for gaining feedback and inputs from all stakeholders, including end users.
+
+#### Web, _2:10pm PDT_
 
 * Web modernization status (Anil, Sean, Eddie)
 
-### Nucleus and nodes tools and services _2:20pm PDT_
+#### Node Tools and Services _2:20pm PDT_
 
 * Nucleus with Cognito ready for production (Ramesh)
 
-### Registry _2:25pm PDT_
+### Technical Demos
+Deep dive into technical demos/discussions around internal system components.
+
+#### Registry _2:25pm PDT_
 
 * Registry index structure (Alex, Sagar, Thomas)
 * Web cache poisoning in the registry-api (Thomas)
 
-### Infrastructure (systems and CICD)
+### Infrastructure (Systems and CICD)
 
 * no updates this sprint
 
