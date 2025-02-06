@@ -1,4 +1,4 @@
-# Sprint Ending 2025-02-06, 2:05pm PDT
+# Sprint Ending 2025-02-06, _2:05pm PDT_
 
 ## Hot Map
 
@@ -6,15 +6,15 @@ TBD
 
 ## Demos
 
-### Web, 2:10pm PDT
+### Web, _2:10pm PDT_
 
 * Web modernization status (Anil, Sean, Eddie)
 
-### Nucleus and nodes tools and services 2:20pm PDT
+### Nucleus and nodes tools and services _2:20pm PDT_
 
 * Nucleus with Cognito ready for production (Ramesh)
 
-### Registry 2:25pm PDT
+### Registry _2:25pm PDT_
 
 * Registry index structure (Alex, Sagar, Thomas)
 * Web cache poisoning in the registry-api (Thomas)
