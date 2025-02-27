@@ -331,6 +331,12 @@ detect-secrets scan --disable-plugin AbsolutePathDetectorExperimental \
     --exclude-files 'dist' \
     --exclude-files 'build' \
     --exclude-files '.*\.egg-info' \
+    --exclude-files '.*\.tfstate' \
+    --exclude-files '.*\.tfstate.*' \
+    --exclude-files '.*\.tfvars' \
+    --exclude-files '.*\.terraform' \
+    --exclude-files '.*\.terraformrc' \
+    --exclude-files '.*\terraform.rc' \
     > .secrets.baseline
 ```
 
@@ -341,6 +347,12 @@ detect-secrets scan --disable-plugin AbsolutePathDetectorExperimental \
     --exclude-files '\.pre-commit-config\.yaml' \
     --exclude-files '\.secrets..*' \
     --exclude-files 'target' \
+    --exclude-files '.*\.tfstate' \
+    --exclude-files '.*\.tfstate.*' \
+    --exclude-files '.*\.tfvars' \
+    --exclude-files '.*\.terraform' \
+    --exclude-files '.*\.terraformrc' \
+    --exclude-files '.*\terraform.rc' \
     > .secrets.baseline
 ```
 
@@ -351,6 +363,12 @@ detect-secrets scan --disable-plugin AbsolutePathDetectorExperimental \
     --exclude-files '\.pre-commit-config\.yaml' \
     --exclude-files '\.secrets..*' \
     --exclude-files 'node_modules'\
+    --exclude-files '.*\.tfstate' \
+    --exclude-files '.*\.tfstate.*' \
+    --exclude-files '.*\.tfvars' \
+    --exclude-files '.*\.terraform' \
+    --exclude-files '.*\.terraformrc' \
+    --exclude-files '.*\terraform.rc' \
     > .secrets.baseline
 ```
 
