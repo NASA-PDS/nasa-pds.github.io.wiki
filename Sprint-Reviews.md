@@ -1,7 +1,9 @@
 # Sprint Ending 2025-02-27, _2:05pm PDT_
 
 ## Hot Map
-TBD
+![Conceptual_Technical architecture - interfaces](https://github.com/user-attachments/assets/ddd84e19-5a60-4762-ba54-557af5183afd)
+
+
 
 ## Demos
 
