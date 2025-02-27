@@ -1,3 +1,32 @@
+# Sprint Ending 2025-02-27, _2:05pm PDT_
+
+## Hot Map
+TBD
+
+## Demos
+
+### User demos 2:10 - 2:40pm PDT
+_Intended for gaining feedback and inputs from all stakeholders, including end users._
+
+- Web portal, user facing updates (Anil, Eddie)
+- peppi, online documentation updates (Thomas)
+- Search-API, PDS4+xml and json re-implemented (Thomas)
+- Search-API, Facet interface design (Thomas, Alex)
+- Data Upload Manager improvements (Scott)
+
+
+### Technical demos 2:40 - 3:10pm PDT
+_Deep dive into technical demos/discussions around internal system components._
+
+- summer internship project (Thomas)
+- How to re-use a module in your terraform script, ECS example (Sagar)
+- Nucleus, terraform script break up (Ramesh)
+- Data Volume Estimates (Vivian)
+- Web portal, drupal integration strategy (Anil, Sean, Eddie)
+
+
+
+
 # Sprint Ending 2025-02-06, _2:05pm PDT_
 
 ## Hot Map
