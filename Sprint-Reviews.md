@@ -2,9 +2,7 @@
 
 ## Hot Map
 
-<img width="1355" alt="image" src="https://github.com/user-attachments/assets/a4876f1c-877d-49a8-87da-6b3aaca8fe3c" />
-
-
+<img width="1355" alt="image" src="https://github.com/user-attachments/assets/850f0e91-f486-441b-90b6-caf94af4f3e7" />
 
 ## Demos
 
