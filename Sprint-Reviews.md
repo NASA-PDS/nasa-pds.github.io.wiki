@@ -1,3 +1,30 @@
+# Sprint Ending 2025-03-20, _2:05pm PDT_
+
+## Hot Map
+TBD
+
+
+
+## Demos
+
+### User demos 2:10 - 2:40pm PDT
+_Intended for gaining feedback and inputs from all stakeholders, including end users._
+
+- Migrate 1.6 PB of data in 2 days  (Vivian, Jordan)
+- Validate-ref works with new Registry (Al, Jordan)
+- New feedback widget for IMG node (Catherine)
+
+
+
+
+### Technical demos 2:40 - 3:10pm PDT
+_Deep dive into technical demos/discussions around internal system components._
+
+- TBD
+
+
+
+
 # Sprint Ending 2025-02-27, _2:05pm PDT_
 
 ## Hot Map
