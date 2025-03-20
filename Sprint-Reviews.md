@@ -13,6 +13,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 - Migrate 1.6 PB of data in 2 days  (Vivian, Jordan)
 - Validate-ref works with new Registry (Al, Jordan)
 - New feedback widget for IMG node (Catherine)
+-  Nucleus backlog process (Ramesh)
 
 
 
