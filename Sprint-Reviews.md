@@ -20,7 +20,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 ### Technical demos 2:40 - 3:10pm PDT
 _Deep dive into technical demos/discussions around internal system components._
 
-- TBD
+- S3 batch operations (Ramesh)
 
 
 
