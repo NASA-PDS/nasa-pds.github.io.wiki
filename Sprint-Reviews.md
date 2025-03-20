@@ -1,7 +1,8 @@
 # Sprint Ending 2025-03-20, _2:05pm PDT_
 
 ## Hot Map
-TBD
+
+<img width="1355" alt="image" src="https://github.com/user-attachments/assets/a4876f1c-877d-49a8-87da-6b3aaca8fe3c" />
 
 
 
@@ -22,6 +23,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 _Deep dive into technical demos/discussions around internal system components._
 
 - S3 batch operations (Ramesh)
+- Sweepers in production (Alex, Sagar)
 
 
 
