@@ -2,23 +2,22 @@
 
 ## Hot Map
 
-TBD
+<img width="1353" alt="image" src="https://github.com/user-attachments/assets/7d7c086b-4359-4428-ae4e-45e4579554ff" />
 
 ## Demos
 
 ### User demos 2:10 - 2:40pm PDT
 _Intended for gaining feedback and inputs from all stakeholders, including end users._
 
-- note on management of bundles or collections with duplicate lids, but different vid (Sean, Thomas)
 - fix on registry-manager (Al)
+- validate updates (Al)
+- deep-archive fixes (Sean)
+- note on management of bundles or collections with duplicate lids, but different vid (Thomas)
 - new test in registry  (Alex)
-- testrail plans for TRR (Thomas, Vivian, on behalf of Catherine)
+- registry-sweepers in production (Sagar) 
 - Nucleus compressed file handling (Ramesh)
 - drupal web site (Web mod), updates (Anil, Eddie)
-- registry-sweepers in production (Sagar) 
-- validate updates (Al)
-
-
+- testrail plans for TRR (Thomas, Vivian, on behalf of Catherine)
 
 
 
