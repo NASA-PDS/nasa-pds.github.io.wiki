@@ -15,7 +15,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 - note on management of bundles or collections with duplicate lids, but different vid (Thomas)
 - new test in registry  (Alex)
 - registry-sweepers in production (Sagar) 
-- Nucleus compressed file handling (Ramesh)
+- Nucleus compressed file handling and other updates (Ramesh)
 - drupal web site (Web mod), updates (Anil, Eddie)
 - testrail plans for TRR (Thomas, Vivian, on behalf of Catherine)
 
