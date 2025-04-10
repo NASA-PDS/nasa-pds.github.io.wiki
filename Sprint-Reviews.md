@@ -1,3 +1,36 @@
+# Sprint Ending 2025-04-10, _2:05pm PDT_
+
+## Hot Map
+
+TBD
+
+## Demos
+
+### User demos 2:10 - 2:40pm PDT
+_Intended for gaining feedback and inputs from all stakeholders, including end users._
+
+- note on management of bundles or collections with duplicate lids, but different vid (Sean, Thomas)
+- fix on registry-manager (Al)
+- new test in registry  (Alex)
+- testrail plans for TRR (Thomas, Vivian, on behalf of Catherine)
+- Nucleus compressed file handling (Ramesh)
+- drupal web site (Web mod), updates (Anil, Eddie)
+- registry-sweepers in production (Sagar) 
+- validate updates (Al)
+
+
+
+
+
+
+### Technical demos 2:40 - 3:10pm PDT
+_Deep dive into technical demos/discussions around internal system components._
+
+- Roundup CICD supports any version of Sphinx (Sean)
+- terraform vs opentofu (Thomas)
+- port 443 vs 80 on AWS components (Thomas)
+
+
 # Sprint Ending 2025-03-20, _2:05pm PDT_
 
 ## Hot Map
