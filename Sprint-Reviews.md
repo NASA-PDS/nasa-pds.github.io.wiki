@@ -1,3 +1,30 @@
+# Sprint Ending 2025-05-01, _2:05pm PDT_
+
+## Hot Map
+
+TBD
+
+## Demos
+
+### User demos 2:10 - 2:40pm PDT
+_Intended for gaining feedback and inputs from all stakeholders, including end users._
+
+- API improvements (Alex, Al, Thomas)
+- Data Upload Manager, upload status tracking (Scott)
+- Install peppi in conda (Scott) 
+- Web portal updates (Anil, Eddie, Sean)
+
+
+
+### Technical demos 2:40 - 3:10pm PDT
+
+- tagging strategy for planetary data cloud (Sagar)
+- ds-view security fixes (Jordan)
+- SLOC statistics and development with Cursor (Jordan, any other relevant experience)
+
+
+
+
 # Sprint Ending 2025-04-10, _2:05pm PDT_
 
 ## Hot Map
