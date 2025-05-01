@@ -19,8 +19,8 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 ### Technical demos 2:40 - 3:10pm PDT
 
 - tagging strategy for planetary data cloud (Sagar)
-- ds-view security fixes (Jordan)
-- SLOC statistics and development with Cursor (Jordan, any other relevant experience)
+- ds-view security fixes (Jordan, depending on availability)
+- SLOC statistics and development with Cursor (Jordan, , depending on availability, any other experience on coding with AI)
 
 
 
