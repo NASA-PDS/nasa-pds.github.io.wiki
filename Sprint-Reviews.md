@@ -9,10 +9,10 @@
 ### User demos 2:10 - 2:40pm PDT
 _Intended for gaining feedback and inputs from all stakeholders, including end users._
 
-- API improvements (Alex, Al, Thomas)
 - Data Upload Manager, upload status tracking (Scott)
-- Install peppi in conda (Scott) 
+- API improvements (Alex, Al, Thomas)
 - Web portal updates (Anil, Eddie, Sean, Sagar)
+- Install peppi in conda (Scott) 
 
 
 
