@@ -21,6 +21,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 - tagging strategy for planetary data cloud (Sagar)
 - ds-view security fixes (Jordan, depending on availability)
 - SLOC statistics and development with Cursor (Jordan, , depending on availability, any other experience on coding with AI)
+- Proposed PDS Tracking and Monitoring System initial solution (Ramesh, if time permits)
 
 
 
