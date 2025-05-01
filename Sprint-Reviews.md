@@ -12,7 +12,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 - API improvements (Alex, Al, Thomas)
 - Data Upload Manager, upload status tracking (Scott)
 - Install peppi in conda (Scott) 
-- Web portal updates (Anil, Eddie, Sean)
+- Web portal updates (Anil, Eddie, Sean, Sagar)
 
 
 
