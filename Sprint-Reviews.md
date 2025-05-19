@@ -1,3 +1,31 @@
+# Sprint Ending 2025-05-22, _2:05pm PDT_
+
+## Hot Map
+
+## Demos
+
+With Benefits/impacts to:
+- PDS External users
+- PDS partner nodes
+- PDS Engineering node
+Last topic on AI solutions for development and services.
+
+### PDS External users
+
+To Be Completed
+
+### PDS Partner nodes
+
+To Be Completed
+
+### Engineering node
+
+To Be Completed
+
+### AI solutions for development and services: discussion
+
+To Be Completed
+
 # Sprint Ending 2025-05-01, _2:05pm PDT_
 
 ## Hot Map
