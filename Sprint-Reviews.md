@@ -23,6 +23,8 @@ To Be Completed
 ### Engineering node
 
 - Usage of python scripts that; extract users, user groups/memberships, create groups and add members (Jimmie)
+- Archiving of PDS standards documents (Catherine)
+- Linking WebHelp documentation on the discipline LDD page (Catherine)
 
 ### AI solutions for development and services: discussion
 
