@@ -29,6 +29,8 @@ To Be Completed
 To Be Completed
 
 # Sprint Ending 2025-05-01, _2:05pm PDT_
+- Cursor usage by Steve.
+
 
 ## Hot Map
 
