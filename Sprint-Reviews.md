@@ -22,7 +22,7 @@ To Be Completed
 
 ### Engineering node
 
-To Be Completed
+- Usage of python scripts that; extract users, user groups/memberships, create groups and add members (Jimmie)
 
 ### AI solutions for development and services: discussion
 
