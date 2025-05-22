@@ -13,25 +13,34 @@ With Benefits/impacts to:
 Last topic on AI solutions for development and services.
 
 ### PDS External users
-
-To Be Completed
+- Legacy registry, memory leaks fixed (Jordan)
+- A new version of registry-api ready for deployment in production (Thomas)
 
 ### PDS Partner nodes
 
-To Be Completed
+- Cognito link in user email (Jimmie)
+- Harvest Registry robustness on high load (Alex, Al)
+- S3 terraform module (Sagar)
+- Nucleus separated EFS per node (Ramesh)
+- Tracking system design and prototyping (Ramesh)
+- Planetary Systems Ontology and context products (Jordan)
+
 
 ### Engineering node
 
 - Usage of python scripts that; extract users, user groups/memberships, create groups and add members (Jimmie)
 - Archiving of PDS standards documents (Catherine)
 - Linking WebHelp documentation on the discipline LDD page (Catherine)
+- OIDC policy, how to use it for Continuous Deploymnent, the theory/documentation, depending on progress, the demo on web portal (Sagar)
+
 
 ### AI solutions for development and services: discussion
 
-To Be Completed
+- Cursor usage by Steve.
+- Master Context Protocol implementations
 
 # Sprint Ending 2025-05-01, _2:05pm PDT_
-- Cursor usage by Steve.
+
 
 
 ## Hot Map
