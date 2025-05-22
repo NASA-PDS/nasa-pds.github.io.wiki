@@ -34,6 +34,7 @@ Last topic on AI solutions for development and services.
 - Archiving of PDS standards documents (Catherine)
 - Linking WebHelp documentation on the discipline LDD page (Catherine)
 - OIDC policy, how to use it for Continuous Deploymnent, the theory/documentation, depending on progress, the demo on web portal (Sagar)
+- Registry structure for alternate file path (Al)
 
 
 ### AI solutions for development and services: discussion 3:15 - 3:30pm PDT
