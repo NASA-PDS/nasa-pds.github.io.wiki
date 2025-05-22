@@ -23,6 +23,7 @@ Last topic on AI solutions for development and services.
 - Cognito link in user email (Jimmie)
 - Harvest Registry robustness on high load (Alex, Al)
 - S3 terraform module (Sagar)
+- Nucleus - DAG trigger UI parameter validations (Ramesh)
 - Nucleus separated EFS per node (Ramesh)
 - Tracking system design and prototyping (Ramesh)
 - Planetary Systems Ontology and context products (Jordan)
