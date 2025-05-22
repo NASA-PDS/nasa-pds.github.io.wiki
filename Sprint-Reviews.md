@@ -13,11 +13,12 @@ With Benefits/impacts to:
 
 Last topic on AI solutions for development and services.
 
-### PDS External users, 2:10 - 2:20pm PDT
+### PDS External users, 2:10 - 2:25pm PDT
 - Legacy registry, memory leaks fixed (Jordan)
+- A new web site for PDS, CMS integration progresses (Anil)
 - A new version of registry-api ready for deployment in production (Thomas)
 
-### PDS Partner nodes, 2:20 - 2:50pm PDT
+### PDS Partner nodes, 2:25 - 2:55pm PDT
 
 - Cognito link in user email (Jimmie)
 - Harvest Registry robustness on high load (Alex, Al)
@@ -27,7 +28,7 @@ Last topic on AI solutions for development and services.
 - Planetary Systems Ontology and context products (Jordan)
 
 
-### Engineering node 2:50 - 3:10pm PDT
+### Engineering node 2:55 - 3:15pm PDT
 
 - Usage of python scripts that; extract users, user groups/memberships, create groups and add members (Jimmie)
 - Archiving of PDS standards documents (Catherine)
@@ -35,7 +36,7 @@ Last topic on AI solutions for development and services.
 - OIDC policy, how to use it for Continuous Deploymnent, the theory/documentation, depending on progress, the demo on web portal (Sagar)
 
 
-### AI solutions for development and services: discussion 3:10 - 3:30pm PDT
+### AI solutions for development and services: discussion 3:15 - 3:30pm PDT
 
 - Cursor usage by Steve.
 - Master Context Protocol implementations
