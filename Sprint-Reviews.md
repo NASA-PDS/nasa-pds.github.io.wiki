@@ -1,3 +1,41 @@
+# Sprint Ending 2025-06-11, _2:05pm PDT_
+
+## Hot Map
+
+To Be Completed
+
+## Demos
+
+With Benefits/impacts to:
+- PDS External Users
+- PDS Partner Organizations
+- PDS Engineering Node
+
+Last topic on AI solutions for development and services.
+
+### PDS External Users, 2:10 - 2:25pm PDT
+- A new web site for PDS, CMS integration progresses (Anil)
+- A new version of registry-api ready for deployment in production (Thomas)
+- TBD
+
+### PDS Partner Organizations, 2:25 - 2:55pm PDT
+- Legacy registry, memory leaks fixed (Jordan)
+- New Web Analytics Dashboards (Jordan)
+- TBD
+
+
+### Engineering Node 2:55 - 3:15pm PDT
+
+- Usage of python scripts that; extract users, user groups/memberships, create groups and add members (Jimmie)
+- OIDC policy, how to use it for Continuous Deployment, the theory/documentation, depending on progress, the demo on web portal (Sagar)
+- TBD
+
+### AI solutions for development and services: discussion 3:15 - 3:30pm PDT
+
+- Cursor usage by Steve.
+- Cursor lessons learned: Initial software dev - Good, Next level iteration for nuanced implementation / bug fixes - No so good...
+- Master Context Protocol implementations
+
 # Sprint Ending 2025-05-22, _2:05pm PDT_
 
 ## Hot Map
