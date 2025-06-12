@@ -23,6 +23,7 @@ Don't forget to share how AI was used while developing the presented features.
 
 ### PDS Partner Organizations, 2:25 - 2:50pm PDT
 - Nucleus deployed in production (Ramesh)
+- Nucleus tools java docker image (nasapds/nucleus-tools-java) is deployed to DockerHub (Ramesh)
 - Cognito login updates (Jimmie)
 - Cognito password expiration enforcement design (Jimmie)
 - Sweep ESA/PSA node's registry (Alex)
