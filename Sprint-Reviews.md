@@ -37,6 +37,7 @@ Don't forget to share how AI was used while developing the presented features.
 - SLOC counts for Build MGSS review (Jordan)
 - Tagging strategy on AWS is (Sagar, Vivian)
 - Publish on new Maven Central Repository (Sean)
+- Multipart upload support for DUM (Scott)
 - an S3 terraform module for your application deployments (Sagar, Scott)
 - DOI Service vulnerability fix and continuous testing (Scott, Jordan)
 - Web mod web, using Drupal:
