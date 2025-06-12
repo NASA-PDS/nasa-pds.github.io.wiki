@@ -13,11 +13,12 @@ With Benefits/impacts to:
 
 Don't forget to share how AI was used while developing the presented features.
 
-### PDS External Users, 2:10 - 2:25pm PDT
-- Web mod web, using Drupal:
-    - Search from adhoc page and from Home page (Eddie)
+### Planetary Science Community, 2:10 - 2:25pm PDT
+- Web modernization web, using Drupal:
+    - Search from ad-hoc page and from Home page (Eddie)
     - Directories pages (Anil)
 - Peppi, new target enumeration (Thomas)
+- Legacy Data Set View Pages: Support Author/Editor Lists (Jordan)
 
 
 ### PDS Partner Organizations, 2:25 - 2:50pm PDT
@@ -25,8 +26,8 @@ Don't forget to share how AI was used while developing the presented features.
 - Cognito login updates (Jimmie)
 - Cognito password expiration enforcement design (Jimmie)
 - Sweep ESA/PSA node's registry (Alex)
-- Synchronize legacy Solr registry with OpenSearch registry (Thomas)
-- plan for genAI internship (Thomas)
+- Synchronize legacy Solr registry with OpenSearch registry (Thomas) (+ dashboards?)
+- plan for GenAI internship (Thomas)
 
 
 
