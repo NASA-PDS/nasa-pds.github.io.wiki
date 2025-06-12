@@ -7,13 +7,13 @@ To Be Completed
 ## Demos
 
 With Benefits/impacts to:
-- PDS External Users
+- PDS Community
 - PDS Partner Organizations
 - PDS Engineering Node
 
 Don't forget to share how AI was used while developing the presented features.
 
-### Planetary Science Community, 2:10 - 2:25pm PDT
+### PDS Community, 2:10 - 2:25pm PDT
 - Web modernization web, using Drupal:
     - Search from ad-hoc page and from Home page (Eddie)
     - Directories pages (Anil)
