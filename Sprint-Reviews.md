@@ -13,31 +13,30 @@ With Benefits/impacts to:
 
 Don't forget to share how AI was used while developing the presented features.
 
-### PDS Community, 2:10 - 2:25pm PDT
+### PDS Community, 2:10 - 2:35pm PDT
 - Web modernization web, using Drupal:
     - Search from ad-hoc page and from Home page (Eddie)
     - Directories pages (Anil)
 - Peppi, new target enumeration (Thomas)
 - Legacy Data Set View Pages: Support Author/Editor Lists (Jordan)
+- plan for GenAI internship (Thomas)
 
 
-### PDS Partner Organizations, 2:25 - 2:50pm PDT
+### PDS Partner Organizations, 2:35 - 3:10pm PDT
 - Nucleus deployed in production (Ramesh)
 - Nucleus tools java docker image (nasapds/nucleus-tools-java) is deployed to DockerHub (Ramesh)
+- Multipart upload support for DUM (Scott)
 - Cognito login updates (Jimmie)
 - Cognito password expiration enforcement design (Jimmie)
 - Sweep ESA/PSA node's registry (Alex)
 - Synchronize legacy Solr registry with OpenSearch registry (Thomas) (+ dashboards?)
-- plan for GenAI internship (Thomas)
 
 
-
-### Engineering Node 2:50 - 3:30pm PDT
+### Engineering Node 3:10 - 3:50pm PDT
 - A new version of registry-api ready for deployment in production (Thomas)
 - SLOC counts for Build MGSS review (Jordan)
-- Tagging strategy on AWS is (Sagar, Vivian)
 - Publish on new Maven Central Repository (Sean)
-- Multipart upload support for DUM (Scott)
+- Tagging strategy on AWS (Sagar, Vivian)
 - an S3 terraform module for your application deployments (Sagar, Scott)
 - DOI Service vulnerability fix and continuous testing (Scott, Jordan)
 - Web mod web, using Drupal:
