@@ -41,6 +41,7 @@ Don't forget to share how AI was used while developing the presented features.
 - DOI Service vulnerability fix and continuous testing (Scott, Jordan)
 - Web mod web, using Drupal:
     - Continuous Deployment (Seam, Sagar)
+- Registry OpenSearch Scale Parameters (Sagar)
 
 
 
