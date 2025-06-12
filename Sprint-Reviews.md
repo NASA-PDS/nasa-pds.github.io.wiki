@@ -2,7 +2,9 @@
 
 ## Hot Map
 
-To Be Completed
+![Conceptual_Technical architecture - interfaces (4)](https://github.com/user-attachments/assets/9569f0ec-fb6c-4f5f-babb-3d6a8a421512)
+
+
 
 ## Demos
 
