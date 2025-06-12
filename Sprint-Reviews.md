@@ -11,6 +11,50 @@ With Benefits/impacts to:
 - PDS Partner Organizations
 - PDS Engineering Node
 
+### PDS External Users, 2:10 - 2:25pm PDT
+- Web mod web, using Drupal:
+    - Search from adhoc page and from Home page (Eddie)
+    - Directories pages (Anil)
+- Peppi, new target enumeration (Thomas)
+
+
+### PDS Partner Organizations, 2:25 - 2:55pm PDT
+- Nucleus deployed in production (Ramesh)
+- Cognito login updates (Jimmie)
+- Cognito password expiration enforcement design (Jimmie)
+- Sweep ESA/PSA node's registry (Alex)
+- Synchronize legacy Solr registry with OpenSearch registry (Thomas)
+
+
+
+### Engineering Node 2:55 - 3:15pm PDT
+- A new version of registry-api ready for deployment in production (Thomas)
+- SLOC counts for Build MGSS review (Jordan)
+- Tagging strategy on AWS is (Sagar, Vivian)
+- Publish on new Maven Central Repository (Sean)
+- an S3 terraform module for your application deployments (Sagar, Scott)
+- DOI Service vulnerability fix and continuous testing (Scott, Jordan)
+- Web mod web, using Drupal:
+    - Continuous Deployment (Seam, Sagar)
+
+
+
+
+# Sprint Ending 2025-06-11, _2:05pm PDT_
+
+Was canceled
+
+## Hot Map
+
+To Be Completed
+
+## Demos
+
+With Benefits/impacts to:
+- PDS External Users
+- PDS Partner Organizations
+- PDS Engineering Node
+
 Last topic on AI solutions for development and services.
 
 ### PDS External Users, 2:10 - 2:25pm PDT
