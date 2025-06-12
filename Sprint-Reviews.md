@@ -11,6 +11,8 @@ With Benefits/impacts to:
 - PDS Partner Organizations
 - PDS Engineering Node
 
+Don't forget to share how AI was used while developing the presented features.
+
 ### PDS External Users, 2:10 - 2:25pm PDT
 - Web mod web, using Drupal:
     - Search from adhoc page and from Home page (Eddie)
@@ -18,7 +20,7 @@ With Benefits/impacts to:
 - Peppi, new target enumeration (Thomas)
 
 
-### PDS Partner Organizations, 2:25 - 2:55pm PDT
+### PDS Partner Organizations, 2:25 - 2:50pm PDT
 - Nucleus deployed in production (Ramesh)
 - Cognito login updates (Jimmie)
 - Cognito password expiration enforcement design (Jimmie)
@@ -27,7 +29,7 @@ With Benefits/impacts to:
 
 
 
-### Engineering Node 2:55 - 3:15pm PDT
+### Engineering Node 2:50 - 3:30pm PDT
 - A new version of registry-api ready for deployment in production (Thomas)
 - SLOC counts for Build MGSS review (Jordan)
 - Tagging strategy on AWS is (Sagar, Vivian)
