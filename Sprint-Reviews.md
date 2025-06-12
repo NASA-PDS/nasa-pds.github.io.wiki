@@ -26,6 +26,7 @@ Don't forget to share how AI was used while developing the presented features.
 - Cognito password expiration enforcement design (Jimmie)
 - Sweep ESA/PSA node's registry (Alex)
 - Synchronize legacy Solr registry with OpenSearch registry (Thomas)
+- plan for genAI internship (Thomas)
 
 
 
