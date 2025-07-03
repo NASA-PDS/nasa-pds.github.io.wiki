@@ -2,7 +2,7 @@
 
 ## Hot Map
 
-TBD
+<img width="1367" alt="image" src="https://github.com/user-attachments/assets/c07fae9b-b48f-4b22-a76b-3a6fce881476" />
 
 ## Demos
 
