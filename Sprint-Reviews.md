@@ -17,18 +17,17 @@ Don't forget to share how AI was used while developing the presented features.
 - Web modernization (Anil, Eddie):
    - Home page, Search 
 - genAI (Tyler)
- - how users could benefit from it
- - initial demo with bedrock and simple knowledge-base
- - next steps
+   - how users could benefit from it
+   - initial demo with bedrock and simple knowledge-base
+   - next steps
 
 
-
-### PDS Partner Organizations, 2:35 - 3:10pm PDT
+### PDS Partner Organizations, 2:35 - 2:50pm PDT
 - Web analytics (Jordan)
 - Deep archive works on Windows (Sean)
 - Handling leap second in the Registry (Al)
 
-### Engineering Node 3:10 - 3:50pm PDT
+### Engineering Node 2:50 - 2:55pm PDT
 - Opensearch serverless, updated cost model (Sagar)
 
 
