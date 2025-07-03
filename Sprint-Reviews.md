@@ -16,6 +16,7 @@ Don't forget to share how AI was used while developing the presented features.
 ### PDS Community, 2:10 - 2:35pm PDT
 - Web modernization (Anil, Eddie):
    - Home page, Search 
+- PDS Search API upgrade in production (Thomas)
 - GenAI (Tyler)
    - how users could benefit from it
    - initial demo with bedrock and simple knowledge-base
