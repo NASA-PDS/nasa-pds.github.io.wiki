@@ -1,3 +1,39 @@
+# Sprint Ending 2025-07-03, _2:05pm PDT_
+
+## Hot Map
+
+TBD
+
+## Demos
+
+With Benefits/impacts to:
+- PDS Community
+- PDS Partner Organizations
+- PDS Engineering Node
+
+Don't forget to share how AI was used while developing the presented features.
+
+### PDS Community, 2:10 - 2:35pm PDT
+- Web modernization (Anil, Eddie):
+   - Home page, Search 
+- genAI (Tyler)
+ - how users could benefit from it
+ - initial demo with bedrock and simple knowledge-base
+ - next steps
+
+
+
+### PDS Partner Organizations, 2:35 - 3:10pm PDT
+- Web analytics (Jordan)
+- Deep archive works on Windows (Sean)
+- Handling leap second in the Registry (Al)
+
+### Engineering Node 3:10 - 3:50pm PDT
+- Opensearch serverless, updated cost model (Sagar)
+
+
+
+
 # Sprint Ending 2025-06-12, _2:05pm PDT_
 
 ## Hot Map
