@@ -16,12 +16,11 @@ Don't forget to share how AI was used while developing the presented features.
 ### PDS Community, 2:10 - 2:35pm PDT
 - Web modernization (Anil, Eddie):
    - Home page, Search 
-- genAI (Tyler)
+- GenAI (Tyler)
    - how users could benefit from it
    - initial demo with bedrock and simple knowledge-base
    - POC PDS-API Coding Agent
    - next steps
-
 
 ### PDS Partner Organizations, 2:35 - 2:50pm PDT
 - Web analytics (Jordan)
