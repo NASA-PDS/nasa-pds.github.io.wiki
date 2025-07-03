@@ -19,6 +19,7 @@ Don't forget to share how AI was used while developing the presented features.
 - genAI (Tyler)
    - how users could benefit from it
    - initial demo with bedrock and simple knowledge-base
+   - POC PDS-API Coding Agent
    - next steps
 
 
