@@ -20,7 +20,7 @@ Don't forget to share how AI was used while developing the presented features.
 ### PDS Partner Organizations, 2:25 - 3:00pm PDT
 - FIPS mode impact on PDS (Thomas, Al)
 - LLMs for PDS: write peppi code, OpenSearch MCP server (Tyler)
-- DUM tracks more than 5 millions files in single call (Scott)
+- DUM manifest file staging to S3 for use with status service (Scott)
 - harvest loads PDS4 product structured information (Al)
 - Nucleus: set archive buckets (Ramesh)
 - B15.1 release (Thomas)
