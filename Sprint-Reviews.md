@@ -1,4 +1,4 @@
-# Sprint Ending 2025-07-24, _noon PDT_
+# Sprint Ending 2025-07-24, _2:05pm PDT_
 
 ## Hot Map
 
@@ -13,11 +13,11 @@ With Benefits/impacts to:
 
 Don't forget to share how AI was used while developing the presented features.
 
-### PDS Community, 2:10 - 2:35pm PDT
+### PDS Community, 2:10 - 2:25pm PDT
 - Cache removed from PDS API (Thomas, Sagar)
 - Web modernization updates (Anil, Eddie)
 
-### PDS Partner Organizations, 2:35 - 2:50pm PDT
+### PDS Partner Organizations, 2:25 - 3:00pm PDT
 - FIPS mode impact on PDS (Thomas, Al)
 - LLMs for PDS: write peppi code, OpenSearch MCP server (Tyler)
 - DUM tracks more than 5 millions files in single call (Scott)
@@ -26,7 +26,7 @@ Don't forget to share how AI was used while developing the presented features.
 - B15.1 release (Thomas)
 - Sweepers memory optimization (Alex)
 
-### Engineering Node 2:50 - 2:55pm PDT
+### Engineering Node 3:00 - 3:05pm PDT
 - Egress management strategy (Vivian)
 
 
