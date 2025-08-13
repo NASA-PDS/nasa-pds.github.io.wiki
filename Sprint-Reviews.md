@@ -1,3 +1,34 @@
+# Sprint Ending 2025-08-14, _2:05pm PDT_
+
+## Hot Map
+
+TBD
+
+## Demos
+
+With Benefits/impacts to:
+- PDS Community
+- PDS Partner Organizations
+- PDS Engineering Node
+
+Don't forget to share how AI was used while developing the presented features.
+
+### PDS Community, 2:10 - 2:25pm PDT
+- Web modernization updates (Anil, Eddie)
+
+### PDS Partner Organizations, 2:25 - 3:00pm PDT
+- LLMs for PDS: graphRAG (Tyler)
+- Data Upload Manager improved error reporting (Scott)
+
+
+
+
+### Engineering Node 3:00 - 3:05pm PDT
+- Egress management strategy (Vivian)
+- Legacy services migrated to MCP (Catherine, Jordan)
+- WAF, security policy, partner's IP consolidation 
+
+
 # Sprint Ending 2025-07-24, _2:05pm PDT_
 
 ## Hot Map
