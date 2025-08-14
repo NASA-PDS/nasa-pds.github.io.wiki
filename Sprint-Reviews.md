@@ -13,15 +13,15 @@ With Benefits/impacts to:
 
 Don't forget to share how AI was used while developing the presented features.
 
-### PDS Community, 2:10 - 2:25pm PDT
+### PDS Community, 2:10 - 2:20pm PDT
 - Web modernization updates (Anil, Eddie)
 
-### PDS Partner Organizations, 2:25 - 3:00pm PDT
+### PDS Partner Organizations, 2:20 - 2:35pm PDT
 - LLMs for PDS: graphRAG (Tyler)
 - Data Upload Manager improved error reporting (Scott)
 
 
-### Engineering Node 3:00 - 3:05pm PDT
+### Engineering Node 2:35 - 3:00pm PDT
 - Egress management strategy (Vivian)
 - Legacy services migrated to MCP (Catherine, Jordan)
 - WAF, security policy, partner's IP consolidation (Sagar)
