@@ -21,12 +21,11 @@ Don't forget to share how AI was used while developing the presented features.
 - Data Upload Manager improved error reporting (Scott)
 
 
-
-
 ### Engineering Node 3:00 - 3:05pm PDT
 - Egress management strategy (Vivian)
 - Legacy services migrated to MCP (Catherine, Jordan)
-- WAF, security policy, partner's IP consolidation 
+- WAF, security policy, partner's IP consolidation (Sagar)
+- Management Council Report (Jordan, Vivian)
 
 
 # Sprint Ending 2025-07-24, _2:05pm PDT_
