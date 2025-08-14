@@ -17,7 +17,7 @@ Don't forget to share how AI was used while developing the presented features.
 - Web modernization updates (Anil, Eddie)
 
 ### PDS Partner Organizations, 2:20 - 2:35pm PDT
-- LLMs for PDS: graphRAG (Tyler)
+- LLMs for PDS: graphRAG + Agentic RAG (Tyler)
 - Data Upload Manager fault injection and improved error reporting (Scott)
 
 
