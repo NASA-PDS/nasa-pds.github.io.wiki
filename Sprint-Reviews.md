@@ -26,6 +26,7 @@ Don't forget to share how AI was used while developing the presented features.
 - Legacy services migrated to MCP (Catherine, Jordan)
 - WAF, security policy, partner's IP consolidation (Sagar)
 - Management Council Report (Jordan, Vivian)
+- Python 3.13 upgrade (Sean, time permitting)
 
 
 # Sprint Ending 2025-07-24, _2:05pm PDT_
