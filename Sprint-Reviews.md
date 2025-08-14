@@ -18,7 +18,7 @@ Don't forget to share how AI was used while developing the presented features.
 
 ### PDS Partner Organizations, 2:20 - 2:35pm PDT
 - LLMs for PDS: graphRAG (Tyler)
-- Data Upload Manager improved error reporting (Scott)
+- Data Upload Manager fault injection and improved error reporting (Scott)
 
 
 ### Engineering Node 2:35 - 3:00pm PDT
