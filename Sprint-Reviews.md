@@ -1,3 +1,39 @@
+# Sprint Ending 2025-09-03, _2:05pm PDT_
+
+## Hot Map
+
+TBD
+
+## Demos
+
+With Benefits/impacts to:
+- PDS Community
+- PDS Partner Organizations
+- PDS Engineering Node
+
+Don't forget to share how AI was used while developing the presented features.
+
+### PDS Community, 2:10 - 2:20pm PDT
+- Web modernization updates (Anil, Eddie)
+- LLMs for PDS: MCP servers (Tyler, Thomas)
+
+
+### PDS Partner Organizations, 2:20 - 2:35pm PDT
+- Harvest updates:
+   - Leap Second management in harvest (Al)
+   - Property type management 
+   - Readable Registry credentials
+   - Hierarchical products in OpenSearch
+- Data Upload Manager rclone metadata (Scott)
+
+
+### Engineering Node 2:35 - 3:00pm PDT
+- Cloudfront deployment (Sagar)
+- Tracking System, validate report integration (Ramesh)
+- Sweeper performance and bug fix (Alex)
+
+
+
 # Sprint Ending 2025-08-14, _2:05pm PDT_
 
 ## Hot Map
