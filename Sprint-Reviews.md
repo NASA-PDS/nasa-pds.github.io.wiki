@@ -1,4 +1,4 @@
-# Sprint Ending 2025-09-03, _2:05pm PDT_
+# Sprint Ending 2025-09-04, _2:05pm PDT_
 
 ## Hot Map
 
