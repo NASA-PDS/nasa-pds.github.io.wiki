@@ -31,6 +31,7 @@ Don't forget to share how AI was used while developing the presented features.
 - Cloudfront deployment (Sagar)
 - Tracking System, validate report integration (Ramesh)
 - Sweeper performance and bug fix (Alex)
+- Search architecture/plan ideas (Thomas)
 
 
 
