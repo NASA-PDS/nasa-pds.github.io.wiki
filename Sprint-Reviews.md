@@ -1,3 +1,35 @@
+# Sprint Ending 2025-09-25, _2:05pm PDT_
+
+## Hot Map
+
+TBD
+
+## Demos
+
+With Benefits/impacts to:
+- PDS Community
+- PDS Partner Organizations
+- PDS Engineering Node
+
+### PDS Community, 2:10 - 2:20pm PDT
+- Web Modernization updates (Anil, Eddie)
+- MCP server (Tyler) https://github.com/nasa-pds/pds-mcp-server
+
+### PDS Partner Organizations, 2:20 - 2:35pm PDT
+- Data Upload Manager, rclone tag and bug fix (Scott)
+- DOI Updates (Jordan, Ron)
+- Registry-loader updates (Al)
+- Small Bodies Node ontology (Jordan)
+- Weird record in SBN Registry (Thomas)
+- Sweeper ready for deployment on PSA (Alex)
+
+
+### Engineering Node 2:35 - 3:00pm PDT
+- ds-view vulnerability fix (Jordan)
+- Tagging strategy on MCP (Sagar)
+- Python 3.13 upgrade (Sean)
+
+
 # Sprint Ending 2025-09-04, _2:05pm PDT_
 
 ## Hot Map
