@@ -16,13 +16,12 @@ With Benefits/impacts to:
 - MCP server (Tyler) https://github.com/nasa-pds/pds-mcp-server
 
 ### PDS Partner Organizations, 2:20 - 2:50pm PDT
-- Data Upload Manager, rclone tag and bug fix (Scott)
 - DOI Updates (Jordan, Ron)
 - Registry-loader updates (Al)
 - Small Bodies Node ontology (Jordan)
 - Weird record in SBN Registry (Thomas)
 - Sweeper ready for deployment on PSA (Alex)
-
+- Data Upload Manager, rclone tag and bug fix (Scott)
 
 ### Engineering Node 2:50 - 3:05pm PDT
 - ds-view / search-ui-legacy vulnerability fix (Jordan)
