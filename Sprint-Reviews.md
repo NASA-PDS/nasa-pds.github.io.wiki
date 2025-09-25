@@ -15,7 +15,7 @@ With Benefits/impacts to:
 - Web Modernization updates (Anil, Eddie)
 - MCP server (Tyler) https://github.com/nasa-pds/pds-mcp-server
 
-### PDS Partner Organizations, 2:20 - 2:35pm PDT
+### PDS Partner Organizations, 2:20 - 2:50pm PDT
 - Data Upload Manager, rclone tag and bug fix (Scott)
 - DOI Updates (Jordan, Ron)
 - Registry-loader updates (Al)
@@ -24,7 +24,7 @@ With Benefits/impacts to:
 - Sweeper ready for deployment on PSA (Alex)
 
 
-### Engineering Node 2:35 - 3:00pm PDT
+### Engineering Node 2:50 - 3:05pm PDT
 - ds-view vulnerability fix (Jordan)
 - Tagging strategy on MCP (Sagar)
 - Python 3.13 upgrade (Sean)
