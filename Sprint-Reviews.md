@@ -25,7 +25,7 @@ With Benefits/impacts to:
 
 
 ### Engineering Node 2:50 - 3:05pm PDT
-- ds-view vulnerability fix (Jordan)
+- ds-view / search-ui-legacy vulnerability fix (Jordan)
 - Tagging strategy on MCP (Sagar)
 - Python 3.13 upgrade (Sean)
 
