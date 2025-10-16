@@ -1,3 +1,45 @@
+# Sprint Ending 2025-10-15, _2:05pm PDT_
+
+## Hot Map
+
+TBD
+
+## Demos
+
+With Benefits/impacts to:
+- PDS Community
+- PDS Partner Organizations
+- PDS Engineering Node
+
+### PDS Community, 2:10 - 2:20pm PDT
+- Web Mod:
+    - Missing Linking on Home Page
+    - Bug fix in instrument page
+
+
+### PDS Partner Organizations, 2:20 - 2:50pm PDT
+- Egress management strategy (Vivian)
+- Provenance LDD (Steve)
+- New WebHelp for PDS4 Information Model (Jordan)
+- Registry-loader:
+    - Leap second management status & plan (Al, Thomas), see https://github.com/NASA-PDS/registry/issues/426
+    - Fix registry-mgr ste-archive-status hierarchy management
+- Python 3.12 compatibility (Jordan)
+- Legacy vs New registry loader report status (Thomas)
+- Sweeper PSA status (Alex, Sagar)
+
+
+### Engineering Node 2:50 - 3:10pm PDT
+- Registry-loader, super repo & integration tests
+- Harvest logs for monitoring (Ramesh)
+- Security fix on s3-browser (Sean, Eddie)
+- Code coverage reports on python repositories (Sean)
+
+
+
+
+
+
 # Sprint Ending 2025-09-25, _2:05pm PDT_
 
 ## Hot Map
