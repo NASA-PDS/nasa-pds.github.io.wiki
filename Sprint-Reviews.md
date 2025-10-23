@@ -1,4 +1,4 @@
-# Sprint Ending 2025-10-15, _2:05pm PDT_
+# Sprint Ending 2025-10-15, review rescheduled on 2025-10-23, _2:05pm PDT_
 
 ## Hot Map
 
