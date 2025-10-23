@@ -22,6 +22,7 @@ With Benefits/impacts to:
 - Provenance LDD (Steve)
 - [Prototype New WebHelp for PDS4 Information Model](https://gist.github.com/jordanpadams/26c0417a46220926cc1ffbb5d6e1c063) (Claude assisted by Jordan)
 - [Proof-of-concept PDS4 Viewer Web App](https://gist.github.com/jordanpadams/552cee6c8988e563cb9333f33297d773) (Claude assisted by Jordan)
+- Prototype improved peppi docs (Claude assisted by Jordan)
 - Registry-loader:
     - Leap second management status & plan (Al, Thomas), see https://github.com/NASA-PDS/registry/issues/426
     - Fix registry-mgr set-archive-status hierarchy management
