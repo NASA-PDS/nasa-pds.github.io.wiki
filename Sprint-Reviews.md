@@ -20,8 +20,8 @@ With Benefits/impacts to:
 ### PDS Partner Organizations, 2:20 - 2:50pm PDT
 - Egress management strategy (Vivian)
 - Provenance LDD (Steve)
-- [Prototype New WebHelp for PDS4 Information Model](https://gist.github.com/jordanpadams/26c0417a46220926cc1ffbb5d6e1c063) (Jordan)
-- [Proof-of-concept PDS4 Viewer Web App](https://gist.github.com/jordanpadams/552cee6c8988e563cb9333f33297d773) (Jordan)
+- [Prototype New WebHelp for PDS4 Information Model](https://gist.github.com/jordanpadams/26c0417a46220926cc1ffbb5d6e1c063) (Claude assisted by Jordan)
+- [Proof-of-concept PDS4 Viewer Web App](https://gist.github.com/jordanpadams/552cee6c8988e563cb9333f33297d773) (Claude assisted by Jordan)
 - Registry-loader:
     - Leap second management status & plan (Al, Thomas), see https://github.com/NASA-PDS/registry/issues/426
     - Fix registry-mgr set-archive-status hierarchy management
@@ -30,12 +30,12 @@ With Benefits/impacts to:
 
 
 ### Engineering Node 2:50 - 3:10pm PDT
-- Python 3.12 compatibility (Jordan)
+- Python 3.12 compatibility (Cursor assisted by Jordan)
 - Registry-loader, super repo & integration tests
 - Harvest logs for monitoring (Ramesh)
 - Security fix on s3-browser (Sean, Eddie)
 - Code coverage reports on python repositories (Sean)
-- [Issue Automation](https://github.com/NASA-PDS/.github/blob/main/.github/workflows/issue-project-automation.yml) (Jordan)
+- [Issue Automation](https://github.com/NASA-PDS/.github/blob/main/.github/workflows/issue-project-automation.yml) (Claude assisted by Jordan)
 
 
 
