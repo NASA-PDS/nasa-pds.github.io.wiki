@@ -35,6 +35,7 @@ With Benefits/impacts to:
 - Harvest logs for monitoring (Ramesh)
 - Security fix on s3-browser (Sean, Eddie)
 - Code coverage reports on python repositories (Sean)
+- [Issue Automation](https://github.com/NASA-PDS/.github/blob/main/.github/workflows/issue-project-automation.yml) (Jordan)
 
 
 
