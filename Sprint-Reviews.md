@@ -20,16 +20,17 @@ With Benefits/impacts to:
 ### PDS Partner Organizations, 2:20 - 2:50pm PDT
 - Egress management strategy (Vivian)
 - Provenance LDD (Steve)
-- New WebHelp for PDS4 Information Model (Jordan)
+- [Prototype New WebHelp for PDS4 Information Model](https://gist.github.com/jordanpadams/26c0417a46220926cc1ffbb5d6e1c063) (Jordan)
+- [Proof-of-concept PDS4 Viewer Web App](https://gist.github.com/jordanpadams/552cee6c8988e563cb9333f33297d773) (Jordan)
 - Registry-loader:
     - Leap second management status & plan (Al, Thomas), see https://github.com/NASA-PDS/registry/issues/426
-    - Fix registry-mgr ste-archive-status hierarchy management
-- Python 3.12 compatibility (Jordan)
+    - Fix registry-mgr set-archive-status hierarchy management
 - Legacy vs New registry loader report status (Thomas)
 - Sweeper PSA status (Alex, Sagar)
 
 
 ### Engineering Node 2:50 - 3:10pm PDT
+- Python 3.12 compatibility (Jordan)
 - Registry-loader, super repo & integration tests
 - Harvest logs for monitoring (Ramesh)
 - Security fix on s3-browser (Sean, Eddie)
