@@ -33,7 +33,7 @@ With Benefits/impacts to:
 ### Engineering Node 2:50 - 3:10pm PDT
 - Python 3.12 compatibility (Cursor assisted by Jordan)
 - Registry-loader, super repo & integration tests
-- Harvest logs for monitoring (Ramesh)
+- Nucleus Python Runtime and RDS version upgrades, Terraform improvements (Ramesh)
 - Security fix on s3-browser (Sean, Eddie)
 - Code coverage reports on python repositories (Sean)
 - [Issue Automation](https://github.com/NASA-PDS/.github/blob/main/.github/workflows/issue-project-automation.yml) (Claude assisted by Jordan)
