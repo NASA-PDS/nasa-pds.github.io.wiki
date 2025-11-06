@@ -14,6 +14,7 @@ With Benefits/impacts to:
 ### PDS User Community, 2:10 - 2:30pm PDT
 - Web modernization:
    - Home page has style
+    - Bundle page
 - Registry API can filter on field exists
 
 
@@ -29,6 +30,7 @@ With Benefits/impacts to:
 - Harvest Cognito bug fix (Al, Thomas)
 - Identify unique object in ATM bucket and clean up (Jordan)
 - Password validation/expiration workflow (Jimmie)
+- Geospatial capability and ingest pipelines in registry (Thomas)
 - [PDS Claude Skills](https://github.com/NASA-PDS/pds-claude-skills/) - release-notes, pds-status-reporter (Jordan)
 
 ### Engineering Node Planning 3:15 - 3:00pm PDT
