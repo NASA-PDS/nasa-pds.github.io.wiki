@@ -1,3 +1,38 @@
+# Sprint Ending 2025-11-06, _2:05pm PDT_
+
+## Hot Map
+
+TBD
+
+## Demos
+
+With Benefits/impacts to:
+- PDS Community
+- PDS Partner Organizations
+- PDS Engineering Node
+
+### PDS Community, 2:10 - 2:30pm PDT
+- Web modernization:
+   - Home page has style
+- Registry API can filter on field exists
+
+
+### PDS Partner Organizations 2:30pm - 2:40pm
+- Latest PDS4 Information Model upgrades (Steve, Jordan)
+- Validate [JSON reports duplicates messages per product specified](https://github.com/NASA-PDS/validate/issues/1408) (Jordan, Al)
+
+   
+
+### Engineering Node 2:40 - 2:50pm PDT
+- Harvest Cognito bug fix (Al, Thomas)
+- Identify unique object in ATM bucket and clean up (Jordan)
+
+
+
+
+
+
+
 # Sprint Ending 2025-10-15, review rescheduled on 2025-10-23, _2:05pm PDT_
 
 ## Hot Map
