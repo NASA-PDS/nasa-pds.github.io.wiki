@@ -20,13 +20,12 @@ With Benefits/impacts to:
 ### PDS Partner Organizations 2:30pm - 2:40pm
 - Latest PDS4 Information Model upgrades (Steve, Jordan)
 - Validate [JSON reports duplicates messages per product specified](https://github.com/NASA-PDS/validate/issues/1408) (Jordan, Al)
-
    
 
 ### Engineering Node 2:40 - 2:50pm PDT
 - Harvest Cognito bug fix (Al, Thomas)
 - Identify unique object in ATM bucket and clean up (Jordan)
-
+- Password validation/expiration workflow (Jimmie)
 
 
 
