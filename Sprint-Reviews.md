@@ -29,7 +29,7 @@ With Benefits/impacts to:
 - Harvest Cognito bug fix (Al, Thomas)
 - Identify unique object in ATM bucket and clean up (Jordan)
 - Password validation/expiration workflow (Jimmie)
-- [PDS Claude Skills](https://github.com/NASA-PDS/pds-claude-skills/) - release-notes, pds-status-reporter
+- [PDS Claude Skills](https://github.com/NASA-PDS/pds-claude-skills/) - release-notes, pds-status-reporter (Jordan)
 
 ### Engineering Node Planning 3:15 - 3:00pm PDT
 [B16 Roadmap](https://github.com/orgs/NASA-PDS/projects/18), [B17 Roadmap](https://github.com/orgs/NASA-PDS/projects/22)
