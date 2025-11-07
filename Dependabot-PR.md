@@ -1,3 +1,5 @@
+First off, rely on automated tests to validate that the software still work as expected.
+
 # Python dependency upgrades
 
 **Question:** What to do with dependabot PR on python repositories which propose to replace a dependency for example xxxx~=1.2.3`  with xxxx>=0.13.3,<0.16.0:
