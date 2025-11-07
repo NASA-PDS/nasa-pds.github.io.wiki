@@ -9,7 +9,7 @@ This page provides an overview of helpful information for PDS developers, includ
 * [Java Exceptions Gotcha](Java-Exceptions-Gotcha)
 * [Java Code Style Guide](Java-Code-Style-Guide)
 * [Markdown Guidelines](Markdown-Guidelines)
-* [Dependabot PR, Python](Dependabot-PR\:-Python-dependency-upgrades)
+* [Dependabot PR, Approval](Dependabot-PR)
 
 ## Meeting and Planning Guides
 * [PDS Team Meeting Guide](PDS-Team-Meeting-Guide)
