@@ -1,5 +1,9 @@
 # Sprint Ending 2025-12-04 (17.3), _2:05pm PDT_
 
+## HotMap
+
+[Architecture overview](https://drive.google.com/file/d/1m04YbfFLn3wBmLVON_VZ_vNp1wjJMnNp/view?usp=sharing) (Restricted access) 
+
 ## Demos
 
 With Benefits/impacts to:
