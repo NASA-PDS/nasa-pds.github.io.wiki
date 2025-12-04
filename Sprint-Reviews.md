@@ -11,7 +11,7 @@ With Benefits/impacts to:
 - PDS Partner Organizations
 - PDS Engineering Node
 
-### PDS User Community, 2:10 - 2:30pm PT
+### PDS User Community, 2:10 - 2:53pm PT
 - Web modernization updates (Anil, Eddie)
 - [Integrate PDS Registry MCP Server Info with PEPPI](https://github.com/NASA-PDS/peppi/issues/121) (Sean)
 
