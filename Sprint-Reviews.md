@@ -32,7 +32,7 @@ With Benefits/impacts to:
  
 
 ### Engineering Node Planning 3:15 - 3:00pm PT
-[B17 Roadmap](https://github.com/orgs/NASA-PDS/projects/18), [B17 Roadmap](https://github.com/orgs/NASA-PDS/projects/22)
+[B16 Roadmap](https://github.com/orgs/NASA-PDS/projects/18), [B17 Roadmap](https://github.com/orgs/NASA-PDS/projects/22)
 
 # Sprint Ending 2025-11-06, _2:05pm PT_
 
