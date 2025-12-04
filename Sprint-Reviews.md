@@ -18,7 +18,7 @@ With Benefits/impacts to:
 
 
 ### PDS Partner Organizations 2:30pm - 3:00pm
-- [Add DUM Support For Handling Files In Archive Buckets](https://github.com/NASA-PDS/data-upload-manager/issues/295) (Ramesh)
+- [Add DUM Support For Handling Files In Archive Buckets](https://github.com/NASA-PDS/data-upload-manager/issues/295) and other bug fixes(Ramesh)
 - B16 Deployement Readiness Review for (Catherine)
 
 
@@ -26,7 +26,9 @@ With Benefits/impacts to:
 
 ### Engineering Node 3:00 - 3:15pm PDT
 - [B16 Security Code scan](https://github.com/NASA-PDS/software-issues-repo/issues/120) (Jordan)
-- Terraform Modules to start a Discipline Node account (Vivian)
+- Terraform Modules to start a Discipline Node account (Vivian, Sagar)
+- Incorporate single WAF rule set for DUM and Registry (Thomas, Sagar)
+- RDS configuration improvements (Jordan)
  
 
 ### Engineering Node Planning 3:15 - 3:00pm PDT
