@@ -1,3 +1,33 @@
+# Sprint Ending 2025-12-04 (17.3), _2:05pm PDT_
+
+## Demos
+
+With Benefits/impacts to:
+- PDS User Community
+- PDS Partner Organizations
+- PDS Engineering Node
+
+### PDS User Community, 2:10 - 2:30pm PDT
+- Web modernization updates (Anil, Eddie)
+- [Integrate PDS Registry MCP Server Info with PEPPI](https://github.com/NASA-PDS/peppi/issues/121) (Sean)
+
+
+
+### PDS Partner Organizations 2:30pm - 3:00pm
+- [Add DUM Support For Handling Files In Archive Buckets](https://github.com/NASA-PDS/data-upload-manager/issues/295) (Ramesh)
+- B16 Deployement Readiness Review for (Catherine)
+
+
+   
+
+### Engineering Node 3:00 - 3:15pm PDT
+- [B16 Security Code scan](https://github.com/NASA-PDS/software-issues-repo/issues/120) (Jordan)
+- Terraform Modules to start a Discipline Node account (Vivian)
+ 
+
+### Engineering Node Planning 3:15 - 3:00pm PDT
+[B17 Roadmap](https://github.com/orgs/NASA-PDS/projects/18), [B17 Roadmap](https://github.com/orgs/NASA-PDS/projects/22)
+
 # Sprint Ending 2025-11-06, _2:05pm PDT_
 
 ## Heat Map
