@@ -1,4 +1,4 @@
-# Sprint Ending 2025-12-04 (17.3), _2:05pm PDT_
+# Sprint Ending 2025-12-04 (17.3), _2:05pm PT_
 
 ## HotMap
 
@@ -11,7 +11,7 @@ With Benefits/impacts to:
 - PDS Partner Organizations
 - PDS Engineering Node
 
-### PDS User Community, 2:10 - 2:30pm PDT
+### PDS User Community, 2:10 - 2:30pm PT
 - Web modernization updates (Anil, Eddie)
 - [Integrate PDS Registry MCP Server Info with PEPPI](https://github.com/NASA-PDS/peppi/issues/121) (Sean)
 
@@ -24,17 +24,17 @@ With Benefits/impacts to:
 
    
 
-### Engineering Node 3:00 - 3:15pm PDT
+### Engineering Node 3:00 - 3:15pm PT
 - [B16 Security Code scan](https://github.com/NASA-PDS/software-issues-repo/issues/120) (Jordan)
 - Terraform Modules to start a Discipline Node account (Vivian, Sagar)
 - Incorporate single WAF rule set for DUM and Registry (Thomas, Sagar)
 - RDS configuration improvements (Jordan)
  
 
-### Engineering Node Planning 3:15 - 3:00pm PDT
+### Engineering Node Planning 3:15 - 3:00pm PT
 [B17 Roadmap](https://github.com/orgs/NASA-PDS/projects/18), [B17 Roadmap](https://github.com/orgs/NASA-PDS/projects/22)
 
-# Sprint Ending 2025-11-06, _2:05pm PDT_
+# Sprint Ending 2025-11-06, _2:05pm PT_
 
 ## Heat Map
 
@@ -47,7 +47,7 @@ With Benefits/impacts to:
 - PDS Partner Organizations
 - PDS Engineering Node
 
-### PDS User Community, 2:10 - 2:30pm PDT
+### PDS User Community, 2:10 - 2:30pm PT
 - Web modernization:
    - Home page has style
     - Bundle page
@@ -62,19 +62,19 @@ With Benefits/impacts to:
 - Validate [JSON reports duplicates messages per product specified](https://github.com/NASA-PDS/validate/issues/1408) (Jordan, Al)
    
 
-### Engineering Node 3:00 - 3:15pm PDT
+### Engineering Node 3:00 - 3:15pm PT
 - Harvest Cognito bug fix (Al, Thomas)
 - Identify unique object in ATM bucket and clean up (Jordan)
 - Password validation/expiration workflow (Jimmie)
 - Geospatial capability and ingest pipelines in registry (Thomas)
 - [PDS Claude Skills](https://github.com/NASA-PDS/pds-claude-skills/) - release-notes, pds-status-reporter (Jordan)
 
-### Engineering Node Planning 3:15 - 3:00pm PDT
+### Engineering Node Planning 3:15 - 3:00pm PT
 [B16 Roadmap](https://github.com/orgs/NASA-PDS/projects/18), [B17 Roadmap](https://github.com/orgs/NASA-PDS/projects/22)
 
 ---
 
-# Sprint Ending 2025-10-15, review rescheduled on 2025-10-23, _2:05pm PDT_
+# Sprint Ending 2025-10-15, review rescheduled on 2025-10-23, _2:05pm PT_
 
 ## Hot Map
 
@@ -87,13 +87,13 @@ With Benefits/impacts to:
 - PDS Partner Organizations
 - PDS Engineering Node
 
-### PDS Community, 2:10 - 2:20pm PDT
+### PDS Community, 2:10 - 2:20pm PT
 - Web Mod:
     - Missing Linking on Home Page
     - Bug fix in instrument page
 
 
-### PDS Partner Organizations, 2:20 - 2:50pm PDT
+### PDS Partner Organizations, 2:20 - 2:50pm PT
 - Egress management strategy (Vivian)
 - Provenance LDD (Steve)
 - [Prototype New WebHelp for PDS4 Information Model](https://gist.github.com/jordanpadams/26c0417a46220926cc1ffbb5d6e1c063) (Claude assisted by Jordan)
@@ -106,7 +106,7 @@ With Benefits/impacts to:
 - Sweeper PSA status (Alex, Sagar)
 
 
-### Engineering Node 2:50 - 3:10pm PDT
+### Engineering Node 2:50 - 3:10pm PT
 - Python 3.12 compatibility (Cursor assisted by Jordan)
 - Registry-loader, super repo & integration tests
 - Nucleus Python Runtime and RDS version upgrades, Terraform improvements (Ramesh)
@@ -119,7 +119,7 @@ With Benefits/impacts to:
 
 
 
-# Sprint Ending 2025-09-25, _2:05pm PDT_
+# Sprint Ending 2025-09-25, _2:05pm PT_
 
 ## Hot Map
 
@@ -132,11 +132,11 @@ With Benefits/impacts to:
 - PDS Partner Organizations
 - PDS Engineering Node
 
-### PDS Community, 2:10 - 2:20pm PDT
+### PDS Community, 2:10 - 2:20pm PT
 - Web Modernization updates (Anil, Eddie)
 - MCP server (Tyler) https://github.com/nasa-pds/pds-mcp-server
 
-### PDS Partner Organizations, 2:20 - 2:50pm PDT
+### PDS Partner Organizations, 2:20 - 2:50pm PT
 - DOI Updates (Jordan, Ron)
 - Registry-loader updates (Al)
 - Small Bodies Node ontology (Jordan)
@@ -144,13 +144,13 @@ With Benefits/impacts to:
 - Sweeper ready for deployment on PSA (Alex)
 - Data Upload Manager, rclone tag and bug fix (Scott)
 
-### Engineering Node 2:50 - 3:05pm PDT
+### Engineering Node 2:50 - 3:05pm PT
 - ds-view / search-ui-legacy vulnerability fix (Jordan)
 - Tagging strategy on MCP (Sagar)
 - Python 3.13 upgrade (Sean)
 
 
-# Sprint Ending 2025-09-04, _2:05pm PDT_
+# Sprint Ending 2025-09-04, _2:05pm PT_
 
 ## Hot Map
 
@@ -165,12 +165,12 @@ With Benefits/impacts to:
 
 Don't forget to share how AI was used while developing the presented features.
 
-### PDS Community, 2:10 - 2:20pm PDT
+### PDS Community, 2:10 - 2:20pm PT
 - Web modernization updates (Anil, Eddie)
 - LLMs for PDS: MCP servers (Tyler, Thomas)
 
 
-### PDS Partner Organizations, 2:20 - 2:35pm PDT
+### PDS Partner Organizations, 2:20 - 2:35pm PT
 - Harvest updates:
    - Leap Second management in harvest (Al)
    - Property type management 
@@ -179,7 +179,7 @@ Don't forget to share how AI was used while developing the presented features.
 - Data Upload Manager rclone metadata (Scott)
 
 
-### Engineering Node 2:35 - 3:00pm PDT
+### Engineering Node 2:35 - 3:00pm PT
 - Cloudfront deployment (Sagar)
 - Tracking System, validate report integration (Ramesh)
 - Sweeper performance and bug fix (Alex)
@@ -187,7 +187,7 @@ Don't forget to share how AI was used while developing the presented features.
 
 
 
-# Sprint Ending 2025-08-14, _2:05pm PDT_
+# Sprint Ending 2025-08-14, _2:05pm PT_
 
 ## Hot Map
 
@@ -202,15 +202,15 @@ With Benefits/impacts to:
 
 Don't forget to share how AI was used while developing the presented features.
 
-### PDS Community, 2:10 - 2:20pm PDT
+### PDS Community, 2:10 - 2:20pm PT
 - Web modernization updates (Anil, Eddie)
 
-### PDS Partner Organizations, 2:20 - 2:35pm PDT
+### PDS Partner Organizations, 2:20 - 2:35pm PT
 - LLMs for PDS: graphRAG + Agentic RAG (Tyler)
 - Data Upload Manager fault injection and improved error reporting (Scott)
 
 
-### Engineering Node 2:35 - 3:00pm PDT
+### Engineering Node 2:35 - 3:00pm PT
 - Egress management strategy (Vivian)
 - Legacy services migrated to MCP (Catherine, Jordan)
 - WAF, security policy, partner's IP consolidation (Sagar)
@@ -219,7 +219,7 @@ Don't forget to share how AI was used while developing the presented features.
 - Nucleus user friendly URLs (Ramesh, time permitting)
 
 
-# Sprint Ending 2025-07-24, _2:05pm PDT_
+# Sprint Ending 2025-07-24, _2:05pm PT_
 
 ## Hot Map
 
@@ -234,11 +234,11 @@ With Benefits/impacts to:
 
 Don't forget to share how AI was used while developing the presented features.
 
-### PDS Community, 2:10 - 2:25pm PDT
+### PDS Community, 2:10 - 2:25pm PT
 - Cache removed from PDS API (Thomas, Sagar)
 - Web modernization updates (Anil, Eddie)
 
-### PDS Partner Organizations, 2:25 - 3:00pm PDT
+### PDS Partner Organizations, 2:25 - 3:00pm PT
 - FIPS mode impact on PDS (Thomas, Al)
 - LLMs for PDS: write peppi code, OpenSearch MCP server (Tyler)
 - DUM manifest file staging to S3 for use with status service (Scott)
@@ -247,14 +247,14 @@ Don't forget to share how AI was used while developing the presented features.
 - B15.1 release (Thomas)
 - Sweepers memory optimization (Alex)
 
-### Engineering Node 3:00 - 3:05pm PDT
+### Engineering Node 3:00 - 3:05pm PT
 - Egress management strategy (Vivian)
 
 
 
 
 
-# Sprint Ending 2025-07-03, _noon PDT_
+# Sprint Ending 2025-07-03, _noon PT_
 
 ## Hot Map
 
@@ -269,7 +269,7 @@ With Benefits/impacts to:
 
 Don't forget to share how AI was used while developing the presented features.
 
-### PDS Community, 2:10 - 2:35pm PDT
+### PDS Community, 2:10 - 2:35pm PT
 - Web modernization (Anil, Eddie):
    - Home page, Search 
 - PDS Search API upgrade in production (Thomas)
@@ -278,18 +278,18 @@ Don't forget to share how AI was used while developing the presented features.
    - initial demo with bedrock and simple knowledge-base
    - next steps
 
-### PDS Partner Organizations, 2:35 - 2:50pm PDT
+### PDS Partner Organizations, 2:35 - 2:50pm PT
 - Web analytics (Jordan)
 - Deep archive works on Windows (Sean)
 - Handling leap second in the Registry (Al)
 
-### Engineering Node 2:50 - 2:55pm PDT
+### Engineering Node 2:50 - 2:55pm PT
 - Opensearch serverless, updated cost model (Sagar)
 
 
 
 
-# Sprint Ending 2025-06-12, _2:05pm PDT_
+# Sprint Ending 2025-06-12, _2:05pm PT_
 
 ## Hot Map
 
@@ -306,7 +306,7 @@ With Benefits/impacts to:
 
 Don't forget to share how AI was used while developing the presented features.
 
-### PDS Community, 2:10 - 2:35pm PDT
+### PDS Community, 2:10 - 2:35pm PT
 - Web modernization web, using Drupal:
     - Search from ad-hoc page and from Home page (Eddie)
     - Directories pages (Anil)
@@ -315,7 +315,7 @@ Don't forget to share how AI was used while developing the presented features.
 - plan for GenAI internship (Thomas)
 
 
-### PDS Partner Organizations, 2:35 - 3:10pm PDT
+### PDS Partner Organizations, 2:35 - 3:10pm PT
 - Nucleus deployed in production (Ramesh)
 - Nucleus tools java docker image (nasapds/nucleus-tools-java) is deployed to DockerHub (Ramesh)
 - Multipart upload support for DUM (Scott)
@@ -325,7 +325,7 @@ Don't forget to share how AI was used while developing the presented features.
 - Synchronize legacy Solr registry with OpenSearch registry (Thomas) (+ dashboards?)
 
 
-### Engineering Node 3:10 - 3:50pm PDT
+### Engineering Node 3:10 - 3:50pm PT
 - A new version of registry-api ready for deployment in production (Thomas)
 - SLOC counts for Build MGSS review (Jordan)
 - Publish on new Maven Central Repository (Sean)
@@ -339,7 +339,7 @@ Don't forget to share how AI was used while developing the presented features.
 
 
 
-# Sprint Ending 2025-06-11, _2:05pm PDT_
+# Sprint Ending 2025-06-11, _2:05pm PT_
 
 Was canceled
 
@@ -356,30 +356,30 @@ With Benefits/impacts to:
 
 Last topic on AI solutions for development and services.
 
-### PDS External Users, 2:10 - 2:25pm PDT
+### PDS External Users, 2:10 - 2:25pm PT
 - A new web site for PDS, CMS integration progresses (Anil)
 - A new version of registry-api ready for deployment in production (Thomas)
 - TBD
 
-### PDS Partner Organizations, 2:25 - 2:55pm PDT
+### PDS Partner Organizations, 2:25 - 2:55pm PT
 - Legacy registry, memory leaks fixed (Jordan)
 - New Web Analytics Dashboards (Jordan)
 - TBD
 
 
-### Engineering Node 2:55 - 3:15pm PDT
+### Engineering Node 2:55 - 3:15pm PT
 
 - Usage of python scripts that; extract users, user groups/memberships, create groups and add members (Jimmie)
 - OIDC policy, how to use it for Continuous Deployment, the theory/documentation, depending on progress, the demo on web portal (Sagar)
 - TBD
 
-### AI solutions for development and services: discussion 3:15 - 3:30pm PDT
+### AI solutions for development and services: discussion 3:15 - 3:30pm PT
 
 - Cursor usage by Steve.
 - Cursor lessons learned: Initial software dev - Good, Next level iteration for nuanced implementation / bug fixes - No so good...
 - Master Context Protocol implementations
 
-# Sprint Ending 2025-05-22, _2:05pm PDT_
+# Sprint Ending 2025-05-22, _2:05pm PT_
 
 ## Hot Map
 
@@ -394,12 +394,12 @@ With Benefits/impacts to:
 
 Last topic on AI solutions for development and services.
 
-### PDS External users, 2:10 - 2:25pm PDT
+### PDS External users, 2:10 - 2:25pm PT
 - Legacy registry, memory leaks fixed (Jordan)
 - A new web site for PDS, CMS integration progresses (Anil)
 - A new version of registry-api ready for deployment in production (Thomas)
 
-### PDS Partner nodes, 2:25 - 2:55pm PDT
+### PDS Partner nodes, 2:25 - 2:55pm PT
 
 - Cognito link in user email (Jimmie)
 - Harvest Registry robustness on high load (Alex, Al)
@@ -410,7 +410,7 @@ Last topic on AI solutions for development and services.
 - Planetary Systems Ontology and context products (Jordan)
 
 
-### Engineering node 2:55 - 3:15pm PDT
+### Engineering node 2:55 - 3:15pm PT
 
 - Usage of python scripts that; extract users, user groups/memberships, create groups and add members (Jimmie)
 - Archiving of PDS standards documents (Catherine)
@@ -419,12 +419,12 @@ Last topic on AI solutions for development and services.
 - Registry structure for alternate file path (Al)
 
 
-### AI solutions for development and services: discussion 3:15 - 3:30pm PDT
+### AI solutions for development and services: discussion 3:15 - 3:30pm PT
 
 - Cursor usage by Steve.
 - Master Context Protocol implementations
 
-# Sprint Ending 2025-05-01, _2:05pm PDT_
+# Sprint Ending 2025-05-01, _2:05pm PT_
 
 
 
@@ -434,7 +434,7 @@ Last topic on AI solutions for development and services.
 
 ## Demos
 
-### User demos 2:10 - 2:40pm PDT
+### User demos 2:10 - 2:40pm PT
 _Intended for gaining feedback and inputs from all stakeholders, including end users._
 
 - Data Upload Manager, upload status tracking (Scott)
@@ -444,7 +444,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 
 
 
-### Technical demos 2:40 - 3:10pm PDT
+### Technical demos 2:40 - 3:10pm PT
 
 - tagging strategy for planetary data cloud (Sagar)
 - ds-view security fixes (Jordan, depending on availability)
@@ -454,7 +454,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 
 
 
-# Sprint Ending 2025-04-10, _2:05pm PDT_
+# Sprint Ending 2025-04-10, _2:05pm PT_
 
 ## Hot Map
 
@@ -462,7 +462,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 
 ## Demos
 
-### User demos 2:10 - 2:40pm PDT
+### User demos 2:10 - 2:40pm PT
 _Intended for gaining feedback and inputs from all stakeholders, including end users._
 
 - fix on registry-manager (Al)
@@ -478,7 +478,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 
 
 
-### Technical demos 2:40 - 3:10pm PDT
+### Technical demos 2:40 - 3:10pm PT
 _Deep dive into technical demos/discussions around internal system components._
 
 - Roundup CICD supports any version of Sphinx (Sean)
@@ -486,7 +486,7 @@ _Deep dive into technical demos/discussions around internal system components._
 - port 443 vs 80 on AWS components (Thomas)
 
 
-# Sprint Ending 2025-03-20, _2:05pm PDT_
+# Sprint Ending 2025-03-20, _2:05pm PT_
 
 ## Hot Map
 
@@ -494,7 +494,7 @@ _Deep dive into technical demos/discussions around internal system components._
 
 ## Demos
 
-### User demos 2:10 - 2:40pm PDT
+### User demos 2:10 - 2:40pm PT
 _Intended for gaining feedback and inputs from all stakeholders, including end users._
 
 - Migrate 1.6 PB of data in 2 days  (Vivian, Jordan)
@@ -505,7 +505,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 
 
 
-### Technical demos 2:40 - 3:10pm PDT
+### Technical demos 2:40 - 3:10pm PT
 _Deep dive into technical demos/discussions around internal system components._
 
 - S3 batch operations (Ramesh)
@@ -514,7 +514,7 @@ _Deep dive into technical demos/discussions around internal system components._
 
 
 
-# Sprint Ending 2025-02-27, _2:05pm PDT_
+# Sprint Ending 2025-02-27, _2:05pm PT_
 
 ## Hot Map
 ![Conceptual_Technical architecture - interfaces](https://github.com/user-attachments/assets/ddd84e19-5a60-4762-ba54-557af5183afd)
@@ -523,7 +523,7 @@ _Deep dive into technical demos/discussions around internal system components._
 
 ## Demos
 
-### User demos 2:10 - 2:40pm PDT
+### User demos 2:10 - 2:40pm PT
 _Intended for gaining feedback and inputs from all stakeholders, including end users._
 
 - Web portal, user facing updates (Anil, Eddie)
@@ -533,7 +533,7 @@ _Intended for gaining feedback and inputs from all stakeholders, including end u
 - Data Upload Manager improvements (Scott)
 
 
-### Technical demos 2:40 - 3:10pm PDT
+### Technical demos 2:40 - 3:10pm PT
 _Deep dive into technical demos/discussions around internal system components._
 
 - summer internship project (Thomas)
@@ -545,7 +545,7 @@ _Deep dive into technical demos/discussions around internal system components._
 
 
 
-# Sprint Ending 2025-02-06, _2:05pm PDT_
+# Sprint Ending 2025-02-06, _2:05pm PT_
 
 ## Hot Map
 
@@ -557,18 +557,18 @@ _Deep dive into technical demos/discussions around internal system components._
 ### User Demos
 Intended for gaining feedback and inputs from all stakeholders, including end users.
 
-#### Web, _2:10pm PDT_
+#### Web, _2:10pm PT_
 
 * Web modernization status (Anil, Sean, Eddie)
 
-#### Node Tools and Services _2:20pm PDT_
+#### Node Tools and Services _2:20pm PT_
 
 * Nucleus with Cognito ready for production (Ramesh)
 
 ### Technical Demos
 Deep dive into technical demos/discussions around internal system components.
 
-#### Registry _2:25pm PDT_
+#### Registry _2:25pm PT_
 
 * Registry index structure (Alex, Sagar, Thomas)
 * Web cache poisoning in the registry-api (Thomas)
