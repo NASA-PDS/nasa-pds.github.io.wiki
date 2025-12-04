@@ -19,7 +19,7 @@ With Benefits/impacts to:
 
 ### PDS Partner Organizations 2:30pm - 3:00pm
 - [Add DUM Support For Handling Files In Archive Buckets](https://github.com/NASA-PDS/data-upload-manager/issues/295) and other bug fixes(Ramesh)
-- B16 Deployement Readiness Review for (Catherine)
+- B16 Delivery and Deployement Review for (Catherine)
 
 
    
