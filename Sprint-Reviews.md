@@ -35,7 +35,7 @@ Status are completed in the [slide deck](https://docs.google.com/presentation/d/
 
 ### Other status
 
-[slide deck](https://docs.google.com/presentation/d/1HfmTdgeag8BiLWpf1w1LDi-1TRDcb_Ij9CmI-T5dCDI/edit?usp=sharing)
+See [slide deck](https://docs.google.com/presentation/d/1HfmTdgeag8BiLWpf1w1LDi-1TRDcb_Ij9CmI-T5dCDI/edit?usp=sharing)
  
 
 ### Engineering Node Planning 3:15 - 3:00pm PT
