@@ -1,3 +1,30 @@
+# Sprint Ending 2025-18-04 (17.4), _2:05pm PT_
+
+## HotMap
+
+[Architecture overview](https://drive.google.com/file/d/1m04YbfFLn3wBmLVON_VZ_vNp1wjJMnNp/view?usp=sharing) (Restricted access) 
+
+## Demos and status
+
+With Benefits/impacts to:
+- PDS User Community
+- PDS Partner Organizations
+- PDS Engineering Node
+
+### PDS User Community, 2:10 - 2:53pm PT
+
+
+
+### PDS Partner Organizations 2:30pm - 3:00pm
+
+   
+
+### Engineering Node 3:00 - 3:15pm PT
+ 
+
+### Engineering Node Planning 3:15 - 3:00pm PT
+[B16 Roadmap](https://github.com/orgs/NASA-PDS/projects/18), [B17 Roadmap](https://github.com/orgs/NASA-PDS/projects/22)
+
 # Sprint Ending 2025-12-04 (17.3), _2:05pm PT_
 
 ## HotMap
