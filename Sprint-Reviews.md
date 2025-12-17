@@ -11,6 +11,8 @@ With Benefits/impacts to:
 - PDS Partner Organizations
 - PDS Engineering Node
 
+Status are completed in the [slide deck](https://docs.google.com/presentation/d/1HfmTdgeag8BiLWpf1w1LDi-1TRDcb_Ij9CmI-T5dCDI/edit?usp=sharing)
+
 ### PDS User Community, 2:10 - 2:53pm PT
 
 
