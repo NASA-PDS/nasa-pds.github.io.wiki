@@ -17,14 +17,21 @@ Status are completed in the [slide deck](https://docs.google.com/presentation/d/
 
 
 ### PDS User Community, 2:10 - 2:53pm PT
+- Search API:
+    - Registry support to membership (bundle-collection-observations) (Alex)
+    - Search for product depending on existence of field (Al)
+    - Fix application/pds4+json or xml response (Thomas)
+- Web modernization updates (Anil, Eddie)
 
 
 
 ### PDS Partner Organizations 2:30pm - 3:00pm
+- Upgrade to Airflow 3.X (Ramesh)
+- Build 16 Status (Catherine)
 
-   
 
 ### Engineering Node 3:00 - 3:15pm PT
+- More secure way of using AI for development (Alex)
  
 
 ### Engineering Node Planning 3:15 - 3:00pm PT
