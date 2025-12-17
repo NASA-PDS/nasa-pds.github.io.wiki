@@ -13,6 +13,9 @@ With Benefits/impacts to:
 
 Status are completed in the [slide deck](https://docs.google.com/presentation/d/1HfmTdgeag8BiLWpf1w1LDi-1TRDcb_Ij9CmI-T5dCDI/edit?usp=sharing)
 
+[Sprint report](https://github.com/orgs/NASA-PDS/projects/22/views/8?filterQuery=sprint%3A17.4+-status%3ADeferred+) (from github)
+
+
 ### PDS User Community, 2:10 - 2:53pm PT
 
 
