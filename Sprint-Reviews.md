@@ -1,4 +1,4 @@
-# Sprint Ending 2025-18-04 (17.4), _2:05pm PT_
+# Sprint Ending 2025-12-18 (17.4), _2:05pm PT_
 
 ## HotMap
 
