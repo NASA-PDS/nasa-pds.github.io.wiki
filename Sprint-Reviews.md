@@ -15,13 +15,7 @@ Status are completed in the [slide deck](https://docs.google.com/presentation/d/
 
 [Sprint report](https://github.com/orgs/NASA-PDS/projects/22/views/8?filterQuery=sprint%3A17.4+-status%3ADeferred+) (from github)
 
-Detailed agenda can be found on Google Drive: https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?usp=sharing. Here are the overview of the sections. Timing for each section may vary depending upon the number of presentations.
-
-### PDS User Community, 2:05 - 2:35pm PT
-
-### PDS Partner Organizations 2:35pm - 2:45pm PT
-
-### Engineering Node 2:45 - 2:50pm PT
+[Agenda can be found on Google Drive](https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?usp=sharing).
 
 ### Other status
 
