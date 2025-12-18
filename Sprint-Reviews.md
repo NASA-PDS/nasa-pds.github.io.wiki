@@ -11,7 +11,7 @@ With Benefits/impacts to:
 - PDS Partner Organizations
 - PDS Engineering Node
 
-Status are completed in the [slide deck](https://docs.google.com/presentation/d/1HfmTdgeag8BiLWpf1w1LDi-1TRDcb_Ij9CmI-T5dCDI/edit?usp=sharing)
+Status are completed in the [slide deck](https://docs.google.com/presentation/d/18DQB-Fmz71eXv2-uVeEdTZdvavM6vQB_/edit?usp=sharing&ouid=112791254659866028644&rtpof=true&sd=true)
 
 [Sprint report](https://github.com/orgs/NASA-PDS/projects/22/views/8?filterQuery=sprint%3A17.4+-status%3ADeferred+) (from github)
 
@@ -19,7 +19,7 @@ Status are completed in the [slide deck](https://docs.google.com/presentation/d/
 
 ### Other status
 
-See [slide deck](https://docs.google.com/presentation/d/1HfmTdgeag8BiLWpf1w1LDi-1TRDcb_Ij9CmI-T5dCDI/edit?usp=sharing)
+See [slide deck](https://docs.google.com/presentation/d/18DQB-Fmz71eXv2-uVeEdTZdvavM6vQB_/edit?usp=sharing&ouid=112791254659866028644&rtpof=true&sd=true)
  
 
 ### Engineering Node Planning 3:15 - 3:00pm PT
