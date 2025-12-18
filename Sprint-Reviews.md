@@ -15,23 +15,13 @@ Status are completed in the [slide deck](https://docs.google.com/presentation/d/
 
 [Sprint report](https://github.com/orgs/NASA-PDS/projects/22/views/8?filterQuery=sprint%3A17.4+-status%3ADeferred+) (from github)
 
+Detailed agenda can be found on Google Drive: https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?usp=sharing. Here are the overview of the sections. Timing for each section may vary depending upon the presentations at hte time
 
-### PDS User Community, 2:10 - 2:35pm PT
-- Search API:
-    - Registry support to membership (bundle-collection-observations) (Alex)
-    - Search for product depending on existence of field (Al)
-    - Fix application/pds4+json or xml response (Thomas)
-- Web modernization updates (Anil, Eddie)
+### PDS User Community, 2:05 - 2:35pm PT
 
-
-
-### PDS Partner Organizations 2:35pm - 2:45pm
-- Upgrade to Airflow 3.X (Ramesh)
-- Build 16 Status (Catherine)
-
+### PDS Partner Organizations 2:35pm - 2:45pm PT
 
 ### Engineering Node 2:45 - 2:50pm PT
-- More secure way of using AI for development (Alex)
 
 ### Other status
 
