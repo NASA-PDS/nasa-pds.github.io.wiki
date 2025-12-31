@@ -1,4 +1,4 @@
-The Java Programming Language features static signature checking that includes the exceptional (error) conditions that can arrise as a result of calling a method. However, many developers tend to engage in some somewhat unsafe practices when it comes to exceptions. This little essay might just help you avoid those little potholes and pitfalls.
+The Java Programming Language features static signature checking that includes the exceptional (error) conditions that can arise as a result of calling a method. However, many developers tend to engage in some somewhat unsafe practices when it comes to exceptions. This little essay might just help you avoid those little potholes and pitfalls.
 
 
 ## 🤔 Kinds of Throwable Objects
