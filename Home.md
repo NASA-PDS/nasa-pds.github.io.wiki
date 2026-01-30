@@ -36,7 +36,7 @@ The sidebar → has all the pages; below ↓ they're organized into topics.
     - Documentation Usage Guide
     - Open Sourcing Software
     - Testing Strategy
-    - Using Git and GitHub
+    - [Using Git and GitHub](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Using-Git-and-GitHub)
     - Using GitHub Issues
     - Using Maven
     - [Managing GitHub Accounts and Notifications](https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Managing-GitHub-Accounts-and-Notifications)
