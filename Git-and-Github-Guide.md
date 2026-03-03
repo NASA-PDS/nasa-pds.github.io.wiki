@@ -1,4 +1,5 @@
 - [Getting Started with Github](#getting-started-with-github)
+- View your board to organize and report on your [sprint](https://github.com/orgs/NASA-PDS/projects/22/views/2).
 - [Creating a New Repo](#creating-a-new-repo)
 - [GitHub Workflow for Developers](#github-workflow-for-developers)
 - [Commit Message Best Practices](#commit-message-best-practices)
