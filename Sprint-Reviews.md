@@ -1,6 +1,6 @@
 # Sprint Ending 2026-02-19 (17.7), _2:05pm PT_
 
-[Agenda](https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?gid=912913295#gid=912913295) can be found on Google Drive.
+[Agenda](https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?gid=59258986#gid=59258986) can be found on Google Drive.
 
 Status are completed in the [slide deck](https://docs.google.com/presentation/d/1XvSGra84RI0nZOl_3nHX0xno9Stw6f8k/edit?slide=id.p2#slide=id.p2)
 
