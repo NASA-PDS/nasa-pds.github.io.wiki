@@ -2,7 +2,7 @@
 
 [Agenda](https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?gid=1650103859#gid=1650103859) can be found on Google Drive.
 
-Status are completed in the [slide deck](https://docs.google.com/presentation/d/1yiQ-sGCkv8WLjzkEjxjNK6x_WkErtLbI/edit?usp=sharing&ouid=112791254659866028644&rtpof=true&sd=true)
+Status are completed in the [slide deck](https://docs.google.com/presentation/d/1N3l5--7qwOasfsFGdvPknusKXbiFurbm/edit?usp=sharing&ouid=114680991820234785180&rtpof=true&sd=true)
 
 [Sprint report](https://github.com/orgs/NASA-PDS/projects/25/views/7) (from github)
 
