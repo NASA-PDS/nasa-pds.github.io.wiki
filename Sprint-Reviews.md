@@ -1,3 +1,11 @@
+# Sprint Ending 2026-07-16 (18.6), _2:05pm PT_
+
+[Agenda](https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?usp=sharing) can be found on Google Drive.
+
+Status are completed in the [slide deck](https://docs.google.com/presentation/d/1ZhShgn-pHGJ2pUW5t3M0nyP_7dm5OSCH/edit?usp=sharing&ouid=112791254659866028644&rtpof=true&sd=true)
+
+[Sprint report](https://github.com/orgs/NASA-PDS/projects/25/views/7) (from github)
+
 # Sprint Ending 2026-06-25 (18.5), _2:05pm PT_
 
 [Agenda](https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?usp=sharing) can be found on Google Drive.
