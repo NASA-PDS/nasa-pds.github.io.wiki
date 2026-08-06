@@ -5,7 +5,8 @@
 Status are completed in the [slide deck](https://docs.google.com/presentation/d/1-sPTa4G3Gjmz9opbrMU5N4E7D0fJauKZ/edit?usp=sharing&ouid=112791254659866028644&rtpof=true&sd=true)
 
 Other material:
-To Be Completed
+
+* [Registry deployment status](https://docs.google.com/presentation/d/1kIAksoi3blDuL81p051aKKnbOLTRLfzQ/edit?slide=id.p1#slide=id.p1)
 
 [Sprint report](https://github.com/orgs/NASA-PDS/projects/25/views/7) (from github)
 
