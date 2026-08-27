@@ -3,7 +3,7 @@ PDS EN currently runs 3-week sprint increments and 6-month release increments. W
 
 * [Stand-ups](#stand-ups)
 * [Breakouts](#breakouts)
-* [Sprint Review](#sprint-review)
+* [Sprint Review](#sprint-review-expectations--guidelines)
 * [Retrospective](#retrospective)
 
 ---
