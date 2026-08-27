@@ -8,7 +8,7 @@ PDS EN currently runs 3-week sprint increments and 6-month release increments. W
 
 ---
 
-## Stand-ups
+# Stand-ups
 
 Twice weekly 30-minute stand-up meetings on Tuesday and Thursdays to give a quick status and keep the team in the loop on what is going on.
 
@@ -48,33 +48,89 @@ Any technical issues that pop up, let's try to take offline to the Breakout meet
 
 ---
 
-## Breakouts
+# Breakouts
 
 Twice weekly technical meetings for more detailed discussions identified during stand-ups. These are placeholders on our calendars, but should be created on-the-fly as needed for any blockers.
 
 ---
 
-## Sprint Review
-At the end of every sprint and the start of the next, we will have ~2 hour meetings planned to perform the Sprint Review and Planning for the next sprint.
+# Sprint Review Expectations & Guidelines
+## Purpose
 
-### Meeting Prep Checklists
-* **Team Members**
-  * Prepare something short (~5 minutes) to present to the team the complete tasks (EPICs, design analysis...). Demo, slides, online docs, crazy data visualization, whatever. **Feel free to have some fun with it!** 
-  * Add your demo in the agenda at https://github.com/NASA-PDS/nasa-pds.github.io/wiki/Sprint-Reviews
-  * Status on the open stories
-  * Take a few moments to revise estimates on current in progress tickets, as needed.
-  * Review the Release Backlog to see what is up next in priority for the next sprint, review the estimates, and come ready to discuss!
+Sprint Reviews are for **showing what we delivered and getting feedback from our customers and stakeholders**.
 
-* **Team Facilitator**
-  * Review and move in progress tasks to next Sprint
-  * Review the Release Backlog to see what is up next in priority for the next sprint, review the estimates, and come ready to discuss!
-  * Review closed tickets from the sprint, and be ready to discuss.
-  * Identify tickets ready for I&T in `Closed`, and create new ticket in [System I&T repo](https://github.com/NASA-PDS/system-i-n-t/issues) to add them to the I&T Backlog
+Focus on outcomes, not status.
 
-* **Product Owner**
-  * Triage any open tickets and add into the Product Backlog
-  * Update priorities of stories in Release Backlog and Product Backlog
-  * Review closed tickets from the sprint, and be ready to discuss.
+## What to Present
+
+Everyone contributing to development or operations should have meaningful work represented in the review.
+
+Good topics include:
+
+- New features or capabilities
+- Deployments
+- Bug fixes
+- Performance or reliability improvements
+- Operational improvements or automation
+- Prototypes, benchmarks, or investigations with actionable results
+- Customer-requested improvements
+
+Whenever possible, **show the work** with a demo, screenshot, metric, example, or other tangible result.
+
+Avoid:
+
+> "Worked on Registry performance."
+
+Prefer:
+
+> "Registry ingestion is now faster because of X. Here is the measured improvement and what it means for users."
+
+## Before the Review
+
+- Add your topic to the agenda.
+- Link relevant GitHub issues when useful.
+- Prepare your demo, slides, screenshots, or other material.
+- Be ready to answer:
+  - **What changed?**
+  - **Why does it matter?**
+  - **Who benefits?**
+  - **What can users do now that they could not do before?**
+- Test demos ahead of time when possible.
+
+Preparing for the Sprint Review is part of completing the sprint.
+
+## Presenting
+
+Present your own work whenever possible.
+
+If you prefer not to present, provide your material to another team member, Tomas, or the EN Manager to present on your behalf.
+
+Keep presentations:
+
+- Customer-focused
+- Outcome-oriented
+- Concise
+- Demonstrable
+- Understandable without deep implementation knowledge
+
+## Review Format
+
+Sprint Reviews will generally follow:
+
+1. **Sprint goals and highlights**
+2. **Delivered capabilities, demos, fixes, and improvements**
+3. **Upcoming deployments or near-term changes**
+4. **Customer questions and feedback**
+5. **Follow-up actions**
+
+Topics will generally be grouped by capability or product area rather than by individual.
+
+## Bottom Line
+
+Every review should answer:
+
+**What did we deliver? Why does it matter? What can our customers do with it? What feedback did we learn from?**
+
 
 ### Meeting Info
 
