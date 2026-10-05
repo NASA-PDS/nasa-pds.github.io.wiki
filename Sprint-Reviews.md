@@ -1,3 +1,13 @@
+# Sprint Ending 2026-10-08 (19.1), _2:00pm PT_
+
+[Agenda](https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?gid=896813679#gid=896813679) can be found on Google Drive.
+
+Status are completed in the [slide deck](https://docs.google.com/presentation/d/1-YOANv_ToSSoKxGq2IcHIkHx-yAiUaHB/edit?usp=sharing&ouid=112791254659866028644&rtpof=true&sd=true)
+
+Other material:
+
+* TBC
+
 # Sprint Ending 2026-09-16 (18.9), _2:00pm PT_
 
 [Agenda](https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?gid=1938281137#gid=1938281137) can be found on Google Drive.
