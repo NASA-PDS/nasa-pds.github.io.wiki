@@ -2,11 +2,7 @@
 
 [Agenda](https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?gid=896813679#gid=896813679) can be found on Google Drive.
 
-Status are completed in the [slide deck](https://docs.google.com/presentation/d/1-YOANv_ToSSoKxGq2IcHIkHx-yAiUaHB/edit?usp=sharing&ouid=112791254659866028644&rtpof=true&sd=true)
-
-Other material:
-
-* TBC
+[Slides and Demos](https://drive.google.com/drive/folders/1Y1pf1h20yDFG5ypewqdlueeWeK0HOrFv?usp=drive_link)
 
 [Sprint report](https://github.com/orgs/NASA-PDS/projects/34/views/7) (from github)
 
