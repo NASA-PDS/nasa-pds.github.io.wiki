@@ -1,4 +1,4 @@
-# Sprint Ending 2026-10-29 (19.2), _2:00pm PT_
+# Sprint Ending 2026-10-29 (19.2), _10:00am PT_
 
 [Agenda](https://docs.google.com/spreadsheets/d/1LvYDMIzVivH6Pa60FLCPtKAwhdjWshn-p8LtX4CI7-w/edit?gid=969917477#gid=969917477) can be found on Google Drive.
 
