@@ -42,16 +42,8 @@ Create a branch off `main` , call it `release/X.Y.Z+1` or `release/X.Y+1.0` or `
 
 Configure a git alias to make the tag unique across all branches, run:
 
-```
-  git config --global alias.release '!f() {                                                                                                                            
-    [ -n "$1" ] || { echo "usage: git release X.Y.Z[-rc.N]" >&2; return 1; }                                                                                           
-    branch=$(git symbolic-ref --short HEAD) || return 1                                                                                                                
-    git commit --allow-empty -m "Release $1" &&                                                                                                                        
-    git push origin "$branch" &&                                                                                                                                       
-    git tag "release/$1" &&                                                                                                                                            
-    git push origin "release/$1"                                                                                                                                       
-  }; f'  
-```
+    git config --global alias.release '!f() { [ -n "$1" ] || { echo "usage: git release X.Y.Z[-rc.N]" >&2; return 1; }; branch=$(git symbolic-ref --short HEAD) || return 1; git commit --allow-empty -m "Release $1" && git push origin "$branch" && git tag "release/$1" && git push origin "release/$1"; }; f'
+
 
 For Integration and User Acceptance Testing, create a release candidate, for example:
 
