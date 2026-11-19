@@ -27,14 +27,17 @@ The default branch is `develop`.
 Whenever release needs to be prepared:
 
 ### Create a branch to work from
+
+Note: we don't name the release branch with the prefix `release/` as in standard gitflow because of a conflict with the roundup trigger which is also `release/<version>`. We might change that in the future to comply with the standard gitflow.
+
 #### hot fix 
 
-Create a branch off `main` , call it `release/X.Y.Z+1` where X.Y.Z is the latest stable release.
+Create a branch off `main` , call it `release-candidate/X.Y.Z+1` where X.Y.Z is the latest stable release.
 
 
 #### upgrade
 
-Create a branch off `main` , call it `release/X.Y.Z+1` or `release/X.Y+1.0` or `release/X+1.0.0` or  where X.Y.Z is the latest stable release.
+Create a branch off `main` , call it `release-candidate/X.Y.Z+1` or `release-candidate/X.Y+1.0` or `release-candidate/X+1.0.0` or  where X.Y.Z is the latest stable release.
 
 ### Trigger a release candidate release
 
@@ -48,6 +51,8 @@ Configure a git alias to make the tag unique across all branches, run:
 For Integration and User Acceptance Testing, create a release candidate, for example:
 
     git release 1.7.5-rc.1
+
+
 
 
 
