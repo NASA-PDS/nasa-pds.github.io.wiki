@@ -12,8 +12,8 @@ The default branch is `main`
 
 When you are ready for a release:
 
-   git tag release/X.Y.Z
-   git push origin release/X.Y.Z
+    git tag release/X.Y.Z
+    git push origin release/X.Y.Z
 
 The roundup powered github actions are going to create the release for you.
 
