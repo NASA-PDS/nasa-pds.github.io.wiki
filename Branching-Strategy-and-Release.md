@@ -54,6 +54,17 @@ For Integration and User Acceptance Testing, create a release candidate, for exa
 
 
 
+Do the integration test and iterate on the release candidate counter until everything is perfect.
+
+At last create the stable release:
+
+
+    git release 1.7.5
+
+
+
+
+
 
 
 
