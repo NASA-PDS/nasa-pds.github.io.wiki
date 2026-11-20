@@ -39,6 +39,8 @@ Create a branch off `main` , call it `release-candidate/X.Y.Z+1` where X.Y.Z is 
 
 Create a branch off `main` , call it `release-candidate/X.Y.Z+1` or `release-candidate/X.Y+1.0` or `release-candidate/X+1.0.0` or  where X.Y.Z is the latest stable release.
 
+Don't forget to push the branch on the remote repository (`git push ...`).
+
 ### Trigger a release candidate release
 
 #### Prerequisite
