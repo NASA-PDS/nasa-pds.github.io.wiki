@@ -58,10 +58,14 @@ For Integration and User Acceptance Testing, create a release candidate, for exa
 
 Do the integration test and iterate on the release candidate counter until everything is perfect.
 
+Then create a PR in draft to merge the release candidate branch to main. This is useful to integrate the copilot feedback before or as you test.
+
 At last create the stable release, on **main**:
 
 
     git release 1.7.5
+
+Turn the PR to ready for review. TO BE COMPLETED
 
 
 
