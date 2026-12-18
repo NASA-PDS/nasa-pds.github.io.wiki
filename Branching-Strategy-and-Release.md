@@ -45,7 +45,7 @@ Don't forget to push the branch on the remote repository (`git push ...`).
 
 #### Prerequisite
 
-Configure a git alias to make the tag unique across all branches, run:
+Configure a git alias to make the tag unique across all branches (do it once per user*host), run:
 
     git config --global alias.release '!f() { [ -n "$1" ] || { echo "usage: git release X.Y.Z[-rc.N]" >&2; return 1; }; branch=$(git symbolic-ref --short HEAD) || return 1; git commit --allow-empty -m "Release $1" && git push origin "$branch" && git tag "release/$1" && git push origin "release/$1"; }; f'
 
